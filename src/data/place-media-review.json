@@ -13301,5 +13301,28 @@
         "observedAt": "2026-11-27T03:41:20.930Z"
       }
     ]
+  },
+  "dover-beach": {
+    "name": "Dover Beach",
+    "town": "Tasmania",
+    "candidates": [
+      {
+        "id": "openverse:7986d27c-5e27-4957-a3b7-bdb4882f6654",
+        "url": "https://live.staticflickr.com/5206/5381120064_8910af19a7_b.jpg",
+        "sourcePage": "https://www.flickr.com/photos/89165847@N00/5381120064",
+        "discoveryPage": "https://api.openverse.org/v1/images/7986d27c-5e27-4957-a3b7-bdb4882f6654/",
+        "title": "Dover Beach",
+        "credit": "mikecogh",
+        "licence": "BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "provider": "flickr",
+        "width": 1024,
+        "height": 768,
+        "rights": "independent-verification-needed",
+        "identity": "candidate-not-verified",
+        "reason": "Full name and town in indexed metadata; verify original",
+        "observedAt": "2026-11-29T02:22:02.376Z"
+      }
+    ]
   }
 }
