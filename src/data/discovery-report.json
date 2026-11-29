@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T01:42:27.356Z",
+  "checkedAt": "2026-11-29T00:05:51.759Z",
   "added": [],
   "addedEvents": [
     "book-market-burnie-emu-bay-lions-club-2026-12-05-wivenhoe"
@@ -12,13 +12,8 @@
       "name": "Northern Midlands Council",
       "url": "https://northernmidlands.tas.gov.au/community/news-events/tourism/markets-within-the-northern-midlands",
       "pagesFetched": 1,
-      "candidatesFound": 0,
-      "errors": [
-        {
-          "url": "https://northernmidlands.tas.gov.au/community/news-events/tourism/markets-within-the-northern-midlands",
-          "message": "No market candidates parsed; source may need a parser update or browser rendering"
-        }
-      ]
+      "candidatesFound": 3,
+      "errors": []
     },
     {
       "id": "seasonal-produce-markets",
@@ -40,25 +35,20 @@
       "id": "southern-markets",
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/events/?_product_type=markets",
-      "pagesFetched": 1,
-      "candidatesFound": 0,
-      "errors": [
-        {
-          "url": "https://hobartandbeyond.com.au/events/?_product_type=markets",
-          "message": "No market candidates parsed; source may need a parser update or browser rendering"
-        }
-      ]
+      "pagesFetched": 7,
+      "candidatesFound": 11,
+      "errors": []
     },
     {
       "id": "southern-market-guide",
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
-      "pagesFetched": 1,
-      "candidatesFound": 0,
+      "pagesFetched": 6,
+      "candidatesFound": 40,
       "errors": [
         {
-          "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
-          "message": "No market candidates parsed; source may need a parser update or browser rendering"
+          "url": "https://hobartandbeyond.com.au/event/judbury-market",
+          "message": "HTTP 404"
         }
       ]
     },
@@ -91,13 +81,8 @@
       "name": "Waratah-Wynyard Council",
       "url": "https://www.warwyn.tas.gov.au/community-events/wynyard-foreshore-market/",
       "pagesFetched": 1,
-      "candidatesFound": 0,
-      "errors": [
-        {
-          "url": "https://www.warwyn.tas.gov.au/community-events/wynyard-foreshore-market/",
-          "message": "No market candidates parsed; source may need a parser update or browser rendering"
-        }
-      ]
+      "candidatesFound": 3,
+      "errors": []
     }
   ],
   "totals": {
@@ -108,11 +93,11 @@
     "events": 4,
     "addedEvents": 1,
     "updated": 0,
-    "failedSources": 4
+    "failedSources": 1
   },
   "run": {
-    "id": "46094365668",
+    "id": "46204638237",
     "event": "schedule",
-    "sourceCommit": "10c5a594e6503963d7ba4764885e25d6ddbac8c1"
+    "sourceCommit": "11beb9b6b82501335dad0a091fd45af78f817ee0"
   }
 }
