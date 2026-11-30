@@ -13354,5 +13354,85 @@
         "observedAt": "2026-11-30T02:04:12.882Z"
       }
     ]
+  },
+  "high-tide": {
+    "name": "High Tide",
+    "town": "Somerset",
+    "candidates": [
+      {
+        "id": "openverse:3e6f6eab-7058-49a2-bb55-4e63a0a069db",
+        "url": "https://live.staticflickr.com/5566/14897929075_a9dc418bd0_b.jpg",
+        "sourcePage": "https://www.flickr.com/photos/36967498@N00/14897929075",
+        "discoveryPage": "https://api.openverse.org/v1/images/3e6f6eab-7058-49a2-bb55-4e63a0a069db/",
+        "title": "High Tide, Burnham On Sea",
+        "credit": "Stewart Black",
+        "licence": "BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "provider": "flickr",
+        "width": 1024,
+        "height": 683,
+        "rights": "independent-verification-needed",
+        "identity": "candidate-not-verified",
+        "reason": "Full name and town in indexed metadata; verify original",
+        "observedAt": "2026-11-30T02:48:13.143Z"
+      }
+    ]
+  },
+  "lagoon-beach": {
+    "name": "Lagoon Beach",
+    "town": "Tasmania",
+    "candidates": [
+      {
+        "id": "openverse:b2eb2889-fe57-4e11-a9a3-68e4eece05a1",
+        "url": "https://live.staticflickr.com/65535/52850883990_641693e81b_b.jpg",
+        "sourcePage": "https://www.flickr.com/photos/70554537@N00/52850883990",
+        "discoveryPage": "https://api.openverse.org/v1/images/b2eb2889-fe57-4e11-a9a3-68e4eece05a1/",
+        "title": "Rocks at Lagoon Beach, April 2023",
+        "credit": "thomasswilliams",
+        "licence": "BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "provider": "flickr",
+        "width": 1024,
+        "height": 768,
+        "rights": "independent-verification-needed",
+        "identity": "candidate-not-verified",
+        "reason": "Full name and town in indexed metadata; verify original",
+        "observedAt": "2026-11-30T02:48:13.143Z"
+      },
+      {
+        "id": "openverse:6d1a6653-6030-4394-9379-7ab0cdaad7f6",
+        "url": "https://live.staticflickr.com/4276/35239324476_b7f03c83d5_b.jpg",
+        "sourcePage": "https://www.flickr.com/photos/40883175@N06/35239324476",
+        "discoveryPage": "https://api.openverse.org/v1/images/6d1a6653-6030-4394-9379-7ab0cdaad7f6/",
+        "title": "Towards Clifton Beach",
+        "credit": "blachswan",
+        "licence": "BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "provider": "flickr",
+        "width": 1024,
+        "height": 576,
+        "rights": "independent-verification-needed",
+        "identity": "candidate-not-verified",
+        "reason": "Distinctive words and town only; identity unverified",
+        "observedAt": "2026-11-30T02:48:13.143Z"
+      },
+      {
+        "id": "openverse:2ff92d6c-7458-4147-a208-c7b08bc27b85",
+        "url": "https://live.staticflickr.com/65535/53465307288_85059560ef_b.jpg",
+        "sourcePage": "https://www.flickr.com/photos/70554537@N00/53465307288",
+        "discoveryPage": "https://api.openverse.org/v1/images/2ff92d6c-7458-4147-a208-c7b08bc27b85/",
+        "title": "Southport Lagoon, January 2024",
+        "credit": "thomasswilliams",
+        "licence": "BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "provider": "flickr",
+        "width": 1024,
+        "height": 768,
+        "rights": "independent-verification-needed",
+        "identity": "candidate-not-verified",
+        "reason": "Distinctive words and town only; identity unverified",
+        "observedAt": "2026-11-30T02:48:13.143Z"
+      }
+    ]
   }
 }
