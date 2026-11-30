@@ -30,8 +30,8 @@
         "percent": 18
       },
       "officialSourceCoverage": {
-        "count": 292,
-        "percent": 13.7
+        "count": 291,
+        "percent": 13.6
       },
       "verifiedOfficialSourceCoverage": {
         "count": 258,
@@ -48,24 +48,24 @@
         "percent": 19.3
       },
       "recurringSchedule": {
-        "count": 127,
+        "count": 126,
         "percent": 5.9
       },
       "phone": {
-        "count": 396,
+        "count": 395,
         "percent": 18.5
       },
       "email": {
-        "count": 209,
-        "percent": 9.8
+        "count": 208,
+        "percent": 9.7
       },
       "address": {
         "count": 512,
         "percent": 24
       },
       "bookingUrl": {
-        "count": 170,
-        "percent": 8
+        "count": 119,
+        "percent": 5.6
       },
       "fee": {
         "count": 28,
@@ -91,9 +91,9 @@
     },
     "qualityTiers": {
       "standard": 769,
-      "strong": 625,
+      "strong": 626,
       "low": 466,
-      "featured": 277
+      "featured": 276
     },
     "regions": {
       "Hobart & South": 778,
@@ -215,13 +215,13 @@
     }
   },
   "events": {
-    "active": 183,
+    "active": 182,
     "media": {
       "licensedHeroCoverage": {
         "count": 53,
-        "percent": 29
+        "percent": 29.1
       },
-      "stillUsingCategoryArtwork": 130,
+      "stillUsingCategoryArtwork": 129,
       "bySource": {
         "verified-event-venue": 34,
         "verified-event-activity": 12,
@@ -244,7 +244,7 @@
         },
         "North West": {
           "count": 2,
-          "percent": 7.7
+          "percent": 8
         },
         "East Coast": {
           "count": 0,
@@ -270,11 +270,11 @@
     },
     "ticketCoverage": {
       "count": 80,
-      "percent": 43.7
+      "percent": 44
     },
     "priceCoverage": {
       "count": 48,
-      "percent": 26.2
+      "percent": 26.4
     },
     "providers": {
       "Eventbrite": 51,
@@ -287,7 +287,7 @@
       "Theatre North Launceston": 22,
       "Eventbrite Launceston": 19,
       "Huon Valley Council": 17,
-      "Burnie City Council": 16,
+      "Burnie City Council": 15,
       "MyState Bank Arena": 15,
       "East Coast Tasmania": 12,
       "Devonport City Council": 10,
@@ -303,7 +303,7 @@
     "regions": {
       "Hobart & South": 93,
       "Launceston & North": 49,
-      "North West": 26,
+      "North West": 25,
       "East Coast": 12,
       "West Coast": 0,
       "Central Tasmania": 0,
@@ -321,7 +321,7 @@
       "nextWeekendStart": "2026-12-05",
       "nextWeekendEnd": "2026-12-06",
       "todayOrTomorrow": 27,
-      "thisWeekend": 32,
+      "thisWeekend": 31,
       "townsTodayOrTomorrow": {
         "Huonville": 12,
         "Launceston": 5,
@@ -335,7 +335,7 @@
       "regionsThisWeekend": {
         "Hobart & South": 22,
         "Launceston & North": 5,
-        "North West": 2,
+        "North West": 1,
         "East Coast": 2,
         "West Coast": 0,
         "Central Tasmania": 0,
@@ -356,8 +356,8 @@
       "Launceston & North / Theatre North Launceston": 22,
       "Launceston & North / Eventbrite Launceston": 19,
       "Hobart & South / Huon Valley Council": 17,
-      "North West / Burnie City Council": 16,
       "Hobart & South / MyState Bank Arena": 15,
+      "North West / Burnie City Council": 15,
       "East Coast / East Coast Tasmania": 12,
       "North West / Devonport City Council": 10,
       "Launceston & North / Humanitix Launceston": 7,

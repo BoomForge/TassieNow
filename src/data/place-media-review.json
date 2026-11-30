@@ -13324,5 +13324,35 @@
         "observedAt": "2026-11-29T02:22:02.376Z"
       }
     ]
+  },
+  "41-south-tasmania-salmon-ginseng-farm": {
+    "name": "41 South Tasmania (Salmon-Ginseng Farm)",
+    "town": "Deloraine",
+    "candidates": [
+      {
+        "id": "commons-geo:57727834",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/41%C2%B0_South_Salmon_Farm_-_2013.04_-_panoramio.jpg/1280px-41%C2%B0_South_Salmon_Farm_-_2013.04_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:41%C2%B0_South_Salmon_Farm_-_2013.04_-_panoramio.jpg",
+        "title": "41° South Salmon Farm - 2013.04 - panoramio.jpg",
+        "credit": "rheins",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "provider": "Wikimedia Commons GeoData",
+        "rights": "independent-verification-needed",
+        "identity": "candidate-not-verified",
+        "reason": "Distinctive name words and nearby geotag; exact identity needs review",
+        "evidence": {
+          "nearbyGeotag": true,
+          "searchRadiusMetres": 350,
+          "matchedWords": [
+            "south",
+            "salmon",
+            "farm"
+          ],
+          "localityInMetadata": true
+        },
+        "observedAt": "2026-11-30T02:04:12.882Z"
+      }
+    ]
   }
 }
