@@ -1,17 +1,17 @@
 {
   "generatedAt": "2026-12-01",
   "places": {
-    "total": 2203,
-    "public": 2137,
+    "total": 2211,
+    "public": 2145,
     "suppressed": 66,
     "media": {
       "realHeroCoverage": {
-        "count": 312,
-        "percent": 14.6
+        "count": 316,
+        "percent": 14.7
       },
       "twoPlusImages": {
-        "count": 174,
-        "percent": 8.1
+        "count": 176,
+        "percent": 8.2
       },
       "fourPlusImages": {
         "count": 97,
@@ -21,51 +21,51 @@
         "count": 73,
         "percent": 3.4
       },
-      "totalLicensedImages": 928,
-      "averageImagesPerPublicListing": 0.43
+      "totalLicensedImages": 940,
+      "averageImagesPerPublicListing": 0.44
     },
     "sources": {
       "websiteCoverage": {
-        "count": 385,
-        "percent": 18
+        "count": 376,
+        "percent": 17.5
       },
       "officialSourceCoverage": {
-        "count": 291,
+        "count": 292,
         "percent": 13.6
       },
       "verifiedOfficialSourceCoverage": {
-        "count": 258,
-        "percent": 12.1
+        "count": 223,
+        "percent": 10.4
       },
       "wikidataLinkage": {
-        "count": 643,
-        "percent": 30.1
+        "count": 612,
+        "percent": 28.5
       }
     },
     "details": {
       "openingHours": {
-        "count": 413,
-        "percent": 19.3
+        "count": 416,
+        "percent": 19.4
       },
       "recurringSchedule": {
         "count": 126,
         "percent": 5.9
       },
       "phone": {
-        "count": 395,
-        "percent": 18.5
+        "count": 398,
+        "percent": 18.6
       },
       "email": {
-        "count": 208,
-        "percent": 9.7
+        "count": 210,
+        "percent": 9.8
       },
       "address": {
-        "count": 512,
+        "count": 514,
         "percent": 24
       },
       "bookingUrl": {
-        "count": 119,
-        "percent": 5.6
+        "count": 171,
+        "percent": 8
       },
       "fee": {
         "count": 28,
@@ -80,54 +80,54 @@
         "percent": 1.3
       },
       "reviewLinks": {
-        "count": 2137,
+        "count": 2145,
         "percent": 100
       }
     },
     "sourceTypes": {
-      "openstreetmap": 1524,
-      "wikidata": 572,
+      "openstreetmap": 1531,
+      "wikidata": 573,
       "curated": 41
     },
     "qualityTiers": {
-      "standard": 769,
-      "strong": 626,
-      "low": 466,
-      "featured": 276
+      "standard": 780,
+      "strong": 622,
+      "low": 468,
+      "featured": 275
     },
     "regions": {
-      "Hobart & South": 778,
-      "Launceston & North": 472,
-      "North West": 345,
+      "Hobart & South": 779,
+      "Launceston & North": 468,
+      "North West": 351,
       "East Coast": 249,
-      "Central Tasmania": 115,
-      "West Coast": 84,
+      "Central Tasmania": 116,
+      "West Coast": 87,
       "Flinders Island": 57,
-      "King Island": 37
+      "King Island": 38
     },
     "towns": 207,
     "categories": {
       "Food & Drink": 1041,
-      "Nature & Walks": 760,
-      "Things to Do": 199,
-      "Museums": 76,
+      "Nature & Walks": 764,
+      "Things to Do": 200,
+      "Museums": 78,
       "Markets": 30,
-      "Art & Culture": 17,
+      "Art & Culture": 18,
       "Wildlife": 11,
       "History": 3
     },
     "categoryMembership": {
       "Food & Drink": 1055,
-      "Outdoor": 773,
-      "Nature & Walks": 771,
+      "Outdoor": 777,
+      "Nature & Walks": 775,
       "Free": 446,
       "Café": 424,
       "Restaurant": 405,
-      "Things to Do": 203,
+      "Things to Do": 204,
       "Takeaway": 162,
-      "Rainy Day": 96,
-      "Art & Culture": 93,
-      "Museums": 76,
+      "Rainy Day": 99,
+      "Art & Culture": 96,
+      "Museums": 78,
       "Bakery": 43,
       "Family": 31,
       "Markets": 30,
@@ -196,8 +196,8 @@
       },
       "details": {
         "website": {
-          "count": 246,
-          "percent": 23.3
+          "count": 235,
+          "percent": 22.3
         },
         "openingHours": {
           "count": 330,
@@ -215,13 +215,13 @@
     }
   },
   "events": {
-    "active": 186,
+    "active": 190,
     "media": {
       "licensedHeroCoverage": {
         "count": 53,
-        "percent": 28.5
+        "percent": 27.9
       },
-      "stillUsingCategoryArtwork": 133,
+      "stillUsingCategoryArtwork": 137,
       "bySource": {
         "verified-event-venue": 34,
         "verified-event-activity": 12,
@@ -240,11 +240,11 @@
         },
         "Launceston & North": {
           "count": 23,
-          "percent": 46
+          "percent": 44.2
         },
         "North West": {
           "count": 2,
-          "percent": 8
+          "percent": 7.4
         },
         "East Coast": {
           "count": 0,
@@ -269,16 +269,16 @@
       }
     },
     "ticketCoverage": {
-      "count": 83,
-      "percent": 44.6
+      "count": 86,
+      "percent": 45.3
     },
     "priceCoverage": {
       "count": 50,
-      "percent": 26.9
+      "percent": 26.3
     },
     "providers": {
       "Eventbrite": 50,
-      "Humanitix": 18,
+      "Humanitix": 21,
       "Ticketek": 14,
       "Ticketmaster": 1
     },
@@ -287,14 +287,14 @@
       "Theatre North Launceston": 22,
       "Eventbrite Launceston": 18,
       "Huon Valley Council": 17,
-      "Burnie City Council": 15,
+      "Burnie City Council": 16,
       "MyState Bank Arena": 15,
       "East Coast Tasmania": 12,
-      "Devonport City Council": 10,
-      "Humanitix Launceston": 9,
-      "Humanitix Hobart": 8,
+      "Devonport City Council": 11,
+      "Humanitix Launceston": 11,
+      "Humanitix Hobart": 9,
       "Glenorchy City Council": 6,
-      "City of Clarence": 5,
+      "City of Clarence": 4,
       "Theatre Royal Hobart": 4,
       "King Island Tourism": 3,
       "City of Hobart": 2,
@@ -302,8 +302,8 @@
     },
     "regions": {
       "Hobart & South": 96,
-      "Launceston & North": 50,
-      "North West": 25,
+      "Launceston & North": 52,
+      "North West": 27,
       "East Coast": 12,
       "West Coast": 0,
       "Central Tasmania": 0,
@@ -321,7 +321,7 @@
       "nextWeekendStart": "2026-12-05",
       "nextWeekendEnd": "2026-12-06",
       "todayOrTomorrow": 30,
-      "thisWeekend": 32,
+      "thisWeekend": 34,
       "townsTodayOrTomorrow": {
         "Huonville": 12,
         "Hobart": 6,
@@ -334,8 +334,8 @@
       },
       "regionsThisWeekend": {
         "Hobart & South": 22,
-        "Launceston & North": 6,
-        "North West": 1,
+        "Launceston & North": 7,
+        "North West": 2,
         "East Coast": 2,
         "West Coast": 0,
         "Central Tasmania": 0,
@@ -349,21 +349,21 @@
       ]
     },
     "ticketLinkChecks": {
-      "missingOrOlderThan30Days": 9
+      "missingOrOlderThan30Days": 11
     },
     "sourceRegionalMix": {
       "Hobart & South / Eventbrite Hobart": 39,
       "Launceston & North / Theatre North Launceston": 22,
       "Launceston & North / Eventbrite Launceston": 18,
       "Hobart & South / Huon Valley Council": 17,
+      "North West / Burnie City Council": 16,
       "Hobart & South / MyState Bank Arena": 15,
-      "North West / Burnie City Council": 15,
       "East Coast / East Coast Tasmania": 12,
-      "North West / Devonport City Council": 10,
-      "Launceston & North / Humanitix Launceston": 9,
-      "Hobart & South / Humanitix Hobart": 8,
+      "Launceston & North / Humanitix Launceston": 11,
+      "North West / Devonport City Council": 11,
+      "Hobart & South / Humanitix Hobart": 9,
       "Hobart & South / Glenorchy City Council": 6,
-      "Hobart & South / City of Clarence": 5,
+      "Hobart & South / City of Clarence": 4,
       "Hobart & South / Theatre Royal Hobart": 4,
       "King Island / King Island Tourism": 3,
       "Hobart & South / City of Hobart": 2,
