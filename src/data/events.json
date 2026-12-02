@@ -2719,7 +2719,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-02",
+    "lastChecked": "2026-12-03",
     "startTime": "10:00",
     "endTime": "14:00"
   },
@@ -3722,13 +3722,26 @@
     "sourceUrl": "https://www.eventbrite.com.au/d/australia--launceston/events/",
     "sourceName": "Eventbrite Launceston",
     "image": {
-      "url": "/images/categories/events.svg",
-      "alt": "Launceston BeerFest NYE – 30 & 31 December event category image",
-      "attribution": "TassieNow",
-      "license": "Site artwork",
-      "licenseUrl": null,
-      "sourceUrl": null,
-      "isFallback": true
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Launceston_Royal_Park_Playground.jpg/1280px-Launceston_Royal_Park_Playground.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Launceston_Royal_Park_Playground.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "Mattinbgn ( talk · contribs )",
+      "alt": "Royal Park, Launceston — venue photograph, not the advertised event",
+      "mediaType": "contextual",
+      "caption": "Venue photograph: Royal Park, Launceston. This does not depict the advertised event.",
+      "sourceMethod": "commons-venue",
+      "isFallback": false,
+      "matchEvidence": {
+        "verified": true,
+        "verifiedType": "contextual",
+        "venue": "Royal Park",
+        "town": "Launceston",
+        "sourceFileTitle": "File:Launceston Royal Park Playground.jpg",
+        "sourceFilePage": "https://commons.wikimedia.org/wiki/File:Launceston_Royal_Park_Playground.jpg",
+        "checkedAt": "2026-12-02",
+        "evidence": "Full venue name in Commons file title and Tasmania/town in source description"
+      }
     },
     "status": "active",
     "lastChecked": "2026-11-20",
@@ -6047,38 +6060,5 @@
     "status": "active",
     "lastChecked": "2026-10-21",
     "ticketLastChecked": "2026-11-28"
-  },
-  {
-    "slug": "book-market-burnie-emu-bay-lions-club-2026-12-05-wivenhoe",
-    "name": "Book Market : Burnie Emu Bay Lions Club",
-    "town": "Wivenhoe",
-    "region": "North West",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "categories": [
-      "Events",
-      "Markets"
-    ],
-    "venue": "Wivenhoe Shed, Smith and Angelsea Street, Wivenhoe, 7320,",
-    "summary": "Book Market : Burnie Emu Bay Lions Club in Wivenhoe. The council lists this session for 2026-12-05; check the source for changes.",
-    "eventUrl": "https://www.burnie.tas.gov.au/Community/Whats-On-Events/2026/Book-Market-Burnie-Emu-Bay-Lions-Club",
-    "sourceUrl": "https://www.burnie.tas.gov.au/Community/Whats-On-Events/2026/Book-Market-Burnie-Emu-Bay-Lions-Club",
-    "sourceName": "Burnie City Council",
-    "status": "active",
-    "lastChecked": "2026-12-03",
-    "discovery": {
-      "sourceId": "burnie-marketplace",
-      "method": "council-calendar",
-      "verifiedAt": "2026-12-03"
-    },
-    "image": {
-      "url": "/images/categories/markets.svg",
-      "alt": "Book Market : Burnie Emu Bay Lions Club market illustration",
-      "attribution": "TassieNow",
-      "license": "Site artwork",
-      "isFallback": true
-    },
-    "startTime": "10:00",
-    "endTime": "12:00"
   }
 ]
