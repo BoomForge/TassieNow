@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T15:21:24.088Z",
+  "checkedAt": "2026-12-03T20:00:40.625Z",
   "added": [],
   "addedEvents": [
     "book-market-burnie-emu-bay-lions-club-2026-12-05-wivenhoe"
@@ -36,7 +36,7 @@
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/events/?_product_type=markets",
       "pagesFetched": 7,
-      "candidatesFound": 11,
+      "candidatesFound": 10,
       "errors": []
     },
     {
@@ -44,7 +44,7 @@
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
       "pagesFetched": 6,
-      "candidatesFound": 41,
+      "candidatesFound": 40,
       "errors": [
         {
           "url": "https://hobartandbeyond.com.au/event/judbury-market",
@@ -96,8 +96,8 @@
     "failedSources": 1
   },
   "run": {
-    "id": "46913261960",
+    "id": "47191003513",
     "event": "schedule",
-    "sourceCommit": "4971811a49365a9afed1b097716fce6de1e1eb70"
+    "sourceCommit": "355af91e6f8fa992d3eacbdfc62127f1371cc229"
   }
 }
