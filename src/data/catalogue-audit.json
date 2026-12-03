@@ -30,8 +30,8 @@
         "percent": 17.6
       },
       "officialSourceCoverage": {
-        "count": 293,
-        "percent": 13.7
+        "count": 292,
+        "percent": 13.6
       },
       "verifiedOfficialSourceCoverage": {
         "count": 273,
@@ -48,15 +48,15 @@
         "percent": 19.4
       },
       "recurringSchedule": {
-        "count": 126,
-        "percent": 5.9
+        "count": 125,
+        "percent": 5.8
       },
       "phone": {
-        "count": 397,
+        "count": 396,
         "percent": 18.5
       },
       "email": {
-        "count": 210,
+        "count": 209,
         "percent": 9.8
       },
       "address": {
@@ -64,8 +64,8 @@
         "percent": 24
       },
       "bookingUrl": {
-        "count": 169,
-        "percent": 7.9
+        "count": 119,
+        "percent": 5.6
       },
       "fee": {
         "count": 28,
@@ -91,9 +91,9 @@
     },
     "qualityTiers": {
       "standard": 776,
-      "strong": 623,
+      "strong": 624,
       "low": 468,
-      "featured": 276
+      "featured": 275
     },
     "regions": {
       "Hobart & South": 779,
@@ -215,13 +215,13 @@
     }
   },
   "events": {
-    "active": 177,
+    "active": 176,
     "media": {
       "licensedHeroCoverage": {
         "count": 50,
-        "percent": 28.2
+        "percent": 28.4
       },
-      "stillUsingCategoryArtwork": 127,
+      "stillUsingCategoryArtwork": 126,
       "bySource": {
         "verified-event-venue": 33,
         "verified-event-activity": 11,
@@ -244,7 +244,7 @@
         },
         "North West": {
           "count": 2,
-          "percent": 7.4
+          "percent": 7.7
         },
         "East Coast": {
           "count": 0,
@@ -270,11 +270,11 @@
     },
     "ticketCoverage": {
       "count": 78,
-      "percent": 44.1
+      "percent": 44.3
     },
     "priceCoverage": {
       "count": 51,
-      "percent": 28.8
+      "percent": 29
     },
     "providers": {
       "Eventbrite": 43,
@@ -285,7 +285,7 @@
     "sources": {
       "Eventbrite Hobart": 33,
       "Theatre North Launceston": 21,
-      "Burnie City Council": 17,
+      "Burnie City Council": 16,
       "Huon Valley Council": 16,
       "MyState Bank Arena": 15,
       "Eventbrite Launceston": 14,
@@ -302,7 +302,7 @@
     "regions": {
       "Hobart & South": 87,
       "Launceston & North": 47,
-      "North West": 27,
+      "North West": 26,
       "East Coast": 13,
       "West Coast": 0,
       "Central Tasmania": 0,
@@ -319,8 +319,8 @@
       "tomorrow": "2026-12-05",
       "nextWeekendStart": "2026-12-05",
       "nextWeekendEnd": "2026-12-06",
-      "todayOrTomorrow": 43,
-      "thisWeekend": 35,
+      "todayOrTomorrow": 42,
+      "thisWeekend": 34,
       "townsTodayOrTomorrow": {
         "Huonville": 15,
         "Hobart": 11,
@@ -333,13 +333,12 @@
         "Devonport": 1,
         "Glengarry": 1,
         "Rosny Park": 1,
-        "St John Street": 1,
-        "Wivenhoe": 1
+        "St John Street": 1
       },
       "regionsThisWeekend": {
         "Hobart & South": 23,
         "Launceston & North": 7,
-        "North West": 2,
+        "North West": 1,
         "East Coast": 2,
         "West Coast": 0,
         "Central Tasmania": 0,
@@ -358,8 +357,8 @@
     "sourceRegionalMix": {
       "Hobart & South / Eventbrite Hobart": 33,
       "Launceston & North / Theatre North Launceston": 21,
-      "North West / Burnie City Council": 17,
       "Hobart & South / Huon Valley Council": 16,
+      "North West / Burnie City Council": 16,
       "Hobart & South / MyState Bank Arena": 15,
       "Launceston & North / Eventbrite Launceston": 14,
       "East Coast / East Coast Tasmania": 13,

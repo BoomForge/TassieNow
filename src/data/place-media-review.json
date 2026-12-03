@@ -13525,5 +13525,33 @@
         "observedAt": "2026-12-01T10:00:53.425Z"
       }
     ]
+  },
+  "kentish-museum": {
+    "name": "Kentish Museum",
+    "town": "Sheffield",
+    "candidates": [
+      {
+        "id": "commons-geo:57727824",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kentish_Visitor_Information_Centre_-_2013.04_-_panoramio.jpg/1280px-Kentish_Visitor_Information_Centre_-_2013.04_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Kentish_Visitor_Information_Centre_-_2013.04_-_panoramio.jpg",
+        "title": "Kentish Visitor Information Centre - 2013.04 - panoramio.jpg",
+        "credit": "rheins",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "provider": "Wikimedia Commons GeoData",
+        "rights": "independent-verification-needed",
+        "identity": "candidate-not-verified",
+        "reason": "Distinctive name words and nearby geotag; exact identity needs review",
+        "evidence": {
+          "nearbyGeotag": true,
+          "searchRadiusMetres": 350,
+          "matchedWords": [
+            "kentish"
+          ],
+          "localityInMetadata": true
+        },
+        "observedAt": "2026-12-03T20:36:46.666Z"
+      }
+    ]
   }
 }
