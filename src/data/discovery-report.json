@@ -1,9 +1,7 @@
 {
-  "checkedAt": "2026-12-03T20:00:40.625Z",
+  "checkedAt": "2026-12-05T01:26:25.962Z",
   "added": [],
-  "addedEvents": [
-    "book-market-burnie-emu-bay-lions-club-2026-12-05-wivenhoe"
-  ],
+  "addedEvents": [],
   "correctedEvents": [],
   "updated": [],
   "sources": [
@@ -27,8 +25,8 @@
       "id": "burnie-marketplace",
       "name": "Burnie City Council",
       "url": "https://www.burnie.tas.gov.au/Community/Whats-On-Events/Marketplace",
-      "pagesFetched": 3,
-      "candidatesFound": 4,
+      "pagesFetched": 2,
+      "candidatesFound": 2,
       "errors": []
     },
     {
@@ -72,8 +70,8 @@
       "id": "huon-valley-markets",
       "name": "Huon Valley Council",
       "url": "https://www.huonvalley.tas.gov.au/events/",
-      "pagesFetched": 4,
-      "candidatesFound": 6,
+      "pagesFetched": 3,
+      "candidatesFound": 4,
       "errors": []
     },
     {
@@ -91,13 +89,13 @@
     "existing": 56,
     "added": 0,
     "events": 4,
-    "addedEvents": 1,
+    "addedEvents": 0,
     "updated": 0,
     "failedSources": 1
   },
   "run": {
-    "id": "47191003513",
+    "id": "47461174326",
     "event": "schedule",
-    "sourceCommit": "355af91e6f8fa992d3eacbdfc62127f1371cc229"
+    "sourceCommit": "b802c8261ecf5a570f36e356847be095c2f12bed"
   }
 }
