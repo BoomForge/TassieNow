@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:46:04.301Z",
+  "generatedAt": "2026-12-05T21:28:59.506Z",
   "source": "Observed GitHub Actions and HTTP requests",
   "workflows": [
     {
@@ -13,10 +13,10 @@
     {
       "name": "events.yml",
       "status": "ok",
-      "lastScheduled": "2026-12-05T07:33:33Z",
+      "lastScheduled": "2026-12-05T20:21:51Z",
       "lastResult": "success",
-      "lastRunAt": "2026-12-05T07:33:33Z",
-      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47494656011"
+      "lastRunAt": "2026-12-05T20:21:51Z",
+      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47564965343"
     },
     {
       "name": "catalogue-quality.yml",
@@ -37,10 +37,10 @@
     {
       "name": "auto-photo-sources.yml",
       "status": "ok",
-      "lastScheduled": "2026-12-05T03:08:48Z",
+      "lastScheduled": "2026-12-05T18:26:17Z",
       "lastResult": "success",
-      "lastRunAt": "2026-12-05T03:08:48Z",
-      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47471587301"
+      "lastRunAt": "2026-12-05T18:26:17Z",
+      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47553702573"
     },
     {
       "name": "place-photo-research.yml",
@@ -53,42 +53,42 @@
     {
       "name": "verify-published-photos.yml",
       "status": "ok",
-      "lastScheduled": "2026-12-04T06:19:17Z",
+      "lastScheduled": "2026-12-05T14:40:38Z",
       "lastResult": "success",
-      "lastRunAt": "2026-12-05T02:39:10Z",
-      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47468801968"
+      "lastRunAt": "2026-12-05T14:40:38Z",
+      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47531868457"
     },
     {
       "name": "verify-published-event-images.yml",
       "status": "ok",
-      "lastScheduled": "2026-12-04T06:22:53Z",
+      "lastScheduled": "2026-12-05T14:43:53Z",
       "lastResult": "success",
-      "lastRunAt": "2026-12-05T07:37:08Z",
-      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47494959741"
+      "lastRunAt": "2026-12-05T20:25:15Z",
+      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47565301677"
     },
     {
       "name": "verify-event-artwork.yml",
       "status": "ok",
-      "lastScheduled": "2026-12-04T06:23:35Z",
+      "lastScheduled": "2026-12-05T14:44:33Z",
       "lastResult": "success",
-      "lastRunAt": "2026-12-05T07:37:10Z",
-      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47494961622"
+      "lastRunAt": "2026-12-05T20:25:16Z",
+      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47565304078"
     },
     {
       "name": "verify-event-image-files.yml",
       "status": "ok",
-      "lastScheduled": "2026-12-04T06:16:01Z",
+      "lastScheduled": "2026-12-05T14:39:10Z",
       "lastResult": "success",
-      "lastRunAt": "2026-12-05T02:39:14Z",
-      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47468808956"
+      "lastRunAt": "2026-12-05T14:39:10Z",
+      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47531728941"
     },
     {
       "name": "verify-market-photo-access.yml",
       "status": "ok",
-      "lastScheduled": "2026-12-04T06:17:48Z",
+      "lastScheduled": "2026-12-05T14:40:04Z",
       "lastResult": "success",
-      "lastRunAt": "2026-12-04T06:17:48Z",
-      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47280209684"
+      "lastRunAt": "2026-12-05T14:40:04Z",
+      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47531810376"
     },
     {
       "name": "event-photo-research.yml",
@@ -109,10 +109,10 @@
     {
       "name": "automation-health.yml",
       "status": "ok",
-      "lastScheduled": "2026-12-05T08:53:19Z",
+      "lastScheduled": "2026-12-05T21:12:36Z",
       "lastResult": "success",
-      "lastRunAt": "2026-12-05T08:53:19Z",
-      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47501376548"
+      "lastRunAt": "2026-12-05T21:12:36Z",
+      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47569857059"
     },
     {
       "name": "indexnow.yml",
@@ -135,12 +135,12 @@
       "status": "ok",
       "lastScheduled": null,
       "lastResult": "success",
-      "lastRunAt": "2026-12-04T04:42:00Z",
-      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47268477073"
+      "lastRunAt": "2026-12-05T12:27:21Z",
+      "url": "https://github.com/BoomForge/TassieNow/actions/runs/47519733668"
     }
   ],
   "site": {
-    "status": "ok",
+    "status": "failed",
     "checks": [
       {
         "name": "Homepage",
@@ -148,7 +148,7 @@
         "status": "ok",
         "httpCode": 200,
         "contentType": "text/html; charset=utf-8",
-        "cloudflareRay": "a6521f28aeade818-ORD"
+        "cloudflareRay": "a65624d2df2f87a6-IAD"
       },
       {
         "name": "Food discovery",
@@ -156,7 +156,7 @@
         "status": "ok",
         "httpCode": 200,
         "contentType": "text/html; charset=utf-8",
-        "cloudflareRay": "a6521f28aaf07514-ORD"
+        "cloudflareRay": "a65624d2cbc89c11-IAD"
       },
       {
         "name": "Service status",
@@ -164,7 +164,7 @@
         "status": "ok",
         "httpCode": 200,
         "contentType": "text/html; charset=utf-8",
-        "cloudflareRay": "a6521f28afaf9d53-ORD"
+        "cloudflareRay": "a65624d2dc93aa47-IAD"
       },
       {
         "name": "Robots",
@@ -172,7 +172,7 @@
         "status": "ok",
         "httpCode": 200,
         "contentType": "text/plain; charset=utf-8",
-        "cloudflareRay": "a6521f28aa9bb33f-ORD"
+        "cloudflareRay": "a65624d2ddcb356e-IAD"
       },
       {
         "name": "Sitemap",
@@ -180,7 +180,7 @@
         "status": "ok",
         "httpCode": 200,
         "contentType": "application/xml",
-        "cloudflareRay": "a6521f28acd08ce1-ORD"
+        "cloudflareRay": "a65624d2c85f9172-IAD"
       },
       {
         "name": "Markets freshness",
@@ -188,46 +188,52 @@
         "status": "ok",
         "httpCode": 200,
         "contentType": "text/html; charset=utf-8",
-        "cloudflareRay": "a6521f2899460ea2-ORD"
+        "cloudflareRay": "a65624d2dd4d0739-IAD"
       },
       {
         "name": "Build date",
         "path": "/data/site-build-date.json",
-        "status": "ok",
+        "status": "failed",
         "httpCode": 200,
         "contentType": "application/json",
-        "cloudflareRay": "a6521f289a7e98b8-ORD",
-        "publishedDay": "2026-12-05"
+        "cloudflareRay": "a65624d2cd57f4b5-IAD",
+        "publishedDay": "2026-12-05",
+        "problem": "Static calendar checkpoint is stale or invalid: daily Pages deployment may be blocked"
       }
     ]
   },
   "failures": [
+    {
+      "component": "event-photo-research.yml",
+      "status": "scheduled-run-failed",
+      "action": "https://github.com/BoomForge/TassieNow/actions/runs/47467359348"
+    },
     {
       "component": "quality.yml",
       "status": "scheduled-run-failed",
       "action": "https://github.com/BoomForge/TassieNow/actions/runs/47464309586"
     },
     {
-      "component": "event-photo-research.yml",
-      "status": "scheduled-run-failed",
-      "action": "https://github.com/BoomForge/TassieNow/actions/runs/47467359348"
+      "component": "Public Build date",
+      "status": "failed",
+      "action": "Inspect Cloudflare deployment, TLS and route: /data/site-build-date.json"
     }
   ],
   "imageCoverage": {
-    "activeEvents": 181,
-    "publishedEventPhotos": 49,
-    "auditedPublishedPhotos": 49
+    "activeEvents": 191,
+    "publishedEventPhotos": 47,
+    "auditedPublishedPhotos": 47
   },
   "photoSourceDiscovery": {
     "linkedPlacePages": 71,
-    "linkedEventPages": 477,
-    "scannedRecords": 1001,
-    "lastSourceScan": "2026-12-05T03:08:56.298Z",
+    "linkedEventPages": 484,
+    "scannedRecords": 1008,
+    "lastSourceScan": "2026-12-05T18:26:29.387Z",
     "realHeroPhotosAddedByLinks": 0
   },
   "aiopsClosures": {
     "schema": "tassienow-aiops-live-closure-v1",
-    "checkedAt": "2026-12-05T09:46:05.746Z",
+    "checkedAt": "2026-12-05T21:29:00.883Z",
     "base": "https://tassienow.com",
     "scope": "11 existing TassieNow source-repaired Pixelwolf AI Ops cards; observed live HTML + redirect",
     "cards": [
@@ -295,7 +301,7 @@
             "location": "/event/mental-as-anything-new-year-and-8217-s-day-at-craigie-knowe-vineyard-2027-01-01-cranbrook/"
           }
         ],
-        "observed_at_utc": "2026-12-05T09:46:06.043Z",
+        "observed_at_utc": "2026-12-05T21:29:01.185Z",
         "expected": {
           "name_contains": "Mental As Anything:",
           "startDate": "2027-01-01",
@@ -336,37 +342,16 @@
       },
       {
         "card_id": "work-20261015-577bb272489e347e",
-        "status": "live_verified",
-        "checks": [
-          {
-            "name": "source_current",
-            "pass": true
-          },
-          {
-            "name": "live_event_jsonld",
-            "pass": true,
-            "http_code": 200,
-            "observed_date": "2026-12-05",
-            "observed_town": "Cranbrook",
-            "observed_venue": "Craigie Knowe Vineyard"
-          },
-          {
-            "name": "old_event_redirect",
-            "pass": true,
-            "http_code": 301,
-            "location": "/event/19-twenty-live-at-craigie-knowe-vineyard-2026-12-05-cranbrook/"
-          }
-        ],
-        "observed_at_utc": "2026-12-05T09:46:06.378Z",
+        "status": "unverified",
+        "checks": [],
+        "observed_at_utc": null,
         "expected": {
           "name_contains": "19-Twenty live",
           "startDate": "2026-12-05",
           "town": "Cranbrook",
           "venue": "Craigie Knowe Vineyard"
         },
-        "url": "https://tassienow.com/event/19-twenty-live-at-craigie-knowe-vineyard-2026-12-05-cranbrook/",
-        "source_slug": "19-twenty-live-at-craigie-knowe-vineyard-2026-12-05-cranbrook",
-        "legacy_url": "https://tassienow.com/event/19-twenty-live-at-craigie-knowe-vineyard-2026-12-05-st-helens/"
+        "reason": "source_cardinality_0"
       },
       {
         "card_id": "work-20261015-5de3c3d774a5b634",
@@ -471,7 +456,7 @@
             "location": "/event/the-beatles-show-red-and-038-blue-boxing-day-craigie-knowe-vineyard-2026-12-26-cranbrook/"
           }
         ],
-        "observed_at_utc": "2026-12-05T09:46:06.548Z",
+        "observed_at_utc": "2026-12-05T21:29:01.685Z",
         "expected": {
           "name_contains": "The Beatles Show:",
           "startDate": "2026-12-26",
@@ -483,7 +468,7 @@
         "legacy_url": "https://tassienow.com/event/the-beatles-show-red-and-038-blue-boxing-day-craigie-knowe-vineyard-2026-12-26-st-helens/"
       }
     ],
-    "live_verified_count": 3,
-    "unverified_count": 8
+    "live_verified_count": 2,
+    "unverified_count": 9
   }
 }
