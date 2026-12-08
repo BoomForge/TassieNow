@@ -23,7 +23,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "huon-valley-alphabet-mafia-2026-01-05-huonville",
@@ -49,7 +50,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "cygnet-men-s-circle-2026-01-14-huonville",
@@ -75,7 +77,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "rock-and-rhyme-at-huonville-library-2026-01-14-huonville",
@@ -85,7 +88,8 @@
     "startDate": "2026-01-14",
     "endDate": "2026-12-09",
     "categories": [
-      "Events"
+      "Events",
+      "Free"
     ],
     "summary": "Rock and Rhyme at Huonville Library in Huonville. Check the official event listing for current times, venue, accessibility and booking details.",
     "eventUrl": "https://www.huonvalley.tas.gov.au/event/rock-and-rhyme-and-storytime-at-huonville-library/",
@@ -112,7 +116,15 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08",
+    "ticketUrl": "https://www.eventbrite.com/e/rock-and-rhyme-and-storytime-at-huonville-library-tickets-862619898337?aff=ebdsoporgprofile&amp;keep_tld=1",
+    "ticketProvider": "Eventbrite",
+    "bookingRequired": true,
+    "priceFrom": 0,
+    "priceTo": 0,
+    "priceCurrency": "AUD",
+    "availability": "InStock",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "herbalists-without-borders-2026-01-16-huonville",
@@ -138,7 +150,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "franklin-movie-nights-2026-02-01-huonville",
@@ -175,7 +188,8 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "smoother-movers-strength-training-program-2026-02-02-huonville",
@@ -201,7 +215,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "huon-valley-quilters-2026-07-14-huonville",
@@ -227,7 +242,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "oxy-moron-games-2026-07-14-huonville",
@@ -253,7 +269,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "little-swans-playgroup-2026-09-03-huonville",
@@ -500,6 +517,94 @@
     "ticketLastChecked": "2026-12-08"
   },
   {
+    "slug": "dot-end-of-year-party-2026-12-08-hobart",
+    "name": "DOT End of Year Party",
+    "town": "Hobart",
+    "region": "Hobart & South",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "categories": [
+      "Events"
+    ],
+    "summary": "DOT End of Year Party in Hobart. Check the source for current times, venue details and availability.",
+    "eventUrl": "https://events.humanitix.com/dot-end-of-year-party",
+    "sourceUrl": "https://humanitix.com/events/au--hobart--7000",
+    "sourceName": "Humanitix Hobart",
+    "image": {
+      "url": "/images/categories/events.svg",
+      "alt": "DOT End of Year Party event category image",
+      "attribution": "TassieNow",
+      "license": "Site artwork",
+      "licenseUrl": null,
+      "sourceUrl": null,
+      "isFallback": true
+    },
+    "status": "active",
+    "lastChecked": "2026-12-08",
+    "ticketUrl": "https://events.humanitix.com/dot-end-of-year-party",
+    "ticketProvider": "Humanitix",
+    "bookingRequired": true
+  },
+  {
+    "slug": "fashion-for-fillies-expo-2026-12-08-launceston",
+    "name": "Fashion for Fillies Expo",
+    "town": "Launceston",
+    "region": "Launceston & North",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "categories": [
+      "Events"
+    ],
+    "summary": "Fashion for Fillies Expo in Launceston. Check the source for current times, venue details and availability.",
+    "eventUrl": "https://events.humanitix.com/fashion-for-fillies-expo",
+    "sourceUrl": "https://humanitix.com/au/events/au--tas--launceston",
+    "sourceName": "Humanitix Launceston",
+    "image": {
+      "url": "/images/categories/events.svg",
+      "alt": "Fashion for Fillies Expo event category image",
+      "attribution": "TassieNow",
+      "license": "Site artwork",
+      "licenseUrl": null,
+      "sourceUrl": null,
+      "isFallback": true
+    },
+    "status": "active",
+    "lastChecked": "2026-12-08",
+    "ticketUrl": "https://events.humanitix.com/fashion-for-fillies-expo",
+    "ticketProvider": "Humanitix",
+    "bookingRequired": true
+  },
+  {
+    "slug": "festival-of-bright-ideas-2027-2026-12-08-hobart",
+    "name": "Festival of Bright Ideas 2027",
+    "town": "Hobart",
+    "region": "Hobart & South",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "categories": [
+      "Events",
+      "Music"
+    ],
+    "summary": "Festival of Bright Ideas 2027 in Hobart. Check the source for current times, venue details and availability.",
+    "eventUrl": "https://events.humanitix.com/festival-of-bright-ideas-2027",
+    "sourceUrl": "https://humanitix.com/events/au--hobart--7000",
+    "sourceName": "Humanitix Hobart",
+    "image": {
+      "url": "/images/categories/events.svg",
+      "alt": "Festival of Bright Ideas 2027 event category image",
+      "attribution": "TassieNow",
+      "license": "Site artwork",
+      "licenseUrl": null,
+      "sourceUrl": null,
+      "isFallback": true
+    },
+    "status": "active",
+    "lastChecked": "2026-12-08",
+    "ticketUrl": "https://events.humanitix.com/festival-of-bright-ideas-2027",
+    "ticketProvider": "Humanitix",
+    "bookingRequired": true
+  },
+  {
     "slug": "hbr-press-webinar-the-scientific-mindset-2026-12-08-hobart",
     "name": "HBR Press Webinar: The Scientific Mindset",
     "town": "Hobart",
@@ -527,64 +632,6 @@
     "ticketUrl": "https://www.eventbrite.com/e/hbr-press-webinar-the-scientific-mindset-tickets-2003821631441?aff=ebdssbcitybrowse",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-08"
-  },
-  {
-    "slug": "iga-launceston-city-community-christmas-2026-2026-12-08-launceston",
-    "name": "IGA Launceston City Community Christmas 2026",
-    "town": "Launceston",
-    "region": "Launceston & North",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-08",
-    "categories": [
-      "Events"
-    ],
-    "summary": "IGA Launceston City Community Christmas 2026 in Launceston. Check the source for current times, venue details and availability.",
-    "eventUrl": "https://events.humanitix.com/iga-launceston-city-community-christmas-2026",
-    "sourceUrl": "https://humanitix.com/au/events/au--tas--launceston",
-    "sourceName": "Humanitix Launceston",
-    "image": {
-      "url": "/images/categories/events.svg",
-      "alt": "IGA Launceston City Community Christmas 2026 event category image",
-      "attribution": "TassieNow",
-      "license": "Site artwork",
-      "licenseUrl": null,
-      "sourceUrl": null,
-      "isFallback": true
-    },
-    "status": "active",
-    "lastChecked": "2026-12-08",
-    "ticketUrl": "https://events.humanitix.com/iga-launceston-city-community-christmas-2026",
-    "ticketProvider": "Humanitix",
-    "bookingRequired": true,
-    "availability": "InStock",
-    "ticketLastChecked": "2026-12-08"
-  },
-  {
-    "slug": "locale-design-exhibition-pop-up-2026-12-08-hobart",
-    "name": "Locale - Design + Exhibition + Pop-up",
-    "town": "Hobart",
-    "region": "Hobart & South",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-08",
-    "categories": [
-      "Events"
-    ],
-    "summary": "Locale - Design + Exhibition + Pop-up in Hobart. Check the official event listing for current times, venue, accessibility and booking details.",
-    "eventUrl": "https://www.hobartcity.com.au/Things-To-Do/Upcoming-events/Locale-Design-Exhibition-Pop-up",
-    "sourceUrl": "https://www.hobartcity.com.au/Things-To-Do/Upcoming-events",
-    "sourceName": "City of Hobart",
-    "image": {
-      "url": "/images/categories/events.svg",
-      "alt": "Locale - Design + Exhibition + Pop-up event category image",
-      "attribution": "TassieNow",
-      "license": "Site artwork",
-      "licenseUrl": null,
-      "sourceUrl": null,
-      "isFallback": true
-    },
-    "status": "active",
-    "lastChecked": "2026-12-08",
     "ticketLastChecked": "2026-12-08"
   },
   {
@@ -871,8 +918,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08",
-    "ticketLastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08"
   },
   {
     "slug": "coping-with-chronic-illness-and-mental-health-challenges-2026-12-09-hobart",
@@ -903,6 +949,32 @@
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
     "ticketLastChecked": "2026-12-08"
+  },
+  {
+    "slug": "locale-design-exhibition-pop-up-2026-12-09-hobart",
+    "name": "Locale - Design + Exhibition + Pop-up",
+    "town": "Hobart",
+    "region": "Hobart & South",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-09",
+    "categories": [
+      "Events"
+    ],
+    "summary": "Locale - Design + Exhibition + Pop-up in Hobart. Check the official event listing for current times, venue, accessibility and booking details.",
+    "eventUrl": "https://www.hobartcity.com.au/Things-To-Do/Upcoming-events/Locale-Design-Exhibition-Pop-up",
+    "sourceUrl": "https://www.hobartcity.com.au/Things-To-Do/Upcoming-events",
+    "sourceName": "City of Hobart",
+    "image": {
+      "url": "/images/categories/events.svg",
+      "alt": "Locale - Design + Exhibition + Pop-up event category image",
+      "attribution": "TassieNow",
+      "license": "Site artwork",
+      "licenseUrl": null,
+      "sourceUrl": null,
+      "isFallback": true
+    },
+    "status": "active",
+    "lastChecked": "2026-12-08"
   },
   {
     "slug": "managing-height-safety-for-supervisors-launceston-2026-12-09-launceston",
@@ -998,8 +1070,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08",
-    "ticketLastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08"
   },
   {
     "slug": "the-canopy-burnie-2026-12-09-burnie",
@@ -1025,8 +1096,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08",
-    "ticketLastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08"
   },
   {
     "slug": "tour-the-teakle-poster-collection-remixing-the-archives-2026-12-09-hobart",
@@ -1084,8 +1154,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08",
-    "ticketLastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08"
   },
   {
     "slug": "burnie-rostrum-club-2026-12-10-burnie",
@@ -1111,8 +1180,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08",
-    "ticketLastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08"
   },
   {
     "slug": "cancelled-carr-villa-flora-reserve-working-bee-2026-12-10-launceston",
@@ -1138,8 +1206,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08",
-    "ticketLastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08"
   },
   {
     "slug": "frequency-the-secret-of-everything-screening-in-hobart-australia-2026-12-10-hobart",
@@ -1195,8 +1262,7 @@
     "startDate": "2026-12-10",
     "endDate": "2026-12-10",
     "categories": [
-      "Events",
-      "Family"
+      "Events"
     ],
     "summary": "Hobart Respects All: A Community Celebration on Human Rights Day in Hobart. Check the official event listing for current times, venue, accessibility and booking details.",
     "eventUrl": "https://www.hobartcity.com.au/Things-To-Do/Upcoming-events/Hobart-Respects-All-A-Community-Celebration-on-Human-Rights-Day",
@@ -1212,8 +1278,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08",
-    "ticketLastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08"
   },
   {
     "slug": "teaching-healthy-relationships-2026-12-10-hobart",
@@ -1269,8 +1334,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08",
-    "ticketLastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08"
   },
   {
     "slug": "chasing-astrid-live-in-hobart-2026-12-11-hobart",
@@ -1333,8 +1397,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08",
-    "ticketLastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08"
   },
   {
     "slug": "daniel-champagne-live-at-the-tramsheds-functions-centre-launceston-2026-12-11-launceston",
@@ -1441,8 +1504,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-08",
-    "ticketLastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08"
   },
   {
     "slug": "st-therese-2026-multi-cultural-christmas-carols-2026-12-11-glenorchy",
@@ -1510,8 +1572,7 @@
     "status": "active",
     "lastChecked": "2026-12-08",
     "venue": "Market Square Pavilion",
-    "address": "13-17 Oldaker Street, Devonport 7310",
-    "ticketLastChecked": "2026-12-08"
+    "address": "13-17 Oldaker Street, Devonport 7310"
   },
   {
     "slug": "workshop-r-murphy-adhs-im-erwachsenenalter-diagnostizieren-und-behandeln-2026-12-11-hobart",
@@ -1728,36 +1789,6 @@
     "ticketLastChecked": "2026-12-08"
   },
   {
-    "slug": "sat-dec-12-1pm-dot-end-of-year-party-north-hobart-2026-12-12-hobart",
-    "name": "SAT, DEC 12, 1PM DOT End of Year Party North Hobart",
-    "town": "Hobart",
-    "region": "Hobart & South",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-12",
-    "categories": [
-      "Events"
-    ],
-    "summary": "SAT, DEC 12, 1PM DOT End of Year Party North Hobart",
-    "eventUrl": "https://events.humanitix.com/dot-end-of-year-party",
-    "sourceUrl": "https://humanitix.com/events/au--hobart--7000",
-    "sourceName": "Humanitix Hobart",
-    "image": {
-      "url": "/images/categories/events.svg",
-      "alt": "SAT, DEC 12, 1PM DOT End of Year Party North Hobart event category image",
-      "attribution": "TassieNow",
-      "license": "Site artwork",
-      "licenseUrl": null,
-      "sourceUrl": null,
-      "isFallback": true
-    },
-    "status": "active",
-    "lastChecked": "2026-12-01",
-    "ticketUrl": "https://events.humanitix.com/dot-end-of-year-party?hxref=srf%3Aside%7Cmodel%3Ablend%7Ccpos%3A1%7Cgeo%3Aau--hobart--7000&hxchl=mkt-loc",
-    "ticketProvider": "Humanitix",
-    "bookingRequired": true,
-    "ticketLastChecked": "2026-12-08"
-  },
-  {
     "slug": "sewcials-at-the-redress-hub-creative-get-togethers-2026-12-12-launceston",
     "name": "Sewcials at The ReDress Hub - creative get-togethers",
     "town": "Launceston",
@@ -1818,8 +1849,7 @@
     "status": "active",
     "lastChecked": "2026-12-08",
     "startTime": "10:00",
-    "endTime": "14:00",
-    "ticketLastChecked": "2026-12-08"
+    "endTime": "14:00"
   },
   {
     "slug": "community-bake-days-2026-12-13-hobart",
@@ -1856,8 +1886,7 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-08",
-    "ticketLastChecked": "2026-12-08"
+    "lastChecked": "2026-12-08"
   },
   {
     "slug": "end-of-year-christmas-celebration-2026-12-13-launceston",
@@ -2955,6 +2984,50 @@
     },
     "status": "active",
     "lastChecked": "2026-12-08"
+  },
+  {
+    "slug": "iga-launceston-city-community-christmas-2026-2026-12-25-launceston",
+    "name": "IGA Launceston City Community Christmas 2026",
+    "town": "Launceston",
+    "region": "Launceston & North",
+    "startDate": "2026-12-25",
+    "endDate": "2026-12-25",
+    "categories": [
+      "Events"
+    ],
+    "summary": "IGA Launceston City Community Christmas 2026 in Launceston. Check the source for current times, venue details and availability.",
+    "venue": "Albert Hall",
+    "address": "Cnr of Tamar &, Cimitiere St, Launceston TAS 7250, Australia",
+    "eventUrl": "https://events.humanitix.com/iga-launceston-city-community-christmas-2026",
+    "sourceUrl": "https://humanitix.com/au/events/au--tas--launceston",
+    "sourceName": "Humanitix Launceston",
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Launceston_Albert_Hall_001.JPG/1280px-Launceston_Albert_Hall_001.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Launceston_Albert_Hall_001.JPG",
+      "attribution": "Mattinbgn",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "alt": "Albert Hall in Launceston — context only, not a picture of IGA Launceston City Community Christmas 2026",
+      "mediaType": "contextual",
+      "caption": "Venue photograph: Albert Hall, Launceston. This does not depict the advertised event.",
+      "sourceMethod": "verified-event-venue",
+      "isFallback": false,
+      "matchEvidence": {
+        "verified": true,
+        "verifiedType": "contextual",
+        "venue": "Albert Hall",
+        "town": "Launceston",
+        "eventName": "IGA Launceston City Community Christmas 2026",
+        "sourceFilePage": "https://commons.wikimedia.org/wiki/File:Launceston_Albert_Hall_001.JPG",
+        "locationEvidence": "Commons explicitly identifies Albert Hall in Launceston, Tasmania; photo dated 30 August 2015",
+        "checkedAt": "2026-10-11"
+      }
+    },
+    "status": "active",
+    "lastChecked": "2026-12-08",
+    "ticketUrl": "https://events.humanitix.com/iga-launceston-city-community-christmas-2026",
+    "ticketProvider": "Humanitix",
+    "bookingRequired": true
   },
   {
     "slug": "ecstatic-dance-launceston-summer-series-vol-2-2026-12-26-launceston",
@@ -4355,6 +4428,35 @@
     "lastChecked": "2026-12-08"
   },
   {
+    "slug": "tidal-27-festival-the-rivers-and-waterways-are-talking-2027-01-30-devonport",
+    "name": "tidal.27 festival: The rivers and waterways are talking",
+    "town": "Devonport",
+    "region": "North West",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-31",
+    "categories": [
+      "Events",
+      "Free"
+    ],
+    "summary": "tidal.27 festival: The rivers and waterways are talking Two days. Free art. One summer weekend in Devonport. When: Saturday 30 and Sunday 31 January 2027 Where: Devonport Regional Gallery and Market Square precinct, Devonport Cost: Free (bookings required for selected activities)",
+    "venue": "Market Square Pavilion",
+    "address": "13-17 Oldaker Street, Devonport 7310",
+    "eventUrl": "https://www.devonport.tas.gov.au/events/tidal-27-festival-the-rivers-and-waterways-are-talking/",
+    "sourceUrl": "https://www.devonport.tas.gov.au/whats-on-devonport/",
+    "sourceName": "Devonport City Council",
+    "image": {
+      "url": "/images/categories/events.svg",
+      "alt": "tidal.27 festival: The rivers and waterways are talking event category image",
+      "attribution": "TassieNow",
+      "license": "Site artwork",
+      "licenseUrl": null,
+      "sourceUrl": null,
+      "isFallback": true
+    },
+    "status": "active",
+    "lastChecked": "2026-12-08"
+  },
+  {
     "slug": "tasmania-jackjumpers-v-brisbane-bullets-2027-01-31-glenorchy",
     "name": "Tasmania JackJumpers v Brisbane Bullets",
     "town": "Glenorchy",
@@ -5207,7 +5309,7 @@
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "harry-manx-canada-live-at-hellenic-house-north-hobart-2027-03-06-hobart",
@@ -5240,7 +5342,7 @@
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "echo-festival-2027-03-12-swansea",
@@ -5270,7 +5372,7 @@
     "lastChecked": "2026-10-15",
     "venue": "13512 Tasman Hwy",
     "address": "13512 Tasman Hwy, Swansea TAS 7190",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "unmask-and-shine-retreat-2027-03-12-binalong-bay",
@@ -5299,7 +5401,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-03",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "the-1911-triangle-shirtwaist-factory-fire-in-ny-film-history-livestream-2027-03-13-hobart",
@@ -5329,7 +5431,7 @@
     "ticketUrl": "https://www.eventbrite.com/e/the-1911-triangle-shirtwaist-factory-fire-in-ny-film-history-livestream-tickets-1606367260719?aff=ebdssbcitybrowse",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "dulux-venetian-plaster-course-2027-03-17-newnham",
@@ -5361,7 +5463,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/dulux-venetian-plaster-course-tickets-1988825521673",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "tamar-ridge-x-turner-stillhouse-2027-03-20-rosevears",
@@ -5393,7 +5495,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/tamar-ridge-x-turner-stillhouse-tickets-2003746611053",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "denise-scott-tickety-boo-2027-04-02-launceston",
@@ -5425,7 +5527,7 @@
     "ticketUrl": "https://events.humanitix.com/denise-scott-tickety-boo",
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "kick-at-40-dellacoma-rio-and-the-australian-inxs-tribute-show-albert-hall-launceston-08-ap",
@@ -5468,7 +5570,7 @@
     "priceFrom": 55,
     "priceTo": 75,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "dolly-and-kenny-forever-2027-04-10-launceston",
@@ -5514,7 +5616,7 @@
     "priceFrom": 67.5,
     "priceTo": 79,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "chicago-teen-edition-2027-04-14-launceston",
@@ -5547,7 +5649,7 @@
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "delta-goodrem-pure-world-tour-2027-04-26-glenorchy",
@@ -5594,7 +5696,7 @@
     "priceFrom": 99.9,
     "priceTo": 611.6,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "non-profit-governance-training-hobart-april-2027-2027-04-28-hobart",
@@ -5625,7 +5727,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/non-profit-governance-training-hobart-april-2027-registration-2005738692422",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "watch-online-dr-laura-arnold-leibman-with-dr-toni-pitock-2027-05-18-hobart",
@@ -5655,7 +5757,7 @@
     "ticketUrl": "https://www.eventbrite.com/e/watch-online-dr-laura-arnold-leibman-with-dr-toni-pitock-tickets-1981796709306?aff=ebdssbcitybrowse",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "godspell-australian-musical-theatre-festival-st-john-s-anglican-church-launceston-19-may-2",
@@ -5682,7 +5784,11 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-07"
+    "lastChecked": "2026-12-07",
+    "priceFrom": 20,
+    "priceTo": 70,
+    "priceCurrency": "AUD",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "tragic-a-song-cycle-by-indy-angel-australian-musical-theatre-festival-albert-hall-launcest",
@@ -5722,7 +5828,11 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-07"
+    "lastChecked": "2026-12-07",
+    "priceFrom": 20,
+    "priceTo": 70,
+    "priceCurrency": "AUD",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "sweet-charity-australian-musical-theatre-festival-albert-hall-launceston-21-may-2027-05-21",
@@ -5762,7 +5872,11 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-07"
+    "lastChecked": "2026-12-07",
+    "priceFrom": 25,
+    "priceTo": 100,
+    "priceCurrency": "AUD",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "broadway-showstoppers-australian-musical-theatre-festival-albert-hall-launceston-22-may-20",
@@ -5802,7 +5916,11 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-07"
+    "lastChecked": "2026-12-07",
+    "priceFrom": 25,
+    "priceTo": 100,
+    "priceCurrency": "AUD",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "and-that-s-showbiz-kid-australian-musical-theatre-festival-albert-hall-launceston-23-may-2",
@@ -5842,7 +5960,11 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-07"
+    "lastChecked": "2026-12-07",
+    "priceFrom": 35,
+    "priceTo": 120,
+    "priceCurrency": "AUD",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "picnic-at-hanging-rock-the-musical-australian-musical-theatre-festival-albert-hall-launces",
@@ -5882,7 +6004,11 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-07"
+    "lastChecked": "2026-12-07",
+    "priceFrom": 20,
+    "priceTo": 70,
+    "priceCurrency": "AUD",
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "banff-mountain-film-festival-world-tour-2027-launceston-thurs-27-may-6-30pm-2027-05-27-lau",
@@ -5916,7 +6042,7 @@
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "uni-revue-2027-mad-tax-beyond-blunderdome-albert-hall-launceston-27-may-29-may-2027-05-27-",
@@ -5959,7 +6085,7 @@
     "priceFrom": 55,
     "priceTo": 60,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "the-everly-brothers-and-roy-orbison-the-robertson-brothers-albert-hall-launceston-23-jun-2",
@@ -6002,7 +6128,7 @@
     "priceFrom": 74.95,
     "priceTo": 79.95,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "bicheno-beams-2027-06-26-bicheno",
@@ -6031,7 +6157,7 @@
     "lastChecked": "2026-10-15",
     "venue": "78 Burgess Street",
     "address": "78 Burgess Street, Bicheno TAS 7215",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "moonwalker-michael-jackson-s-history-mc-entertainment-albert-hall-launceston-26-jun-2027-0",
@@ -6074,7 +6200,7 @@
     "priceFrom": 60.9,
     "priceTo": 84.9,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "urzila-carlson-that-s-enough-already-albert-hall-launceston-27-jun-2027-06-27-launceston",
@@ -6117,7 +6243,7 @@
     "priceFrom": 69.9,
     "priceTo": 69.9,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "tasmanian-fibre-festival-2027-07-09-launceston",
@@ -6164,7 +6290,7 @@
     "priceFrom": 5,
     "priceTo": 40,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "hobart-international-student-summit-2027-2027-07-17-hobart",
@@ -6196,7 +6322,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/hobart-international-student-summit-2027-tickets-2002675513371",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "i-am-woman-mj-enterprises-albert-hall-launceston-24-jul-2027-07-24-launceston",
@@ -6239,7 +6365,7 @@
     "priceFrom": 60,
     "priceTo": 74.9,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "winter-challenge-tasmania-2027-08-15-orford",
@@ -6268,7 +6394,7 @@
     "lastChecked": "2026-10-15",
     "venue": "31 Rheban Road",
     "address": "31 Rheban Road, Orford TAS 7190",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "the-60-four-studio-64-2027-09-03-launceston",
@@ -6316,7 +6442,7 @@
     "priceFrom": 74.95,
     "priceTo": 89.95,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "nazeem-hussain-i-am-being-calm-albert-hall-launceston-04-sep-2027-09-04-launceston",
@@ -6359,7 +6485,7 @@
     "priceFrom": 50.7,
     "priceTo": 50.7,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "australian-musical-theatre-festival-2027-09-26-launceston",
@@ -6387,7 +6513,7 @@
     },
     "status": "active",
     "lastChecked": "2026-11-14",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "tas-court-supervisor-training-3-2027-09-27-launceston",
@@ -6419,7 +6545,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/tas-court-supervisor-training-3-tickets-2004797227475",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   },
   {
     "slug": "freycinet-challenge-2027-10-02-st-helens",
@@ -6446,6 +6572,6 @@
     },
     "status": "active",
     "lastChecked": "2026-10-21",
-    "ticketLastChecked": "2026-12-06"
+    "ticketLastChecked": "2026-12-08"
   }
 ]
