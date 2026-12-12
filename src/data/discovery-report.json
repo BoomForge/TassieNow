@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T09:28:32.434Z",
+  "checkedAt": "2026-12-12T09:57:59.870Z",
   "added": [],
   "addedEvents": [],
   "correctedEvents": [],
@@ -10,8 +10,13 @@
       "name": "Northern Midlands Council",
       "url": "https://northernmidlands.tas.gov.au/community/news-events/tourism/markets-within-the-northern-midlands",
       "pagesFetched": 1,
-      "candidatesFound": 3,
-      "errors": []
+      "candidatesFound": 0,
+      "errors": [
+        {
+          "url": "https://northernmidlands.tas.gov.au/community/news-events/tourism/markets-within-the-northern-midlands",
+          "message": "No market candidates parsed; source may need a parser update or browser rendering"
+        }
+      ]
     },
     {
       "id": "seasonal-produce-markets",
@@ -25,28 +30,38 @@
       "id": "burnie-marketplace",
       "name": "Burnie City Council",
       "url": "https://www.burnie.tas.gov.au/Community/Whats-On-Events/Marketplace",
-      "pagesFetched": 2,
-      "candidatesFound": 2,
-      "errors": []
+      "pagesFetched": 1,
+      "candidatesFound": 0,
+      "errors": [
+        {
+          "url": "https://www.burnie.tas.gov.au/Community/Whats-On-Events/Marketplace",
+          "message": "No market candidates parsed; source may need a parser update or browser rendering"
+        }
+      ]
     },
     {
       "id": "southern-markets",
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/events/?_product_type=markets",
-      "pagesFetched": 7,
-      "candidatesFound": 10,
-      "errors": []
+      "pagesFetched": 1,
+      "candidatesFound": 0,
+      "errors": [
+        {
+          "url": "https://hobartandbeyond.com.au/events/?_product_type=markets",
+          "message": "No market candidates parsed; source may need a parser update or browser rendering"
+        }
+      ]
     },
     {
       "id": "southern-market-guide",
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
-      "pagesFetched": 6,
-      "candidatesFound": 41,
+      "pagesFetched": 1,
+      "candidatesFound": 0,
       "errors": [
         {
-          "url": "https://hobartandbeyond.com.au/event/judbury-market",
-          "message": "HTTP 404"
+          "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
+          "message": "No market candidates parsed; source may need a parser update or browser rendering"
         }
       ]
     },
@@ -70,8 +85,8 @@
       "id": "huon-valley-markets",
       "name": "Huon Valley Council",
       "url": "https://www.huonvalley.tas.gov.au/events/",
-      "pagesFetched": 3,
-      "candidatesFound": 5,
+      "pagesFetched": 2,
+      "candidatesFound": 3,
       "errors": []
     },
     {
@@ -79,8 +94,13 @@
       "name": "Waratah-Wynyard Council",
       "url": "https://www.warwyn.tas.gov.au/community-events/wynyard-foreshore-market/",
       "pagesFetched": 1,
-      "candidatesFound": 3,
-      "errors": []
+      "candidatesFound": 0,
+      "errors": [
+        {
+          "url": "https://www.warwyn.tas.gov.au/community-events/wynyard-foreshore-market/",
+          "message": "No market candidates parsed; source may need a parser update or browser rendering"
+        }
+      ]
     }
   ],
   "totals": {
@@ -91,11 +111,11 @@
     "events": 4,
     "addedEvents": 0,
     "updated": 0,
-    "failedSources": 1
+    "failedSources": 5
   },
   "run": {
-    "id": "48754201048",
+    "id": "48960410215",
     "event": "schedule",
-    "sourceCommit": "2371e8f3fd71b3d8d54d679cc29a02d51d73b686"
+    "sourceCommit": "9ee29d4e08ce3973e9a620d172572c754f56d18b"
   }
 }
