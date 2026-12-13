@@ -2929,13 +2929,25 @@
     "sourceUrl": "https://www.hobartcity.com.au/Things-To-Do/Upcoming-events",
     "sourceName": "City of Hobart",
     "image": {
-      "url": "/images/categories/events.svg",
-      "alt": "Hobart International event category image",
-      "attribution": "TassieNow",
-      "license": "Site artwork",
-      "licenseUrl": null,
-      "sourceUrl": null,
-      "isFallback": true
+      "mediaType": "historical-event",
+      "historicalYear": 2019,
+      "caption": "Photo from the 2019 edition of Hobart International; not a photo of the 2027 event.",
+      "alt": "Hobart International — photograph from 2019",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Hobart_International_Airport%2C_Tasmania.jpg/1280px-Hobart_International_Airport%2C_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hobart_International_Airport,_Tasmania.jpg",
+      "attribution": "Tim J Keegan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceMethod": "commons-event",
+      "isFallback": false,
+      "matchEvidence": {
+        "verified": true,
+        "eventName": "Hobart International",
+        "sourceFileTitle": "File:Hobart International Airport, Tasmania.jpg",
+        "sourceFilePage": "https://commons.wikimedia.org/wiki/File:Hobart_International_Airport,_Tasmania.jpg",
+        "verifiedType": "historical-event",
+        "checkedAt": "2026-12-13"
+      }
     },
     "status": "active",
     "lastChecked": "2026-12-13"
