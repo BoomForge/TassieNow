@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T07:46:28.862Z",
+  "checkedAt": "2026-12-14T08:20:16.718Z",
   "added": [],
   "addedEvents": [],
   "correctedEvents": [],
@@ -46,9 +46,14 @@
       "id": "southern-market-guide",
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
-      "pagesFetched": 7,
+      "pagesFetched": 6,
       "candidatesFound": 40,
-      "errors": []
+      "errors": [
+        {
+          "url": "https://hobartandbeyond.com.au/event/judbury-market",
+          "message": "HTTP 404"
+        }
+      ]
     },
     {
       "id": "hobart-market-finder",
@@ -70,8 +75,8 @@
       "id": "huon-valley-markets",
       "name": "Huon Valley Council",
       "url": "https://www.huonvalley.tas.gov.au/events/",
-      "pagesFetched": 2,
-      "candidatesFound": 3,
+      "pagesFetched": 3,
+      "candidatesFound": 7,
       "errors": []
     },
     {
@@ -84,18 +89,18 @@
     }
   ],
   "totals": {
-    "discovered": 75,
-    "review": 15,
+    "discovered": 76,
+    "review": 16,
     "existing": 56,
     "added": 0,
     "events": 4,
     "addedEvents": 0,
     "updated": 0,
-    "failedSources": 1
+    "failedSources": 2
   },
   "run": {
-    "id": "49083439287",
+    "id": "49242954026",
     "event": "schedule",
-    "sourceCommit": "0a3e6af6d8fb4c5beee0620b97d3811ab7d661e2"
+    "sourceCommit": "ebf205e1f57e3057002459dde93cb7c8389916b7"
   }
 }
