@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T14:28:53.105Z",
+  "checkedAt": "2026-12-16T08:51:54.101Z",
   "added": [],
   "addedEvents": [],
   "correctedEvents": [],
@@ -39,21 +39,16 @@
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/events/?_product_type=markets",
       "pagesFetched": 7,
-      "candidatesFound": 13,
+      "candidatesFound": 12,
       "errors": []
     },
     {
       "id": "southern-market-guide",
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
-      "pagesFetched": 6,
-      "candidatesFound": 44,
-      "errors": [
-        {
-          "url": "https://hobartandbeyond.com.au/event/judbury-market",
-          "message": "HTTP 404"
-        }
-      ]
+      "pagesFetched": 7,
+      "candidatesFound": 42,
+      "errors": []
     },
     {
       "id": "hobart-market-finder",
@@ -96,11 +91,11 @@
     "events": 4,
     "addedEvents": 0,
     "updated": 0,
-    "failedSources": 2
+    "failedSources": 1
   },
   "run": {
-    "id": "49563079934",
+    "id": "49757341823",
     "event": "schedule",
-    "sourceCommit": "84d596a2109355d7e63856aff2ee1df19a2cee4e"
+    "sourceCommit": "5452c03e041b7e4f95b0834652092eeffcdd27e8"
   }
 }
