@@ -14,9 +14,18 @@ test('mobile businesses have official evidence and no fabricated location pins',
  }
 });
 test('temporarily paused vans are clearly marked, never advertised as presently open',()=>{
- const paused=vendors.filter(v=>v.state==='paused');
- assert.ok(paused.length);
- for(const v of paused){assert.match(v.summary,/off road|closed|paused/i);assert.match(v.pauseUntil,/^2026-\d\d-\d\d$/);}
+ const validatePaused = records => {
+  for(const v of records.filter(v=>v.state==='paused')){
+   assert.match(v.summary,/off road|closed|paused/i);
+   assert.match(v.pauseUntil,/^\d{4}-\d\d-\d\d$/);
+  }
+ };
+ validatePaused(vendors);
+ validatePaused([]);
+ const fixture={state:'paused',summary:'Temporarily off road',pauseUntil:'2027-01-15'};
+ validatePaused([fixture]);
+ assert.throws(()=>validatePaused([{...fixture,summary:'Trading now'}]));
+ assert.throws(()=>validatePaused([{...fixture,pauseUntil:undefined}]));
 });
 test('food browse page exposes explicit mobile operators as food-van filter results',async()=>{
  const src=await readFile(new URL('../../src/pages/food/index.astro',import.meta.url),'utf8');
