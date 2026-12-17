@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T00:39:22.842Z",
+  "checkedAt": "2026-12-17T22:34:27.802Z",
   "added": [],
   "addedEvents": [],
   "correctedEvents": [],
@@ -39,7 +39,7 @@
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/events/?_product_type=markets",
       "pagesFetched": 7,
-      "candidatesFound": 13,
+      "candidatesFound": 11,
       "errors": []
     },
     {
@@ -47,7 +47,7 @@
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
       "pagesFetched": 6,
-      "candidatesFound": 42,
+      "candidatesFound": 40,
       "errors": [
         {
           "url": "https://hobartandbeyond.com.au/event/judbury-market",
@@ -76,7 +76,7 @@
       "name": "Huon Valley Council",
       "url": "https://www.huonvalley.tas.gov.au/events/",
       "pagesFetched": 3,
-      "candidatesFound": 7,
+      "candidatesFound": 4,
       "errors": []
     },
     {
@@ -99,8 +99,8 @@
     "failedSources": 2
   },
   "run": {
-    "id": "49943132974",
+    "id": "50173935221",
     "event": "schedule",
-    "sourceCommit": "61e61f3b95e3379fe9325aabbcb8886b36a1d202"
+    "sourceCommit": "bfdc8a7f927058db5107f701e4bf8b2809555a23"
   }
 }
