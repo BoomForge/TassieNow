@@ -215,13 +215,13 @@
     }
   },
   "events": {
-    "active": 180,
+    "active": 182,
     "media": {
       "licensedHeroCoverage": {
         "count": 54,
-        "percent": 30
+        "percent": 29.7
       },
-      "stillUsingCategoryArtwork": 126,
+      "stillUsingCategoryArtwork": 128,
       "bySource": {
         "verified-event-venue": 38,
         "verified-event-activity": 11,
@@ -238,11 +238,11 @@
       "byRegion": {
         "Hobart & South": {
           "count": 23,
-          "percent": 28.4
+          "percent": 28
         },
         "Launceston & North": {
           "count": 26,
-          "percent": 51
+          "percent": 50
         },
         "North West": {
           "count": 3,
@@ -271,16 +271,16 @@
       }
     },
     "ticketCoverage": {
-      "count": 67,
-      "percent": 37.2
+      "count": 69,
+      "percent": 37.9
     },
     "priceCoverage": {
       "count": 52,
-      "percent": 28.9
+      "percent": 28.6
     },
     "providers": {
       "Eventbrite": 30,
-      "Humanitix": 24,
+      "Humanitix": 26,
       "Ticketek": 13
     },
     "sources": {
@@ -289,10 +289,10 @@
       "Burnie City Council": 18,
       "East Coast Tasmania": 16,
       "Huon Valley Council": 15,
-      "Humanitix Launceston": 13,
+      "Humanitix Launceston": 14,
       "MyState Bank Arena": 13,
+      "Humanitix Hobart": 12,
       "Devonport City Council": 11,
-      "Humanitix Hobart": 11,
       "Eventbrite Launceston": 10,
       "City of Hobart": 6,
       "Theatre Royal Hobart": 6,
@@ -302,8 +302,8 @@
       "City of Launceston": 1
     },
     "regions": {
-      "Hobart & South": 81,
-      "Launceston & North": 51,
+      "Hobart & South": 82,
+      "Launceston & North": 52,
       "North West": 29,
       "East Coast": 16,
       "West Coast": 0,
@@ -349,7 +349,7 @@
       ]
     },
     "ticketLinkChecks": {
-      "missingOrOlderThan30Days": 4
+      "missingOrOlderThan30Days": 6
     },
     "sourceRegionalMix": {
       "Launceston & North / Theatre North Launceston": 27,
@@ -357,9 +357,9 @@
       "North West / Burnie City Council": 18,
       "East Coast / East Coast Tasmania": 16,
       "Hobart & South / Huon Valley Council": 15,
+      "Launceston & North / Humanitix Launceston": 14,
       "Hobart & South / MyState Bank Arena": 13,
-      "Launceston & North / Humanitix Launceston": 13,
-      "Hobart & South / Humanitix Hobart": 11,
+      "Hobart & South / Humanitix Hobart": 12,
       "North West / Devonport City Council": 11,
       "Launceston & North / Eventbrite Launceston": 10,
       "Hobart & South / City of Hobart": 6,
