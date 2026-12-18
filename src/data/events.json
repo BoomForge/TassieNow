@@ -540,22 +540,24 @@
     "ticketLastChecked": "2026-12-13"
   },
   {
-    "slug": "santa-s-photos-and-winter-wonderland-2026-12-18-burnie",
-    "name": "Santa’s Photos and Winter Wonderland",
-    "town": "Burnie",
-    "region": "North West",
+    "slug": "mario-kart-live-ft-the-drift-kings-2026-12-18-hobart",
+    "name": "Mario Kart Live ft. The Drift Kings",
+    "town": "Hobart",
+    "region": "Hobart & South",
     "startDate": "2026-12-18",
     "endDate": "2026-12-18",
     "categories": [
       "Events"
     ],
-    "summary": "Santa’s Photos and Winter Wonderland in Burnie. Check the official event listing for current times, venue, accessibility and booking details.",
-    "eventUrl": "https://www.burnie.tas.gov.au/Community/Whats-On-Events/2026/Santas-Photos",
-    "sourceUrl": "https://www.burnie.tas.gov.au/Community/Whats-On-Events",
-    "sourceName": "Burnie City Council",
+    "summary": "Mario Kart Live ft. The Drift Kings in Hobart. Check the source for current times, venue details and availability.",
+    "venue": "Twisted Lime",
+    "address": "1/112 Liverpool St, Hobart TAS 7000, Australia",
+    "eventUrl": "https://events.humanitix.com/mario-kart-live-ft-the-drift-kings-xmas",
+    "sourceUrl": "https://humanitix.com/events/au--hobart--7000",
+    "sourceName": "Humanitix Hobart",
     "image": {
       "url": "/images/categories/events.svg",
-      "alt": "Santa’s Photos and Winter Wonderland event category image",
+      "alt": "Mario Kart Live ft. The Drift Kings event category image",
       "attribution": "TassieNow",
       "license": "Site artwork",
       "licenseUrl": null,
@@ -563,7 +565,10 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketUrl": "https://events.humanitix.com/mario-kart-live-ft-the-drift-kings-xmas",
+    "ticketProvider": "Humanitix",
+    "bookingRequired": true
   },
   {
     "slug": "tasrail-s-christmas-train-2026-12-18-burnie",
@@ -687,7 +692,9 @@
     "lastChecked": "2026-12-15",
     "ticketUrl": "https://events.humanitix.com/christmas-cinema-amongst-the-vines",
     "ticketProvider": "Humanitix",
-    "bookingRequired": true
+    "bookingRequired": true,
+    "availability": "InStock",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "hazzy-forever-inaugural-xmas-party-2026-12-19-hobart",
@@ -720,7 +727,7 @@
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-13"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "huon-district-lions-christmas-parade-and-family-festivities-2026-12-19-huonville",
@@ -747,7 +754,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "jingle-and-mingle-christmas-and-new-year-celebrations-2026-12-19-glenorchy",
@@ -774,6 +782,33 @@
     },
     "status": "active",
     "lastChecked": "2026-12-18"
+  },
+  {
+    "slug": "santa-s-photos-and-winter-wonderland-2026-12-19-burnie",
+    "name": "Santa’s Photos and Winter Wonderland",
+    "town": "Burnie",
+    "region": "North West",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "categories": [
+      "Events"
+    ],
+    "summary": "Santa’s Photos and Winter Wonderland in Burnie. Check the official event listing for current times, venue, accessibility and booking details.",
+    "eventUrl": "https://www.burnie.tas.gov.au/Community/Whats-On-Events/2026/Santas-Photos",
+    "sourceUrl": "https://www.burnie.tas.gov.au/Community/Whats-On-Events",
+    "sourceName": "Burnie City Council",
+    "image": {
+      "url": "/images/categories/events.svg",
+      "alt": "Santa’s Photos and Winter Wonderland event category image",
+      "attribution": "TassieNow",
+      "license": "Site artwork",
+      "licenseUrl": null,
+      "sourceUrl": null,
+      "isFallback": true
+    },
+    "status": "active",
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "throne-2026-12-19-hobart",
@@ -803,7 +838,7 @@
     "priceFrom": 35,
     "priceTo": 55,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-13"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "variety-kids-carols-2026-12-19-glenorchy",
@@ -841,7 +876,15 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "priceFrom": 5,
+    "priceTo": 10,
+    "priceCurrency": "AUD",
+    "ticketUrl": "https://events.humanitix.com/variety-carols-2026?_gl=1*2cf98m*_gcl_au*MTUyNjA2NDYxOS4xNzg1Mjc5NjQ4LjIxMTY5OTQxMjcuMTc4ODIzNTA2NS4xNzg4MjM1Njg2LjE3MjYxNjU1MzkuMTc4ODIzNDg3My4xNzg4MjM1Njg2*_ga*OTEwNDYxMTgzLjE3NjE4Nzc4ODY.*_ga_LHKW5FR9N6*czE3ODgyMzMwNjEkbzI3MCRnMSR0MTc4ODIzNjEyMyRqNCRsMCRoMA",
+    "ticketProvider": "Humanitix",
+    "bookingRequired": true,
+    "availability": "InStock",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "washington-crossing-the-delaware-the-crossing-film-history-livestream-2026-12-19-hobart",
@@ -871,7 +914,7 @@
     "ticketUrl": "https://www.eventbrite.com/e/washington-crossing-the-delaware-the-crossing-film-history-livestream-tickets-1288476210029?aff=ebdssbcitybrowse",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-13"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "burnie-carols-by-candlelight-2026-12-20-burnie",
@@ -908,7 +951,8 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "handmade-plus-christmas-market-2026-12-20-glenorchy",
@@ -967,7 +1011,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/sunday-sessions-dill-pickle-club-tickets-2005005984874",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-13"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "school-holiday-activities-2026-12-21-burnie",
@@ -994,7 +1038,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "tasmania-jackjumpers-v-adelaide-36ers-2026-12-21-glenorchy",
@@ -1042,7 +1087,7 @@
     "priceFrom": 30,
     "priceTo": 660,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-16"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "a-christmas-caberet-2026-12-23-glenorchy",
@@ -1095,7 +1140,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "port-cygnet-lions-club-christmas-pageant-2026-12-24-huonville",
@@ -1121,7 +1167,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "christmas-buffet-lunch-2026-2026-12-25-hobart",
@@ -1154,7 +1201,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/christmas-buffet-lunch-2026-tickets-1993298298870",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-16"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "christmas-day-buffet-dinner-2026-2026-12-25-hobart",
@@ -1190,7 +1237,7 @@
     "priceFrom": 70,
     "priceTo": 125,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-16"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "christmas-day-community-lunch-2026-12-25-burnie",
@@ -1216,7 +1263,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "clarence-christmas-brunch-2026-12-25-rosny-park",
@@ -1243,7 +1291,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "iga-launceston-city-community-christmas-2026-2026-12-25-launceston",
@@ -1289,7 +1338,7 @@
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-16"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "ecstatic-dance-launceston-summer-series-vol-2-2026-12-26-launceston",
@@ -1322,7 +1371,7 @@
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-16"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "tasmania-jackjumpers-v-se-melbourne-phoenix-2026-12-26-glenorchy",
@@ -1370,7 +1419,7 @@
     "priceFrom": 30,
     "priceTo": 660,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-16"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "the-beatles-show-red-and-038-blue-boxing-day-craigie-knowe-vineyard-2026-12-26-cranbrook",
@@ -1399,7 +1448,7 @@
     "lastChecked": "2026-10-15",
     "venue": "Craigie Knowe Vineyard",
     "address": "80 Glen Gala Road, Cranbrook TAS 7190",
-    "ticketLastChecked": "2026-12-16"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "explore-more-events-2026-12-27-hobart",
@@ -1429,7 +1478,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/adaptive-yoga-for-every-body-tickets-1989976166282?aff=ebdssbcategorybrowse",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-16"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "kundalini-activation-and-breathwork-hobart-27-dec-2026-12-27-hobart",
@@ -1461,7 +1510,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/kundalini-activation-breathwork-hobart-27-dec-tickets-2003644775460",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-16"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "tasmania-jewels-v-bendigo-spirit-2026-12-27-glenorchy",
@@ -1509,7 +1558,7 @@
     "priceFrom": 15,
     "priceTo": 470,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-16"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "taste-of-summer-2026-12-27-hobart",
@@ -1546,7 +1595,8 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "a-happi-taste-of-summer-pop-up-pilates-and-exclusive-festival-entry-2026-12-28-hobart",
@@ -1592,7 +1642,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/a-happi-taste-of-summer-pop-up-pilates-and-exclusive-festival-entry-tickets-2004465266571",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-16"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "devonport-searoad-taste-carnival-2026-12-28-devonport",
@@ -1633,7 +1683,8 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "launceston-beerfest-nye-30-and-31-december-2026-12-30-launceston",
@@ -1680,7 +1731,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/launceston-beerfest-nye-30-31-december-tickets-1999969747352",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-16"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "a-night-on-the-terrace-2026-2026-12-31-burnie",
@@ -1706,7 +1757,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "burnie-athletics-club-new-year-s-eve-carnival-2026-12-31-burnie",
@@ -1732,7 +1784,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "eve-in-the-city-step-right-up-2026-12-31-devonport",
@@ -1761,7 +1814,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "explore-more-events-2026-12-31-launceston",
@@ -1824,7 +1878,7 @@
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-17"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "hobart-community-day-at-the-taste-of-summer-2026-12-31-hobart",
@@ -1861,7 +1915,8 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "launceston-beerfest-nye-30-and-31-december-2026-12-31-launceston",
@@ -1891,7 +1946,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/launceston-beerfest-nye-30-31-december-tickets-1999969747352?aff=ebdssbcitybrowse",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-17"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "outspace-2026-12-31-devonport",
@@ -1919,7 +1974,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "mental-as-anything-new-year-and-8217-s-day-at-craigie-knowe-vineyard-2027-01-01-cranbrook",
@@ -1948,7 +2004,7 @@
     "lastChecked": "2026-10-15",
     "venue": "Craigie Knowe Vineyard",
     "address": "80 Glen Gala Road, Cranbrook TAS 7190",
-    "ticketLastChecked": "2026-12-17"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "new-year-s-day-flow-to-yin-and-crystal-clearing-2027-01-01-hobart",
@@ -1980,7 +2036,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/new-years-day-flow-to-yin-and-crystal-clearing-tickets-2005665084258",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-17"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "tasmania-jackjumpers-v-perth-wildcats-2027-01-01-glenorchy",
@@ -2028,7 +2084,7 @@
     "priceFrom": 30,
     "priceTo": 660,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-17"
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "burnie-lilium-show-2027-01-02-burnie",
@@ -2054,7 +2110,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "family-fun-fair-2027-2027-01-02-devonport",
@@ -2083,7 +2140,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18",
+    "ticketLastChecked": "2026-12-18"
   },
   {
     "slug": "virtual-bonorong-wildlife-rescue-training-2027-01-03-burnie",
@@ -2517,8 +2575,7 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-18",
-    "ticketLastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18"
   },
   {
     "slug": "badge-making-ages-12-25-only-2027-01-12-hobart",
@@ -2577,8 +2634,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18",
-    "ticketLastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18"
   },
   {
     "slug": "fellowship-information-session-2027-01-13-hobart",
@@ -2766,8 +2822,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18",
-    "ticketLastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18"
   },
   {
     "slug": "evening-david-sedaris-1-2027-01-17-hobart",
@@ -3012,8 +3067,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18",
-    "ticketLastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18"
   },
   {
     "slug": "archery-come-n-try-2027-01-24-burnie",
@@ -3050,8 +3104,7 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-18",
-    "ticketLastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18"
   },
   {
     "slug": "tasmania-jewels-v-sydney-flames-2027-01-25-glenorchy",
@@ -3206,8 +3259,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18",
-    "ticketLastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18"
   },
   {
     "slug": "everyday-rituals-honey-chai-ritual-2027-01-30-binalong-bay",
@@ -3265,8 +3317,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18",
-    "ticketLastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18"
   },
   {
     "slug": "tasmania-jackjumpers-v-brisbane-bullets-2027-01-31-glenorchy",
@@ -3340,8 +3391,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18",
-    "ticketLastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18"
   },
   {
     "slug": "burnie-international-pro-tennis-tournament-2027-02-02-burnie",
@@ -3367,8 +3417,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18",
-    "ticketLastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18"
   },
   {
     "slug": "launnie-monthly-storytelling-2027-2027-02-03-launceston",
@@ -3427,8 +3476,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18",
-    "ticketLastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18"
   },
   {
     "slug": "farewell-libba-tom-liberatore-retirement-show-live-in-launceston-2027-02-05-invermay",
@@ -3790,8 +3838,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-18",
-    "ticketLastChecked": "2026-12-18"
+    "lastChecked": "2026-12-18"
   },
   {
     "slug": "toni-childs-big-mother-touring-albert-hall-launceston-13-feb-2027-02-13-launceston",
@@ -4440,6 +4487,38 @@
     "bookingRequired": true,
     "availability": "InStock",
     "ticketLastChecked": "2026-12-17"
+  },
+  {
+    "slug": "2027-flamin-barbecue-festival-2027-03-05-hobart",
+    "name": "2027 FLAMIN' Barbecue Festival",
+    "town": "Hobart",
+    "region": "Hobart & South",
+    "startDate": "2027-03-05",
+    "endDate": "2027-03-07",
+    "categories": [
+      "Events",
+      "Music"
+    ],
+    "summary": "2027 FLAMIN' Barbecue Festival in Hobart. Check the source for current times, venue details and availability.",
+    "venue": "Royal Hobart Regatta Grounds",
+    "address": "Mcvilly Dr, Queens Domain TAS 7000, Australia",
+    "eventUrl": "https://events.humanitix.com/https-flaminbbqfestival-com-au",
+    "sourceUrl": "https://humanitix.com/events/au--hobart--7000",
+    "sourceName": "Humanitix Hobart",
+    "image": {
+      "url": "/images/categories/events.svg",
+      "alt": "2027 FLAMIN' Barbecue Festival event category image",
+      "attribution": "TassieNow",
+      "license": "Site artwork",
+      "licenseUrl": null,
+      "sourceUrl": null,
+      "isFallback": true
+    },
+    "status": "active",
+    "lastChecked": "2026-12-18",
+    "ticketUrl": "https://events.humanitix.com/https-flaminbbqfestival-com-au",
+    "ticketProvider": "Humanitix",
+    "bookingRequired": true
   },
   {
     "slug": "good-gumnuts-festival-2027-03-05-burnie",
