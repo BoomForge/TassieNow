@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T22:34:27.802Z",
+  "checkedAt": "2026-12-18T22:30:21.409Z",
   "added": [],
   "addedEvents": [],
   "correctedEvents": [],
@@ -46,9 +46,13 @@
       "id": "southern-market-guide",
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
-      "pagesFetched": 6,
-      "candidatesFound": 40,
+      "pagesFetched": 5,
+      "candidatesFound": 42,
       "errors": [
+        {
+          "url": "https://hobartandbeyond.com.au/event/hobart-twilight-market-brooke-street-pier",
+          "message": "HTTP 404"
+        },
         {
           "url": "https://hobartandbeyond.com.au/event/judbury-market",
           "message": "HTTP 404"
@@ -99,8 +103,8 @@
     "failedSources": 2
   },
   "run": {
-    "id": "50173935221",
+    "id": "50401815327",
     "event": "schedule",
-    "sourceCommit": "bfdc8a7f927058db5107f701e4bf8b2809555a23"
+    "sourceCommit": "ea465c91fab46ee105667c9ceb39a16671e77c88"
   }
 }
