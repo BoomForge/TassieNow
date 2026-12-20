@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T21:46:09.696Z",
+  "checkedAt": "2026-12-20T21:59:03.854Z",
   "added": [],
   "addedEvents": [],
   "correctedEvents": [],
@@ -47,14 +47,14 @@
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
       "pagesFetched": 5,
-      "candidatesFound": 41,
+      "candidatesFound": 40,
       "errors": [
         {
-          "url": "https://hobartandbeyond.com.au/event/tasmanian-produce-market",
+          "url": "https://hobartandbeyond.com.au/event/judbury-market",
           "message": "HTTP 404"
         },
         {
-          "url": "https://hobartandbeyond.com.au/event/hobart-twilight-market-brooke-street-pier",
+          "url": "https://hobartandbeyond.com.au/event/tasmanian-produce-market",
           "message": "HTTP 404"
         }
       ]
@@ -103,8 +103,8 @@
     "failedSources": 2
   },
   "run": {
-    "id": "50543549380",
+    "id": "50685334083",
     "event": "schedule",
-    "sourceCommit": "74faa03b0c8f8e30257ae9d0aa22da28a0b93b64"
+    "sourceCommit": "1436ef72154dea32eefbba8025d178eeae7a939e"
   }
 }
