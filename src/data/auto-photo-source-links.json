@@ -9214,6 +9214,34 @@
         "imageFoundOnPage": true
       },
       "checkedAt": "2026-12-20T00:07:15.824Z"
+    },
+    "christmas-with-sonus-lux-2026-12-20-hobart": {
+      "sourceUrl": "https://events.humanitix.com/christmas-with-sonus-lux",
+      "title": "Original photos on events.humanitix.com",
+      "credit": "events.humanitix.com",
+      "kind": "external-source-link",
+      "discoveryMethod": "original-page-open-graph",
+      "evidence": {
+        "matchingListing": "Christmas with Sonus Lux",
+        "originalPage": "https://events.humanitix.com/christmas-with-sonus-lux",
+        "checkedAt": "2026-12-20T15:27:18.042Z",
+        "imageFoundOnPage": true
+      },
+      "checkedAt": "2026-12-20T15:27:18.042Z"
+    },
+    "shrek-the-musical-jr-2026-12-21-launceston": {
+      "sourceUrl": "https://events.humanitix.com/etashrekjr",
+      "title": "Original photos on events.humanitix.com",
+      "credit": "events.humanitix.com",
+      "kind": "external-source-link",
+      "discoveryMethod": "original-page-open-graph",
+      "evidence": {
+        "matchingListing": "Shrek The Musical Jr",
+        "originalPage": "https://events.humanitix.com/etashrekjr",
+        "checkedAt": "2026-12-20T15:27:18.042Z",
+        "imageFoundOnPage": true
+      },
+      "checkedAt": "2026-12-20T15:27:18.042Z"
     }
   },
   "scans": {
@@ -11067,7 +11095,7 @@
     },
     "place:deco-lounge": {
       "status": "no-relevant-photo",
-      "checkedAt": "2026-11-29T02:40:09.528Z"
+      "checkedAt": "2026-12-20T15:27:18.042Z"
     },
     "event:burnie-harness-racing-club-meet-2026-11-06-wivenhoe": {
       "status": "linked",
@@ -11106,8 +11134,8 @@
       "checkedAt": "2026-10-17T23:29:39.611Z"
     },
     "event:spoke-motorcycle-festival-2027-02-26-little-swanport": {
-      "status": "linked",
-      "checkedAt": "2026-11-29T02:40:09.528Z"
+      "status": "fetch-error",
+      "checkedAt": "2026-12-20T15:27:18.042Z"
     },
     "event:tuning-into-kids-2026-10-28-burnie": {
       "status": "linked",
@@ -13936,7 +13964,15 @@
     "event:tour-the-teakle-poster-collection-remixing-the-archives-2027-01-14-hobart": {
       "status": "no-relevant-photo",
       "checkedAt": "2026-12-20T00:07:15.824Z"
+    },
+    "event:christmas-with-sonus-lux-2026-12-20-hobart": {
+      "status": "linked",
+      "checkedAt": "2026-12-20T15:27:18.042Z"
+    },
+    "event:shrek-the-musical-jr-2026-12-21-launceston": {
+      "status": "linked",
+      "checkedAt": "2026-12-20T15:27:18.042Z"
     }
   },
-  "generatedAt": "2026-12-20T00:07:15.824Z"
+  "generatedAt": "2026-12-20T15:27:18.042Z"
 }
