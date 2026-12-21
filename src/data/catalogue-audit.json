@@ -215,13 +215,13 @@
     }
   },
   "events": {
-    "active": 206,
+    "active": 207,
     "media": {
       "licensedHeroCoverage": {
         "count": 49,
-        "percent": 23.8
+        "percent": 23.7
       },
-      "stillUsingCategoryArtwork": 157,
+      "stillUsingCategoryArtwork": 158,
       "bySource": {
         "verified-event-venue": 37,
         "verified-event-activity": 6,
@@ -242,7 +242,7 @@
         },
         "Launceston & North": {
           "count": 25,
-          "percent": 36.8
+          "percent": 36.2
         },
         "North West": {
           "count": 2,
@@ -271,16 +271,16 @@
       }
     },
     "ticketCoverage": {
-      "count": 96,
-      "percent": 46.6
+      "count": 97,
+      "percent": 46.9
     },
     "priceCoverage": {
-      "count": 44,
-      "percent": 21.4
+      "count": 56,
+      "percent": 27.1
     },
     "providers": {
       "Eventbrite": 56,
-      "Humanitix": 27,
+      "Humanitix": 28,
       "Ticketek": 13
     },
     "sources": {
@@ -289,7 +289,7 @@
       "Theatre North Launceston": 26,
       "Burnie City Council": 19,
       "East Coast Tasmania": 16,
-      "Humanitix Launceston": 15,
+      "Humanitix Launceston": 16,
       "Huon Valley Council": 14,
       "MyState Bank Arena": 13,
       "Humanitix Hobart": 12,
@@ -303,7 +303,7 @@
     },
     "regions": {
       "Hobart & South": 90,
-      "Launceston & North": 68,
+      "Launceston & North": 69,
       "North West": 29,
       "East Coast": 16,
       "West Coast": 0,
@@ -350,7 +350,7 @@
       ]
     },
     "ticketLinkChecks": {
-      "missingOrOlderThan30Days": 10
+      "missingOrOlderThan30Days": 9
     },
     "sourceRegionalMix": {
       "Hobart & South / Eventbrite Hobart": 35,
@@ -358,7 +358,7 @@
       "Launceston & North / Theatre North Launceston": 26,
       "North West / Burnie City Council": 19,
       "East Coast / East Coast Tasmania": 16,
-      "Launceston & North / Humanitix Launceston": 15,
+      "Launceston & North / Humanitix Launceston": 16,
       "Hobart & South / Huon Valley Council": 14,
       "Hobart & South / MyState Bank Arena": 13,
       "Hobart & South / Humanitix Hobart": 12,
