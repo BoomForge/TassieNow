@@ -271,16 +271,16 @@
       }
     },
     "ticketCoverage": {
-      "count": 104,
-      "percent": 48.1
+      "count": 105,
+      "percent": 48.6
     },
     "priceCoverage": {
-      "count": 51,
-      "percent": 23.6
+      "count": 58,
+      "percent": 26.9
     },
     "providers": {
       "Eventbrite": 64,
-      "Humanitix": 28,
+      "Humanitix": 29,
       "Ticketek": 12
     },
     "sources": {
@@ -349,7 +349,7 @@
       ]
     },
     "ticketLinkChecks": {
-      "missingOrOlderThan30Days": 14
+      "missingOrOlderThan30Days": 7
     },
     "sourceRegionalMix": {
       "Hobart & South / Eventbrite Hobart": 38,
