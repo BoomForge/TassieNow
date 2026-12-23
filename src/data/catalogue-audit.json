@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "places": {
     "total": 2209,
     "public": 2143,
@@ -215,13 +215,13 @@
     }
   },
   "events": {
-    "active": 216,
+    "active": 215,
     "media": {
       "licensedHeroCoverage": {
         "count": 48,
-        "percent": 22.2
+        "percent": 22.3
       },
-      "stillUsingCategoryArtwork": 168,
+      "stillUsingCategoryArtwork": 167,
       "bySource": {
         "verified-event-venue": 36,
         "verified-event-activity": 6,
@@ -238,7 +238,7 @@
       "byRegion": {
         "Hobart & South": {
           "count": 19,
-          "percent": 20.4
+          "percent": 20.7
         },
         "Launceston & North": {
           "count": 25,
@@ -271,16 +271,16 @@
       }
     },
     "ticketCoverage": {
-      "count": 108,
-      "percent": 50
+      "count": 105,
+      "percent": 48.8
     },
     "priceCoverage": {
-      "count": 60,
-      "percent": 27.8
+      "count": 66,
+      "percent": 30.7
     },
     "providers": {
-      "Eventbrite": 66,
-      "Humanitix": 30,
+      "Eventbrite": 64,
+      "Humanitix": 29,
       "Ticketek": 12
     },
     "sources": {
@@ -298,11 +298,10 @@
       "Theatre Royal Hobart": 5,
       "King Island Tourism": 3,
       "City of Clarence": 2,
-      "City of Launceston": 1,
-      "Glenorchy City Council": 1
+      "City of Launceston": 1
     },
     "regions": {
-      "Hobart & South": 93,
+      "Hobart & South": 92,
       "Launceston & North": 75,
       "North West": 29,
       "East Coast": 16,
@@ -317,20 +316,20 @@
       "Flinders Island"
     ],
     "nearTerm": {
-      "today": "2026-12-23",
-      "tomorrow": "2026-12-24",
+      "today": "2026-12-24",
+      "tomorrow": "2026-12-25",
       "nextWeekendStart": "2026-12-26",
       "nextWeekendEnd": "2026-12-27",
-      "todayOrTomorrow": 17,
+      "todayOrTomorrow": 22,
       "thisWeekend": 21,
       "townsTodayOrTomorrow": {
         "Huonville": 9,
-        "Burnie": 2,
-        "Devonport": 2,
+        "Hobart": 5,
+        "Burnie": 3,
+        "Launceston": 2,
         "Currie": 1,
-        "Glenorchy": 1,
-        "Hobart": 1,
-        "Launceston": 1
+        "Devonport": 1,
+        "Rosny Park": 1
       },
       "regionsThisWeekend": {
         "Hobart & South": 13,
@@ -366,7 +365,6 @@
       "Hobart & South / Theatre Royal Hobart": 5,
       "King Island / King Island Tourism": 3,
       "Hobart & South / City of Clarence": 2,
-      "Hobart & South / Glenorchy City Council": 1,
       "Launceston & North / City of Launceston": 1
     }
   }
