@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "places": {
     "total": 2209,
     "public": 2143,
@@ -215,13 +215,13 @@
     }
   },
   "events": {
-    "active": 233,
+    "active": 230,
     "media": {
       "licensedHeroCoverage": {
         "count": 49,
-        "percent": 21
+        "percent": 21.3
       },
-      "stillUsingCategoryArtwork": 184,
+      "stillUsingCategoryArtwork": 181,
       "bySource": {
         "verified-event-venue": 37,
         "verified-event-activity": 6,
@@ -238,7 +238,7 @@
       "byRegion": {
         "Hobart & South": {
           "count": 20,
-          "percent": 20.2
+          "percent": 20.8
         },
         "Launceston & North": {
           "count": 25,
@@ -271,27 +271,27 @@
       }
     },
     "ticketCoverage": {
-      "count": 120,
-      "percent": 51.5
+      "count": 122,
+      "percent": 53
     },
     "priceCoverage": {
-      "count": 58,
-      "percent": 24.9
+      "count": 59,
+      "percent": 25.7
     },
     "providers": {
-      "Eventbrite": 79,
+      "Eventbrite": 81,
       "Humanitix": 29,
       "Ticketek": 12
     },
     "sources": {
-      "Eventbrite Hobart": 45,
+      "Eventbrite Hobart": 44,
       "Eventbrite Launceston": 42,
       "Theatre North Launceston": 26,
       "Burnie City Council": 19,
       "East Coast Tasmania": 16,
       "Humanitix Launceston": 16,
-      "Huon Valley Council": 14,
       "Humanitix Hobart": 13,
+      "Huon Valley Council": 12,
       "MyState Bank Arena": 12,
       "Devonport City Council": 10,
       "City of Hobart": 8,
@@ -301,7 +301,7 @@
       "City of Launceston": 2
     },
     "regions": {
-      "Hobart & South": 99,
+      "Hobart & South": 96,
       "Launceston & North": 86,
       "North West": 29,
       "East Coast": 16,
@@ -316,19 +316,22 @@
       "Flinders Island"
     ],
     "nearTerm": {
-      "today": "2026-12-24",
-      "tomorrow": "2026-12-25",
+      "today": "2026-12-25",
+      "tomorrow": "2026-12-26",
       "nextWeekendStart": "2026-12-26",
       "nextWeekendEnd": "2026-12-27",
-      "todayOrTomorrow": 23,
+      "todayOrTomorrow": 24,
       "thisWeekend": 21,
       "townsTodayOrTomorrow": {
-        "Huonville": 9,
-        "Hobart": 5,
+        "Huonville": 7,
+        "Hobart": 4,
         "Burnie": 3,
         "Launceston": 3,
+        "Invermay": 2,
+        "Cranbrook": 1,
         "Currie": 1,
         "Devonport": 1,
+        "Glenorchy": 1,
         "Rosny Park": 1
       },
       "regionsThisWeekend": {
@@ -348,17 +351,17 @@
       ]
     },
     "ticketLinkChecks": {
-      "missingOrOlderThan30Days": 16
+      "missingOrOlderThan30Days": 13
     },
     "sourceRegionalMix": {
-      "Hobart & South / Eventbrite Hobart": 45,
+      "Hobart & South / Eventbrite Hobart": 44,
       "Launceston & North / Eventbrite Launceston": 42,
       "Launceston & North / Theatre North Launceston": 26,
       "North West / Burnie City Council": 19,
       "East Coast / East Coast Tasmania": 16,
       "Launceston & North / Humanitix Launceston": 16,
-      "Hobart & South / Huon Valley Council": 14,
       "Hobart & South / Humanitix Hobart": 13,
+      "Hobart & South / Huon Valley Council": 12,
       "Hobart & South / MyState Bank Arena": 12,
       "North West / Devonport City Council": 10,
       "Hobart & South / City of Hobart": 8,
