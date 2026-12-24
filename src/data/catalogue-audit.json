@@ -215,34 +215,34 @@
     }
   },
   "events": {
-    "active": 216,
+    "active": 233,
     "media": {
       "licensedHeroCoverage": {
-        "count": 48,
-        "percent": 22.2
+        "count": 49,
+        "percent": 21
       },
-      "stillUsingCategoryArtwork": 168,
+      "stillUsingCategoryArtwork": 184,
       "bySource": {
-        "verified-event-venue": 36,
+        "verified-event-venue": 37,
         "verified-event-activity": 6,
         "commons-venue": 3,
         "commons-event": 2,
         "verified-event-performer": 1
       },
       "byMediaType": {
-        "contextual": 39,
+        "contextual": 40,
         "activity-illustrative": 6,
         "historical-event": 2,
         "performer-context": 1
       },
       "byRegion": {
         "Hobart & South": {
-          "count": 19,
-          "percent": 20.7
+          "count": 20,
+          "percent": 20.2
         },
         "Launceston & North": {
           "count": 25,
-          "percent": 32.9
+          "percent": 29.1
         },
         "North West": {
           "count": 2,
@@ -271,21 +271,21 @@
       }
     },
     "ticketCoverage": {
-      "count": 105,
-      "percent": 48.6
+      "count": 120,
+      "percent": 51.5
     },
     "priceCoverage": {
-      "count": 66,
-      "percent": 30.6
+      "count": 58,
+      "percent": 24.9
     },
     "providers": {
-      "Eventbrite": 64,
+      "Eventbrite": 79,
       "Humanitix": 29,
       "Ticketek": 12
     },
     "sources": {
-      "Eventbrite Hobart": 38,
-      "Eventbrite Launceston": 33,
+      "Eventbrite Hobart": 45,
+      "Eventbrite Launceston": 42,
       "Theatre North Launceston": 26,
       "Burnie City Council": 19,
       "East Coast Tasmania": 16,
@@ -298,11 +298,11 @@
       "Theatre Royal Hobart": 5,
       "King Island Tourism": 3,
       "City of Clarence": 2,
-      "City of Launceston": 1
+      "City of Launceston": 2
     },
     "regions": {
-      "Hobart & South": 92,
-      "Launceston & North": 76,
+      "Hobart & South": 99,
+      "Launceston & North": 86,
       "North West": 29,
       "East Coast": 16,
       "West Coast": 0,
@@ -348,11 +348,11 @@
       ]
     },
     "ticketLinkChecks": {
-      "missingOrOlderThan30Days": 4
+      "missingOrOlderThan30Days": 16
     },
     "sourceRegionalMix": {
-      "Hobart & South / Eventbrite Hobart": 38,
-      "Launceston & North / Eventbrite Launceston": 33,
+      "Hobart & South / Eventbrite Hobart": 45,
+      "Launceston & North / Eventbrite Launceston": 42,
       "Launceston & North / Theatre North Launceston": 26,
       "North West / Burnie City Council": 19,
       "East Coast / East Coast Tasmania": 16,
@@ -365,7 +365,7 @@
       "Hobart & South / Theatre Royal Hobart": 5,
       "King Island / King Island Tourism": 3,
       "Hobart & South / City of Clarence": 2,
-      "Launceston & North / City of Launceston": 1
+      "Launceston & North / City of Launceston": 2
     }
   }
 }
