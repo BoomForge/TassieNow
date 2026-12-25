@@ -215,13 +215,13 @@
     }
   },
   "events": {
-    "active": 230,
+    "active": 229,
     "media": {
       "licensedHeroCoverage": {
         "count": 49,
-        "percent": 21.3
+        "percent": 21.4
       },
-      "stillUsingCategoryArtwork": 181,
+      "stillUsingCategoryArtwork": 180,
       "bySource": {
         "verified-event-venue": 37,
         "verified-event-activity": 6,
@@ -246,7 +246,7 @@
         },
         "North West": {
           "count": 2,
-          "percent": 6.9
+          "percent": 7.1
         },
         "East Coast": {
           "count": 1,
@@ -271,23 +271,23 @@
       }
     },
     "ticketCoverage": {
-      "count": 120,
-      "percent": 52.2
+      "count": 124,
+      "percent": 54.1
     },
     "priceCoverage": {
-      "count": 61,
-      "percent": 26.5
+      "count": 63,
+      "percent": 27.5
     },
     "providers": {
-      "Eventbrite": 79,
-      "Humanitix": 29,
+      "Eventbrite": 81,
+      "Humanitix": 31,
       "Ticketek": 12
     },
     "sources": {
       "Eventbrite Hobart": 44,
       "Eventbrite Launceston": 42,
       "Theatre North Launceston": 26,
-      "Burnie City Council": 19,
+      "Burnie City Council": 18,
       "East Coast Tasmania": 16,
       "Humanitix Launceston": 16,
       "Humanitix Hobart": 13,
@@ -303,7 +303,7 @@
     "regions": {
       "Hobart & South": 96,
       "Launceston & North": 86,
-      "North West": 29,
+      "North West": 28,
       "East Coast": 16,
       "West Coast": 0,
       "Central Tasmania": 0,
@@ -320,14 +320,14 @@
       "tomorrow": "2026-12-26",
       "nextWeekendStart": "2026-12-26",
       "nextWeekendEnd": "2026-12-27",
-      "todayOrTomorrow": 24,
+      "todayOrTomorrow": 22,
       "thisWeekend": 21,
       "townsTodayOrTomorrow": {
         "Huonville": 7,
         "Hobart": 4,
-        "Burnie": 3,
         "Launceston": 3,
         "Invermay": 2,
+        "Burnie": 1,
         "Cranbrook": 1,
         "Currie": 1,
         "Devonport": 1,
@@ -351,13 +351,13 @@
       ]
     },
     "ticketLinkChecks": {
-      "missingOrOlderThan30Days": 9
+      "missingOrOlderThan30Days": 8
     },
     "sourceRegionalMix": {
       "Hobart & South / Eventbrite Hobart": 44,
       "Launceston & North / Eventbrite Launceston": 42,
       "Launceston & North / Theatre North Launceston": 26,
-      "North West / Burnie City Council": 19,
+      "North West / Burnie City Council": 18,
       "East Coast / East Coast Tasmania": 16,
       "Launceston & North / Humanitix Launceston": 16,
       "Hobart & South / Humanitix Hobart": 13,
