@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T22:42:11.205Z",
+  "checkedAt": "2026-12-29T01:18:21.339Z",
   "added": [],
   "addedEvents": [],
   "correctedEvents": [],
@@ -46,13 +46,9 @@
       "id": "southern-market-guide",
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
-      "pagesFetched": 5,
+      "pagesFetched": 6,
       "candidatesFound": 41,
       "errors": [
-        {
-          "url": "https://hobartandbeyond.com.au/event/judbury-market",
-          "message": "HTTP 404"
-        },
         {
           "url": "https://hobartandbeyond.com.au/event/tasmanian-produce-market",
           "message": "HTTP 404"
@@ -63,8 +59,8 @@
       "id": "hobart-market-finder",
       "name": "Tasmanian Travel and Information Centre",
       "url": "https://www.hobarttravelcentre.com.au/plan-trip/things-to-do/markets-events-festivals/market-finder",
-      "pagesFetched": 3,
-      "candidatesFound": 2,
+      "pagesFetched": 2,
+      "candidatesFound": 1,
       "errors": []
     },
     {
@@ -103,8 +99,8 @@
     "failedSources": 2
   },
   "run": {
-    "id": "52182669760",
+    "id": "52422396141",
     "event": "schedule",
-    "sourceCommit": "82d4a2f58148b51deb90c3283f1166a189bf3c25"
+    "sourceCommit": "d0128810e0a110a8dbe76d1a6f6f9e6dae98cedb"
   }
 }
