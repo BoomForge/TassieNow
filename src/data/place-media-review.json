@@ -14446,5 +14446,80 @@
         "observedAt": "2026-12-17T01:50:45.971Z"
       }
     ]
+  },
+  "spion-kopf-lookout": {
+    "name": "Spion Kopf Lookout",
+    "town": "Queenstown",
+    "candidates": [
+      {
+        "id": "commons-geo:126236705",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Queenstown_Oval_from_Spion_Kopf_Lookout.jpg/1280px-Queenstown_Oval_from_Spion_Kopf_Lookout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Queenstown_Oval_from_Spion_Kopf_Lookout.jpg",
+        "title": "Queenstown Oval from Spion Kopf Lookout.jpg",
+        "credit": "Jimmyjrg",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "provider": "Wikimedia Commons GeoData",
+        "rights": "independent-verification-needed",
+        "identity": "candidate-not-verified",
+        "reason": "Full place name in Commons metadata; locality needs confirmation",
+        "evidence": {
+          "nearbyGeotag": true,
+          "searchRadiusMetres": 350,
+          "matchedWords": [
+            "spion",
+            "kopf"
+          ],
+          "localityInMetadata": true
+        },
+        "observedAt": "2026-12-29T03:04:41.089Z"
+      },
+      {
+        "id": "commons-geo:127753749",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Queenstown_Tasmania_panorama_from_Spion_Kopf.jpg/1280px-Queenstown_Tasmania_panorama_from_Spion_Kopf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Queenstown_Tasmania_panorama_from_Spion_Kopf.jpg",
+        "title": "Queenstown Tasmania panorama from Spion Kopf.jpg",
+        "credit": "Jimmyjrg",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "provider": "Wikimedia Commons GeoData",
+        "rights": "independent-verification-needed",
+        "identity": "candidate-not-verified",
+        "reason": "Distinctive name words and nearby geotag; exact identity needs review",
+        "evidence": {
+          "nearbyGeotag": true,
+          "searchRadiusMetres": 350,
+          "matchedWords": [
+            "spion",
+            "kopf"
+          ],
+          "localityInMetadata": true
+        },
+        "observedAt": "2026-12-29T03:04:41.089Z"
+      },
+      {
+        "id": "commons-geo:127754410",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Queenstown_Tasmania_panorama_from_Spion_Kopf_3.jpg/1280px-Queenstown_Tasmania_panorama_from_Spion_Kopf_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Queenstown_Tasmania_panorama_from_Spion_Kopf_3.jpg",
+        "title": "Queenstown Tasmania panorama from Spion Kopf 3.jpg",
+        "credit": "Jimmyjrg",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "provider": "Wikimedia Commons GeoData",
+        "rights": "independent-verification-needed",
+        "identity": "candidate-not-verified",
+        "reason": "Distinctive name words and nearby geotag; exact identity needs review",
+        "evidence": {
+          "nearbyGeotag": true,
+          "searchRadiusMetres": 350,
+          "matchedWords": [
+            "spion",
+            "kopf"
+          ],
+          "localityInMetadata": true
+        },
+        "observedAt": "2026-12-29T03:04:41.089Z"
+      }
+    ]
   }
 }
