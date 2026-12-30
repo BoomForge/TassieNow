@@ -232,7 +232,7 @@
     "detailSources": {},
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bishop_and_Clerk_in_Maria_Island_National_Park.jpg/1280px-Bishop_and_Clerk_in_Maria_Island_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -280,6 +280,7 @@
       "official-walk-data",
       "real-image",
       "contact-details",
+      "booking-link",
       "review-link",
       "details-checked"
     ],
@@ -459,6 +460,28 @@
         "license": "CC0",
         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albino_pademelon.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Phascolarctos_cinereus_Bonorong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Bonorong Wildlife Sanctuary, Tasmania",
+        "attribution": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phascolarctos_cinereus_Bonorong.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Tasmanian_devil_yawning_in_a_pool.jpg/1920px-Tasmanian_devil_yawning_in_a_pool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Bonorong Wildlife Sanctuary, Tasmania",
+        "attribution": "Canley",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tasmanian_devil_yawning_in_a_pool.jpg",
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
@@ -1716,6 +1739,28 @@
         "isFallback": false,
         "sourceMethod": "commons-search",
         "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/SalamancaMarkets.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Salamanca Market, Tasmania",
+        "attribution": "Frances76 at en.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SalamancaMarkets.JPG",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Salamanca_Market_May.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Salamanca Market, Tasmania",
+        "attribution": "Nick carson at English Wikipedia",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salamanca_Market_May.JPG",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
       }
     ],
     "officialSourceCheck": {
@@ -2164,12 +2209,12 @@
       },
       "schedule": {
         "type": "official-website",
-        "url": "https://www.qvmag.tas.gov.au/Planetarium/Session-times",
+        "url": "https://www.qvmag.tas.gov.au/Visit/Getting-around",
         "checkedAt": "2026-12-30"
       },
       "openingHours": {
         "type": "official-website",
-        "url": "https://www.qvmag.tas.gov.au/Visit/Accessibility",
+        "url": "https://www.qvmag.tas.gov.au/Visit/Venue-hire",
         "checkedAt": "2026-12-30"
       },
       "bookingUrl": {
@@ -2181,7 +2226,7 @@
     "phone": "0363233777",
     "schedule": {
       "summary": "Free entry, open 10am to 4pm daily",
-      "sourceUrl": "https://www.qvmag.tas.gov.au/Planetarium/Session-times",
+      "sourceUrl": "https://www.qvmag.tas.gov.au/Visit/Getting-around",
       "frequency": "daily",
       "daysOfWeek": [
         "Monday",
@@ -2194,7 +2239,7 @@
       ],
       "startTime": "10:00",
       "endTime": "16:00",
-      "notes": "The Planetarium is closed on public holidays."
+      "notes": "* Closed Good Friday and Christmas Day."
     },
     "openingHours": "Mo-Su 10:00-16:00",
     "gallery": [
@@ -2260,6 +2305,17 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corkscrew_in_the_Park_(25832027210).jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Launceston_Art_Gallery_%2826038509611%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Queen Victoria Museum and Art Gallery, Tasmania",
+        "attribution": "Michael Coghlan from Adelaide, Australia",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Launceston_Art_Gallery_(26038509611).jpg",
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
@@ -2645,6 +2701,28 @@
         "isFallback": false,
         "sourceMethod": "commons-search",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Alpine_heathland_Mt_Field_NP.JPG/1920px-Alpine_heathland_Mt_Field_NP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Mount Field National Park, Tasmania",
+        "attribution": "Alisterhaz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_heathland_Mt_Field_NP.JPG",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Alpine_sedgeland_Mt_Field_NP.JPG/1920px-Alpine_sedgeland_Mt_Field_NP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Mount Field National Park, Tasmania",
+        "attribution": "Alisterhaz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_sedgeland_Mt_Field_NP.JPG",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
       }
     ],
     "officialSource": {
@@ -2744,12 +2822,12 @@
       },
       "schedule": {
         "type": "official-website",
-        "url": "https://portarthur.org.au/all-tours/",
+        "url": "https://portarthur.org.au/whats-on/little-depraved-felons/",
         "checkedAt": "2026-12-30"
       },
       "openingHours": {
         "type": "official-website",
-        "url": "https://portarthur.org.au/all-tours/",
+        "url": "https://portarthur.org.au/whats-on/little-depraved-felons/",
         "checkedAt": "2026-12-30"
       },
       "bookingUrl": {
@@ -2760,8 +2838,8 @@
     },
     "phone": "1800659101",
     "schedule": {
-      "summary": "Open daily, 9am-5pm",
-      "sourceUrl": "https://portarthur.org.au/all-tours/",
+      "summary": "Open from 9:00am to 5:00pm daily.",
+      "sourceUrl": "https://portarthur.org.au/whats-on/little-depraved-felons/",
       "frequency": "daily",
       "daysOfWeek": [
         "Monday",
@@ -2773,10 +2851,9 @@
         "Sunday"
       ],
       "startTime": "09:00",
-      "endTime": "17:00",
-      "notes": "The Port Arthur Historic Site is open daily from 9:00 am to 5:00 pm and is closed only on Christmas Day."
+      "endTime": "17:00"
     },
-    "openingHours": "Mo-Su 09:00-17:00; Mo-Su 09:00-05:00; Mo-Su 09:30-10:30; Mo-Su 12:00-13:30; Mo-Su 11:00-15:00; Mo-Su 12:30-13:15; Mo-Su 18:00-19:00",
+    "openingHours": "Mo-Su 09:00-17:00",
     "gallery": [
       {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/THE_HOSPITAL_PORT_ARTHUR_HISTORIC_SITE.jpg/1920px-THE_HOSPITAL_PORT_ARTHUR_HISTORIC_SITE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3067,7 +3144,7 @@
       "schedule": {
         "type": "official-website",
         "url": "https://tasmaniazoo.com.au/contact/",
-        "checkedAt": "2026-12-29"
+        "checkedAt": "2026-12-30"
       }
     },
     "email": "zoo@tasmaniazoo.com.au",
@@ -3090,7 +3167,7 @@
       "endTime": "16:00",
       "notes": "CLOSED Christmas Day"
     },
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "qualityScore": 93,
     "qualityTier": "featured",
     "visibility": "public",
@@ -3174,16 +3251,27 @@
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Tasmanian_devils_making_noise_2018.webm/1920px-Tasmanian_devils_making_noise_2018.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "alt": "Tasmania Zoo, Tasmania",
+        "attribution": "Studio 68",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tasmanian_devils_making_noise_2018.webm",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
       }
     ],
     "officialSource": {
       "type": "official-website",
       "url": "https://tasmaniazoo.com.au/",
       "source": "verified-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://tasmaniazoo.com.au/"
     }
@@ -3354,7 +3442,7 @@
       },
       "openingHours": {
         "type": "official-website",
-        "url": "https://mona.net.au/contact",
+        "url": "https://mona.net.au/tickets",
         "checkedAt": "2026-12-30"
       },
       "bookingUrl": {
@@ -3380,7 +3468,7 @@
       "startTime": "09:00",
       "endTime": "17:00"
     },
-    "openingHours": "Mo-Su 09:00-17:00",
+    "openingHours": "Th,Fr,Sa,Su,Mo 10:00-17:00; Th,Fr,Sa,Su,Mo 11:00-17:00; Th,Fr,Sa,Su 11:00-17:00",
     "gallery": [
       {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Museum_of_Old_and_New_Art_%28MONA%29_-_Hobart_-_49142246651.jpg/1920px-Museum_of_Old_and_New_Art_%28MONA%29_-_Hobart_-_49142246651.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3697,14 +3785,14 @@
       },
       "schedule": {
         "type": "official-website",
-        "url": "https://parks.tas.gov.au/explore-our-parks/freycinet-national-park/freycinet-peninsula-circuit/freycinet-overnight-walker-camping",
+        "url": "https://parks.tas.gov.au/explore-our-parks/freycinet-national-park/richardsons-beach-and-honeymoon-bay-camping",
         "checkedAt": "2026-12-30"
       }
     },
     "phone": "03 6256 7000",
     "schedule": {
       "summary": "The centre is open daily from 9am to 4pm with friendly staff on hand to assist with enquiries.​",
-      "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/freycinet-national-park/freycinet-peninsula-circuit/freycinet-overnight-walker-camping",
+      "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/freycinet-national-park/richardsons-beach-and-honeymoon-bay-camping",
       "frequency": "daily",
       "daysOfWeek": [
         "Monday",
@@ -3717,7 +3805,7 @@
       ],
       "startTime": "09:00",
       "endTime": "16:00",
-      "notes": "Gas and fuel stoves may be used except on days of Total Fire Ban, when no naked flames of any sort, including gas and fuel stoves, are allowed in the open."
+      "notes": "Gas and fuel stoves can be used except on days of Total Fire Ban."
     },
     "gallery": [
       {
@@ -3784,6 +3872,28 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freycinet_National_Park_-_Incipience_-_2805542616.jpg",
         "isFallback": false,
         "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Freycinet_Wineglass_Bay_And_Promise_Bay.jpg/1920px-Freycinet_Wineglass_Bay_And_Promise_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Freycinet National Park, Tasmania",
+        "attribution": "Bjørn Christian Tørrissen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freycinet_Wineglass_Bay_And_Promise_Bay.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikidata-p18",
+        "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bennetts_Wallaby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Freycinet National Park, Tasmania",
+        "attribution": "Public domain contributor",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bennetts_Wallaby.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
         "confidence": "high"
       }
     ],
@@ -4011,7 +4121,7 @@
     ],
     "lastWikidataLinkChecked": "2026-12-29",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://farmgatemarket.com.au/"
     }
@@ -4769,7 +4879,7 @@
       },
       "openingHours": {
         "type": "official-website",
-        "url": "https://libraries.tas.gov.au/about-us/contact-us/",
+        "url": "https://libraries.tas.gov.au/locations/bruny-online/",
         "checkedAt": "2026-12-30"
       }
     },
@@ -4795,19 +4905,18 @@
       "type": "official-website",
       "url": "https://libraries.tas.gov.au/locations/allport-library-and-museum-of-fine-arts/",
       "source": "wikidata:P856",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     "address": "Ground Floor, 91 Murray Street Hobart, Tasmania 7000",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Allport_Library_and_Museum_of_Fine_Arts",
     "lastWikidataChecked": "2026-10-06",
     "officialSourceCheck": {
-      "status": "unreachable",
+      "status": "ok",
       "checkedAt": "2026-12-30",
-      "url": "https://libraries.tas.gov.au/locations/allport-library-and-museum-of-fine-arts/",
-      "error": "The operation was aborted due to timeout"
+      "url": "https://libraries.tas.gov.au/locations/allport-library-and-museum-of-fine-arts/"
     },
     "bookingUrl": "https://libraries.tas.gov.au/locations/bicheno-library/",
-    "openingHours": "Mo,Tu,We,Th,Fr 09:30-05:00"
+    "openingHours": "Mo 09:00-12:00; Tu 09:00-12:00; We 09:00-12:00"
   },
   {
     "slug": "museum-of-old-and-new-art",
@@ -4872,7 +4981,7 @@
       },
       "openingHours": {
         "type": "official-website",
-        "url": "https://mona.net.au/contact",
+        "url": "https://mona.net.au/tickets",
         "checkedAt": "2026-12-30"
       },
       "address": {
@@ -4903,7 +5012,7 @@
       "startTime": "09:00",
       "endTime": "17:00"
     },
-    "openingHours": "Mo-Su 09:00-17:00",
+    "openingHours": "Th,Fr,Sa,Su,Mo 10:00-17:00; Th,Fr,Sa,Su,Mo 11:00-17:00; Th,Fr,Sa,Su 11:00-17:00",
     "qualityScore": 88,
     "qualityTier": "featured",
     "visibility": "public",
@@ -5002,6 +5111,28 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ink_(29936402470).jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/MONA_Forecourt_-_panoramio.jpg/1920px-MONA_Forecourt_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Museum of Old and New Art, Tasmania",
+        "attribution": "Ché Lydia Xyang",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MONA_Forecourt_-_panoramio.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/MONA_-_panoramio.jpg/1920px-MONA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Museum of Old and New Art, Tasmania",
+        "attribution": "Ché Lydia Xyang",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MONA_-_panoramio.jpg",
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
@@ -5491,12 +5622,12 @@
       "openingHours": {
         "type": "official-website",
         "url": "https://wchczeehan.com.au/plan-your-visit/",
-        "checkedAt": "2026-12-29"
+        "checkedAt": "2026-12-30"
       },
       "schedule": {
         "type": "official-website",
         "url": "https://wchczeehan.com.au/plan-your-visit/exploring-the-area/",
-        "checkedAt": "2026-12-29"
+        "checkedAt": "2026-12-30"
       }
     },
     "email": "info@wchczeehan.com.au",
@@ -5510,7 +5641,7 @@
       ],
       "startTime": "09:00"
     },
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "qualityScore": 85,
     "qualityTier": "featured",
     "visibility": "public",
@@ -5531,10 +5662,10 @@
       "type": "official-website",
       "url": "https://wchczeehan.com.au/",
       "source": "verified-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://wchczeehan.com.au/"
     }
@@ -5847,12 +5978,12 @@
       "schedule": {
         "type": "official-website",
         "url": "https://www.beaconsfieldheritage.com.au/contact-us/",
-        "checkedAt": "2026-12-29"
+        "checkedAt": "2026-12-30"
       }
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Beaconsfield_mine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -5887,7 +6018,7 @@
       "type": "official-website",
       "url": "https://www.beaconsfieldheritage.com.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -5932,7 +6063,7 @@
       "Beaconsfield mine.JPG"
     ],
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://www.beaconsfieldheritage.com.au/"
     }
@@ -6350,7 +6481,7 @@
       },
       "schedule": {
         "type": "official-website",
-        "url": "https://www.maritimetas.org/visit/plan-your-visit",
+        "url": "https://www.maritimetas.org/about-us/what-we-do",
         "checkedAt": "2026-12-30"
       }
     },
@@ -6410,8 +6541,8 @@
       "checkedAt": "2026-12-29T01:16:48.357Z"
     },
     "schedule": {
-      "summary": "Located on Hobart's waterfront, opposite Constitution Dock, Maritime Museum Tasmania is open every day of the year (except Christmas Day).",
-      "sourceUrl": "https://www.maritimetas.org/visit/plan-your-visit",
+      "summary": "The museum is open every day (except Christmas Day)",
+      "sourceUrl": "https://www.maritimetas.org/about-us/what-we-do",
       "frequency": "daily",
       "daysOfWeek": [
         "Monday",
@@ -6469,7 +6600,7 @@
     "wikidata": "Q62868012",
     "wikipediaUrl": null,
     "commonsCategory": "Narryna",
-    "openingHours": "Tu 10:00-16:00; We 10:00-16:00; Th 10:00-16:00; Fr 10:00-16:00; Sa 10:00-16:00",
+    "openingHours": "Tu,We,Th,Fr,Sa 10:00-16:30",
     "phone": "0362342791",
     "email": "narryna@tmag.tas.gov.au",
     "address": "103 Hampden Road Battery Point, TAS, 7004 Australia",
@@ -6480,7 +6611,7 @@
     "detailSources": {
       "openingHours": {
         "type": "official-website",
-        "url": "https://www.narryna.com.au/calendar",
+        "url": "https://www.narryna.com.au/about",
         "checkedAt": "2026-12-30"
       },
       "address": {
@@ -6510,8 +6641,8 @@
       },
       "schedule": {
         "type": "official-website",
-        "url": "https://www.narryna.com.au/shop",
-        "checkedAt": "2026-12-29"
+        "url": "https://www.narryna.com.au/about",
+        "checkedAt": "2026-12-30"
       }
     },
     "status": "active",
@@ -6571,14 +6702,17 @@
     },
     "lastOfficialDetailsChecked": "2026-12-30",
     "schedule": {
-      "summary": "Each Tuesday and Friday at 10.30am (unless stated otherwise)",
-      "sourceUrl": "https://www.narryna.com.au/shop",
-      "frequency": "weekly",
+      "summary": "Narryna is open from Tuesday to Saturday from 10:00am–4:30pm for self-guided tours.",
+      "sourceUrl": "https://www.narryna.com.au/about",
       "daysOfWeek": [
         "Tuesday",
-        "Friday"
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
       ],
-      "startTime": "10:30"
+      "startTime": "10:00",
+      "endTime": "16:30"
     },
     "qualityScore": 82,
     "qualityTier": "featured",
@@ -7118,6 +7252,28 @@
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Henry_Hunter_Gallery_TMAG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Tasmanian Museum and Art Gallery, Tasmania",
+        "attribution": "JTdale",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henry_Hunter_Gallery_TMAG.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Constitution-Dock-facing-hbt-cbd.jpg/1920px-Constitution-Dock-facing-hbt-cbd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Tasmanian Museum and Art Gallery, Tasmania",
+        "attribution": "Wiki ian",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Constitution-Dock-facing-hbt-cbd.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
       }
     ]
   },
@@ -7344,12 +7500,12 @@
       },
       "openingHours": {
         "type": "official-website",
-        "url": "https://www.qvmag.tas.gov.au/Visit/Accessibility",
+        "url": "https://www.qvmag.tas.gov.au/Visit/Venue-hire",
         "checkedAt": "2026-12-30"
       },
       "schedule": {
         "type": "official-website",
-        "url": "https://www.qvmag.tas.gov.au/Planetarium/Session-times",
+        "url": "https://www.qvmag.tas.gov.au/Visit/Getting-around",
         "checkedAt": "2026-12-30"
       }
     },
@@ -7454,7 +7610,7 @@
     },
     "schedule": {
       "summary": "Free entry, open 10am to 4pm daily",
-      "sourceUrl": "https://www.qvmag.tas.gov.au/Planetarium/Session-times",
+      "sourceUrl": "https://www.qvmag.tas.gov.au/Visit/Getting-around",
       "frequency": "daily",
       "daysOfWeek": [
         "Monday",
@@ -7467,7 +7623,7 @@
       ],
       "startTime": "10:00",
       "endTime": "16:00",
-      "notes": "The Planetarium is closed on public holidays."
+      "notes": "* Closed Good Friday and Christmas Day."
     },
     "qualityScore": 81,
     "qualityTier": "featured",
@@ -7678,8 +7834,8 @@
       },
       "openingHours": {
         "type": "official-website",
-        "url": "https://www.warwyn.tas.gov.au/visitors/caravanning-and-camping/waratah-campground/",
-        "checkedAt": "2026-12-29"
+        "url": "https://www.warwyn.tas.gov.au/council-facilities/book-a-facility/",
+        "checkedAt": "2026-12-30"
       },
       "email": {
         "type": "official-website",
@@ -8427,6 +8583,28 @@
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gordon_Dam.jpg/1920px-Gordon_Dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Southwest National Park, Tasmania",
+        "attribution": "JJ Harrison",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gordon_Dam.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Francis_Turbine_Shaft_and_Bearings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Southwest National Park, Tasmania",
+        "attribution": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francis_Turbine_Shaft_and_Bearings.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
       }
     ],
     "officialSource": {
@@ -8600,6 +8778,28 @@
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gordon_Dam.jpg/1920px-Gordon_Dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Southwest National Park, Tasmania",
+        "attribution": "JJ Harrison",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gordon_Dam.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Francis_Turbine_Shaft_and_Bearings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Southwest National Park, Tasmania",
+        "attribution": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francis_Turbine_Shaft_and_Bearings.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
       }
     ],
     "officialSource": {
@@ -8618,6 +8818,128 @@
       "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://parks.tas.gov.au/explore-our-parks/southwest-national-park"
+    }
+  },
+  {
+    "slug": "bass-strait-maritime-centre",
+    "name": "Bass Strait Maritime Centre",
+    "town": "Devonport",
+    "region": "North West",
+    "latitude": -41.1667055,
+    "longitude": 146.3630688,
+    "categories": [
+      "Museums",
+      "Art & Culture",
+      "Rainy Day"
+    ],
+    "summary": "Museum in or near Devonport.",
+    "website": "https://www.bassstraitmc.com.au/",
+    "sourceUrl": "https://www.openstreetmap.org/node/2560991110",
+    "sourceType": "openstreetmap",
+    "sourceId": "node/2560991110",
+    "wikidata": null,
+    "wikipediaUrl": null,
+    "commonsCategory": null,
+    "openingHours": "Mo-Su 00:00-12:00",
+    "phone": "+61 3 6424 7100",
+    "email": "bookings@bassstrait.museum",
+    "address": "6 Gloucester Avenue, Devonport, TAS, 7310",
+    "fee": null,
+    "wheelchair": null,
+    "operator": null,
+    "detailSources": {
+      "phone": {
+        "type": "openstreetmap",
+        "url": "https://www.openstreetmap.org/node/2560991110",
+        "checkedAt": "2026-12-29"
+      },
+      "address": {
+        "type": "openstreetmap",
+        "url": "https://www.openstreetmap.org/node/2560991110",
+        "checkedAt": "2026-12-29"
+      },
+      "openingHours": {
+        "type": "official-website",
+        "url": "https://bassstrait.museum/tickets/",
+        "checkedAt": "2026-12-30"
+      },
+      "schedule": {
+        "type": "official-website",
+        "url": "https://bassstrait.museum/tickets/tour-groups/",
+        "checkedAt": "2026-12-30"
+      }
+    },
+    "status": "active",
+    "lastChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
+    "lastOsmDetailsChecked": "2026-12-29",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Bass_Strait_Maritime_Centre.jpg/1920px-Bass_Strait_Maritime_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Bass Strait Maritime Centre, Tasmania",
+      "attribution": "MareeBrodzinski",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bass_Strait_Maritime_Centre.jpg",
+      "isFallback": false,
+      "sourceMethod": "commons-search",
+      "confidence": "high"
+    },
+    "reviewLinks": [
+      {
+        "provider": "google-maps",
+        "label": "Reviews & visitor photos on Google Maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Bass%20Strait%20Maritime%20Centre%20Devonport%20Tasmania"
+      }
+    ],
+    "officialSource": {
+      "type": "official-website",
+      "url": "https://bassstrait.museum/",
+      "source": "openstreetmap-website",
+      "checkedAt": "2026-12-30"
+    },
+    "websiteCheck": {
+      "status": "ok",
+      "code": 200,
+      "checkedAt": "2026-12-29T01:17:46.974Z"
+    },
+    "schedule": {
+      "summary": "Open Daily: Mon – Sun 10.00am – 3.00pm",
+      "sourceUrl": "https://bassstrait.museum/tickets/tour-groups/",
+      "frequency": "daily",
+      "daysOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "startTime": "10:00",
+      "endTime": "15:00",
+      "notes": "Closed: 24-28 December 2026, New Year&#8217;s Day, Good Friday, ANZAC Day"
+    },
+    "qualityScore": 75,
+    "qualityTier": "featured",
+    "visibility": "public",
+    "qualitySignals": [
+      "proper-name",
+      "website",
+      "verified-website",
+      "real-image",
+      "opening-hours",
+      "address",
+      "contact-details",
+      "booking-link",
+      "review-link",
+      "details-checked"
+    ],
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-29",
+    "officialSourceCheck": {
+      "status": "ok",
+      "checkedAt": "2026-12-30",
+      "url": "https://bassstrait.museum/"
     }
   },
   {
@@ -8841,7 +9163,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://hobartandbeyond.com.au/event/crabtree-crop-crafts-market/"
     },
@@ -8952,7 +9274,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://hobartandbeyond.com.au/event/lunawanna-makers-and-produce-market/"
     },
@@ -9014,7 +9336,7 @@
       },
       "openingHours": {
         "type": "official-website",
-        "url": "https://www.hzaa.com.au/plan-your-visit/faqs/general-faqs/",
+        "url": "https://www.hzaa.com.au/plan-your-visit/kayak-travel/",
         "checkedAt": "2026-12-30"
       },
       "bookingUrl": {
@@ -9040,7 +9362,7 @@
       "endTime": "17:00",
       "notes": "Christmas Table Booking"
     },
-    "openingHours": "Mo-Su 09:00-17:00; Mo-Su 09:00-05:00",
+    "openingHours": "Mo-Su 09:00-17:00",
     "qualityScore": 75,
     "qualityTier": "featured",
     "visibility": "public",
@@ -9291,127 +9613,6 @@
     }
   },
   {
-    "slug": "bass-strait-maritime-centre",
-    "name": "Bass Strait Maritime Centre",
-    "town": "Devonport",
-    "region": "North West",
-    "latitude": -41.1667055,
-    "longitude": 146.3630688,
-    "categories": [
-      "Museums",
-      "Art & Culture",
-      "Rainy Day"
-    ],
-    "summary": "Museum in or near Devonport.",
-    "website": "https://www.bassstraitmc.com.au/",
-    "sourceUrl": "https://www.openstreetmap.org/node/2560991110",
-    "sourceType": "openstreetmap",
-    "sourceId": "node/2560991110",
-    "wikidata": null,
-    "wikipediaUrl": null,
-    "commonsCategory": null,
-    "openingHours": "Mo-Su 00:00-12:00",
-    "phone": "+61 3 6424 7100",
-    "email": "bookings@bassstrait.museum",
-    "address": "6 Gloucester Avenue, Devonport, TAS, 7310",
-    "fee": null,
-    "wheelchair": null,
-    "operator": null,
-    "detailSources": {
-      "phone": {
-        "type": "openstreetmap",
-        "url": "https://www.openstreetmap.org/node/2560991110",
-        "checkedAt": "2026-12-29"
-      },
-      "address": {
-        "type": "openstreetmap",
-        "url": "https://www.openstreetmap.org/node/2560991110",
-        "checkedAt": "2026-12-29"
-      },
-      "openingHours": {
-        "type": "official-website",
-        "url": "https://bassstrait.museum/tickets/",
-        "checkedAt": "2026-12-29"
-      },
-      "schedule": {
-        "type": "official-website",
-        "url": "https://bassstrait.museum/tickets/tour-groups/",
-        "checkedAt": "2026-12-29"
-      }
-    },
-    "status": "active",
-    "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
-    "lastOsmDetailsChecked": "2026-12-29",
-    "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Bass_Strait_Maritime_Centre.jpg/1920px-Bass_Strait_Maritime_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "alt": "Bass Strait Maritime Centre, Tasmania",
-      "attribution": "MareeBrodzinski",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bass_Strait_Maritime_Centre.jpg",
-      "isFallback": false,
-      "sourceMethod": "commons-search",
-      "confidence": "high"
-    },
-    "reviewLinks": [
-      {
-        "provider": "google-maps",
-        "label": "Reviews & visitor photos on Google Maps",
-        "url": "https://www.google.com/maps/search/?api=1&query=Bass%20Strait%20Maritime%20Centre%20Devonport%20Tasmania"
-      }
-    ],
-    "officialSource": {
-      "type": "official-website",
-      "url": "https://bassstrait.museum/",
-      "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
-    },
-    "websiteCheck": {
-      "status": "ok",
-      "code": 200,
-      "checkedAt": "2026-12-29T01:17:46.974Z"
-    },
-    "schedule": {
-      "summary": "Open Daily: Mon – Sun 10.00am – 3.00pm",
-      "sourceUrl": "https://bassstrait.museum/tickets/tour-groups/",
-      "frequency": "daily",
-      "daysOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "startTime": "10:00",
-      "endTime": "15:00",
-      "notes": "Closed: 24-28 December 2026, New Year&#8217;s Day, Good Friday, ANZAC Day"
-    },
-    "qualityScore": 73,
-    "qualityTier": "featured",
-    "visibility": "public",
-    "qualitySignals": [
-      "proper-name",
-      "website",
-      "verified-website",
-      "real-image",
-      "opening-hours",
-      "address",
-      "contact-details",
-      "review-link",
-      "details-checked"
-    ],
-    "rankedAt": "2026-12-30",
-    "lastWikidataLinkChecked": "2026-12-29",
-    "officialSourceCheck": {
-      "status": "identity-mismatch",
-      "checkedAt": "2026-12-30",
-      "url": "https://bassstrait.museum/"
-    }
-  },
-  {
     "slug": "harvest-launceston-community-farmers-market",
     "name": "Harvest Launceston Community Farmers Market",
     "town": "Launceston",
@@ -9504,7 +9705,7 @@
     "bookingUrl": "https://harvestmarket.org.au/meet-our-stallholders/",
     "lastWikidataLinkChecked": "2026-12-29",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://harvestmarket.org.au/"
     }
@@ -9938,7 +10139,7 @@
       },
       "schedule": {
         "type": "official-website",
-        "url": "https://bridestowelavender.com.au/visit/woodcroft-cafe/",
+        "url": "https://bridestowelavender.com.au/contact/film-photography/",
         "checkedAt": "2026-12-30"
       }
     },
@@ -9978,7 +10179,7 @@
     "lastOfficialDetailsChecked": "2026-12-30",
     "schedule": {
       "summary": "Opening hours: Currently open daily 9am - 5pm (Closed Christmas Day)",
-      "sourceUrl": "https://bridestowelavender.com.au/visit/woodcroft-cafe/",
+      "sourceUrl": "https://bridestowelavender.com.au/contact/film-photography/",
       "frequency": "daily",
       "daysOfWeek": [
         "Monday",
@@ -10212,6 +10413,28 @@
         "isFallback": false,
         "sourceMethod": "commons-search",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Au_tas_cradle_mountain_1.jpg/1920px-Au_tas_cradle_mountain_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Cradle Mountain-Lake St Clair National Park, Tasmania",
+        "attribution": "Wj32 ( talk · contribs )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Au_tas_cradle_mountain_1.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Au_tas_cradle_mountain_2.jpg/1920px-Au_tas_cradle_mountain_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Cradle Mountain-Lake St Clair National Park, Tasmania",
+        "attribution": "Wj32 ( talk · contribs )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Au_tas_cradle_mountain_2.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
       }
     ],
     "lastWikidataLinkChecked": "2026-10-07",
@@ -10274,6 +10497,11 @@
         "type": "official-website",
         "url": "https://www.riversdaleestate.com.au/",
         "checkedAt": "2026-12-29"
+      },
+      "schedule": {
+        "type": "official-website",
+        "url": "https://www.riversdaleestate.com.au/french-bistro",
+        "checkedAt": "2026-12-30"
       }
     },
     "status": "active",
@@ -10331,6 +10559,18 @@
       "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://www.riversdaleestate.com.au/"
+    },
+    "schedule": {
+      "summary": "We are open Friday to Sunday with sittings from 11am - 2.30pm unless sold out.",
+      "sourceUrl": "https://www.riversdaleestate.com.au/french-bistro",
+      "daysOfWeek": [
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "startTime": "11:00",
+      "endTime": "14:30",
+      "notes": "Due to a series of private events prior to Christmas 2026 please contact us below regarding availability."
     }
   },
   {
@@ -10683,7 +10923,7 @@
     "detailSources": {
       "openingHours": {
         "type": "official-website",
-        "url": "https://bangorshed.com.au/pages/assessibility-at-bangor",
+        "url": "https://bangorshed.com.au/pages/farm",
         "checkedAt": "2026-12-30"
       },
       "phone": {
@@ -10703,7 +10943,7 @@
       },
       "schedule": {
         "type": "official-website",
-        "url": "https://bangorshed.com.au/pages/assessibility-at-bangor",
+        "url": "https://bangorshed.com.au/pages/farm",
         "checkedAt": "2026-12-30"
       }
     },
@@ -10743,7 +10983,7 @@
     "lastOfficialDetailsChecked": "2026-12-30",
     "schedule": {
       "summary": "We are open 10am to 5pm daily",
-      "sourceUrl": "https://bangorshed.com.au/pages/assessibility-at-bangor",
+      "sourceUrl": "https://bangorshed.com.au/pages/farm",
       "frequency": "daily",
       "daysOfWeek": [
         "Monday",
@@ -11485,6 +11725,28 @@
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Thylacine_footage_compilation.ogv/500px-Thylacine_footage_compilation.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "alt": "Hobart Zoo, Tasmania",
+        "attribution": "1911 footage by \"Mr. Williamson\", 1933 footage by David Fleay. Authors of the 1928 footage are unknown.",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thylacine_footage_compilation.ogv",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/GIF_of_%22Thylacine_footage_compilation%22.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Hobart Zoo, Tasmania",
+        "attribution": "1911 footage by \"Mr. Williamson\", 1933 footage by David Fleay. Authors of the 1928 footage are unknown.",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:GIF_of_%22Thylacine_footage_compilation%22.gif",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
       }
     ],
     "commonsCategory": "Beaumaris Zoo",
@@ -11761,7 +12023,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cygnet_Living_History_Museum_20201114-010.jpg/1920px-Cygnet_Living_History_Museum_20201114-010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -11785,7 +12047,7 @@
       "type": "official-website",
       "url": "https://clhm.org/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -11807,7 +12069,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://clhm.org/"
     }
@@ -12655,7 +12917,7 @@
       "openingHours": {
         "type": "official-website",
         "url": "https://lilydaletasmania.com.au/faq/lilydale-market-dates-and-stall-info/",
-        "checkedAt": "2026-12-29"
+        "checkedAt": "2026-12-30"
       },
       "phone": {
         "type": "official-website",
@@ -12691,7 +12953,7 @@
     "openingHours": "",
     "phone": "0418684108President",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://lilydaletasmania.com.au/faq/lilydale-market-dates-and-stall-info/"
     },
@@ -12817,117 +13079,6 @@
       "checkedAt": "2026-12-30",
       "url": "https://richmondarms.com.au/"
     }
-  },
-  {
-    "slug": "coles-beach",
-    "name": "Coles Beach",
-    "town": "Devonport",
-    "region": "North West",
-    "latitude": -41.16,
-    "longitude": 146.34,
-    "categories": [
-      "Nature & Walks",
-      "Outdoor",
-      "Free"
-    ],
-    "summary": "Coles Beach, accessed via Coles Beach Road in Devonport, has nearby public toilets, a walking and cycling track, electric barbecue, picnic shelters, a car park and an outdoor shower. Devonport City Council monitors beach water quality in summer.",
-    "website": null,
-    "sourceUrl": "https://www.wikidata.org/wiki/Q21956215",
-    "sourceType": "wikidata",
-    "sourceId": "Q21956215",
-    "wikidata": "Q21956215",
-    "status": "active",
-    "lastChecked": "2026-10-06",
-    "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Coles_bay_beach.JPG/1920px-Coles_bay_beach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "alt": "Coles Beach, Tasmania",
-      "attribution": "Aaroncrick",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coles_bay_beach.JPG",
-      "isFallback": false,
-      "sourceMethod": "commons-search",
-      "confidence": "high"
-    },
-    "reviewLinks": [
-      {
-        "provider": "google-maps",
-        "label": "Reviews & visitor photos on Google Maps",
-        "url": "https://www.google.com/maps/search/?api=1&query=Coles%20Beach%20Tasmania%20Tasmania"
-      }
-    ],
-    "lastDetailsChecked": "2026-12-30",
-    "qualityScore": 62,
-    "qualityTier": "featured",
-    "visibility": "public",
-    "qualitySignals": [
-      "proper-name",
-      "wikidata",
-      "real-image",
-      "address",
-      "review-link",
-      "details-checked"
-    ],
-    "rankedAt": "2026-12-30",
-    "lastWikidataChecked": "2026-10-06",
-    "address": "Coles Beach Road, Devonport TAS 7310",
-    "detailSources": {
-      "town": {
-        "type": "verified-source",
-        "url": "https://www.devonport.tas.gov.au/park-recreation/coles-beach/",
-        "checkedAt": "2026-12-30"
-      },
-      "region": {
-        "type": "verified-source",
-        "url": "https://www.devonport.tas.gov.au/park-recreation/coles-beach/",
-        "checkedAt": "2026-12-30"
-      },
-      "address": {
-        "type": "verified-source",
-        "url": "https://www.devonport.tas.gov.au/park-recreation/coles-beach/",
-        "checkedAt": "2026-12-30"
-      },
-      "summary": {
-        "type": "verified-source",
-        "url": "https://www.devonport.tas.gov.au/park-recreation/coles-beach/",
-        "checkedAt": "2026-12-30"
-      }
-    },
-    "gallery": [
-      {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mary_Ellen_at_Coles_Bay_beach_%283-3%29_-_Flickr_-_brewbooks.jpg/1920px-Mary_Ellen_at_Coles_Bay_beach_%283-3%29_-_Flickr_-_brewbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "alt": "Coles Beach, Tasmania",
-        "attribution": "brewbooks from near Seattle, USA",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Ellen_at_Coles_Bay_beach_(3-3)_-_Flickr_-_brewbooks.jpg",
-        "isFallback": false,
-        "sourceMethod": "commons-search",
-        "confidence": "high"
-      },
-      {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Mary_Ellen_at_Coles_Bay_beach_%282-3%29_-_Flickr_-_brewbooks.jpg/1920px-Mary_Ellen_at_Coles_Bay_beach_%282-3%29_-_Flickr_-_brewbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "alt": "Coles Beach, Tasmania",
-        "attribution": "brewbooks from near Seattle, USA",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Ellen_at_Coles_Bay_beach_(2-3)_-_Flickr_-_brewbooks.jpg",
-        "isFallback": false,
-        "sourceMethod": "commons-search",
-        "confidence": "high"
-      },
-      {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mary_Ellen_at_Coles_Bay_beach_%281-3%29_-_Flickr_-_brewbooks.jpg/1920px-Mary_Ellen_at_Coles_Bay_beach_%281-3%29_-_Flickr_-_brewbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "alt": "Coles Beach, Tasmania",
-        "attribution": "brewbooks from near Seattle, USA",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Ellen_at_Coles_Bay_beach_(1-3)_-_Flickr_-_brewbooks.jpg",
-        "isFallback": false,
-        "sourceMethod": "commons-search",
-        "confidence": "high"
-      }
-    ]
   },
   {
     "slug": "lookout",
@@ -14335,6 +14486,28 @@
         "isFallback": false,
         "sourceMethod": "commons-search",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Fossil-Bluff-20070423-030.jpg/1920px-Fossil-Bluff-20070423-030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Bluff Beach, Tasmania",
+        "attribution": "Gary Houston",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fossil-Bluff-20070423-030.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Fossil-Bluff-20070423-032.jpg/1920px-Fossil-Bluff-20070423-032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Bluff Beach, Tasmania",
+        "attribution": "Gary Houston",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fossil-Bluff-20070423-032.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
       }
     ]
   },
@@ -14452,6 +14625,28 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Primrose_Sands_bluff_and_beach.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Fossil-Bluff-20070423-030.jpg/1920px-Fossil-Bluff-20070423-030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Bluff Beach, Tasmania",
+        "attribution": "Gary Houston",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fossil-Bluff-20070423-030.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Fossil-Bluff-20070423-032.jpg/1920px-Fossil-Bluff-20070423-032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Bluff Beach, Tasmania",
+        "attribution": "Gary Houston",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fossil-Bluff-20070423-032.jpg",
         "isFallback": false,
         "sourceMethod": "commons-search",
         "confidence": "high"
@@ -14575,6 +14770,28 @@
         "isFallback": false,
         "sourceMethod": "commons-search",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Boat-Habour-beach-20150411-008.jpg/1920px-Boat-Habour-beach-20150411-008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Boat Harbour Beach, Tasmania",
+        "attribution": "Gary Houston",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boat-Habour-beach-20150411-008.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/A_Residence_in_Tasmania%3B_with_a_Descriptive_Tour_through_the_Island_from_Macquarie_Harbour_to_Circular_Head_%28IA_dli.granth.53427%29.pdf/page1-500px-A_Residence_in_Tasmania%3B_with_a_Descriptive_Tour_through_the_Island_from_Macquarie_Harbour_to_Circular_Head_%28IA_dli.granth.53427%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Boat Harbour Beach, Tasmania",
+        "attribution": "Stoney, H. Butler",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Residence_in_Tasmania;_with_a_Descriptive_Tour_through_the_Island_from_Macquarie_Harbour_to_Circular_Head_(IA_dli.granth.53427).pdf",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "medium"
       }
     ]
   },
@@ -15108,6 +15325,28 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coningham_Beach_04.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Coningham_Beach_07.jpg/1920px-Coningham_Beach_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Coningham Beach, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coningham_Beach_07.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Coningham_Beach_08.jpg/1920px-Coningham_Beach_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Coningham Beach, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coningham_Beach_08.jpg",
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
@@ -17799,6 +18038,17 @@
         "isFallback": false,
         "sourceMethod": "commons-search",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sandy_Bay_Road_near_Lords_Beach%2C_Tasmania_02.jpg/1920px-Sandy_Bay_Road_near_Lords_Beach%2C_Tasmania_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Lords Beach, Tasmania",
+        "attribution": "Chuq",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandy_Bay_Road_near_Lords_Beach,_Tasmania_02.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
       }
     ],
     "wikidataImages": [
@@ -18331,6 +18581,28 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norman_Bay.jpg",
         "isFallback": false,
         "sourceMethod": "wikidata-p18",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Fifth_Ramp%2C_Tidal_River_VIC_3960%2C_Australia_-_panoramio.jpg/1920px-Fifth_Ramp%2C_Tidal_River_VIC_3960%2C_Australia_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Norman Beach, Tasmania",
+        "attribution": "Emin Başar ÖZDEMİR",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fifth_Ramp,_Tidal_River_VIC_3960,_Australia_-_panoramio.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikidata-p18",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Wilsons_Promontory_southwest_5_Stevage.jpg/1920px-Wilsons_Promontory_southwest_5_Stevage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Norman Beach, Tasmania",
+        "attribution": "Steve Bennett",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wilsons_Promontory_southwest_5_Stevage.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
         "confidence": "high"
       }
     ]
@@ -20900,6 +21172,28 @@
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/EL048_054_%2811579127823%29.jpg/1920px-EL048_054_%2811579127823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Don River Railway, Tasmania",
+        "attribution": "Trainiac from Australia",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:EL048_054_(11579127823).jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Don_River_Railway_Devonport_Tasmania.jpg/1920px-Don_River_Railway_Devonport_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Don River Railway, Tasmania",
+        "attribution": "Steven Penton",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Don_River_Railway_Devonport_Tasmania.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
       }
     ]
   },
@@ -21145,6 +21439,28 @@
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Galley_Museum_Queenstown_4.jpg/1920px-Galley_Museum_Queenstown_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Galley Museum, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galley_Museum_Queenstown_4.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Galley_Museum_Queenstown_5.jpg/1920px-Galley_Museum_Queenstown_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Galley Museum, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galley_Museum_Queenstown_5.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
       }
     ]
   },
@@ -21167,7 +21483,7 @@
     "wikidata": null,
     "wikipediaUrl": null,
     "commonsCategory": null,
-    "openingHours": "Mo-Su 09:00-17:00; Mo-Su 09:00-05:00",
+    "openingHours": "Mo-Su 09:00-17:00",
     "phone": "+61 3 6260 2444",
     "email": null,
     "address": "620 Middle Tea Tree Rd, Tea Tree, Australia, TAS 7017",
@@ -21178,7 +21494,7 @@
     "detailSources": {
       "openingHours": {
         "type": "official-website",
-        "url": "https://www.hzaa.com.au/plan-your-visit/faqs/general-faqs/",
+        "url": "https://www.hzaa.com.au/plan-your-visit/kayak-travel/",
         "checkedAt": "2026-12-30"
       },
       "phone": {
@@ -21571,6 +21887,28 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maria_Island_East_Coast.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Darlington%2C_Maria_Island.jpg/1920px-Darlington%2C_Maria_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "beach on Maria Island, Tasmania",
+        "attribution": "Beth Proudley",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darlington,_Maria_Island.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Beach_at_Orford_looking_toward_Maria_Island.jpg/1920px-Beach_at_Orford_looking_toward_Maria_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "beach on Maria Island, Tasmania",
+        "attribution": "Michael Coghlan",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beach_at_Orford_looking_toward_Maria_Island.jpg",
         "isFallback": false,
         "sourceMethod": "commons-search",
         "confidence": "high"
@@ -24720,7 +25058,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/indoor.svg",
@@ -24742,7 +25080,7 @@
       "type": "official-website",
       "url": "https://springbaymaritimemuseum.org.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -24765,10 +25103,9 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "unreachable",
+      "status": "ok",
       "checkedAt": "2026-12-30",
-      "url": "https://springbaymaritimemuseum.org.au/",
-      "error": "The operation was aborted due to timeout"
+      "url": "https://springbaymaritimemuseum.org.au/"
     }
   },
   {
@@ -24886,6 +25223,28 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wilsons_Promontory_National_Park_-_Squeaky_Beach_sunset.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Norman_Beach%2C_Tidal_River%2C_and_squeaky_beach_from_Mt_Oberon_summit.jpg/1920px-Norman_Beach%2C_Tidal_River%2C_and_squeaky_beach_from_Mt_Oberon_summit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Squeaky Beach, Tasmania",
+        "attribution": "Emanuele.ancona",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norman_Beach,_Tidal_River,_and_squeaky_beach_from_Mt_Oberon_summit.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Norman_Beach_and_squeaky_beach_from_Mt_Oberon_summit_02.jpg/1920px-Norman_Beach_and_squeaky_beach_from_Mt_Oberon_summit_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Squeaky Beach, Tasmania",
+        "attribution": "Emanuele.ancona",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norman_Beach_and_squeaky_beach_from_Mt_Oberon_summit_02.jpg",
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
@@ -25274,6 +25633,28 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Werona_33_Trevallyn_Road,_Trevallyn,_Launceston_TAS_7250.JPG",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Trevallyn_Dam.jpg/1920px-Trevallyn_Dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Trevallyn, Tasmania",
+        "attribution": "Scott Davis",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trevallyn_Dam.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/House_near_Bain_Street_Trevallyn_Launceston.JPG/1920px-House_near_Bain_Street_Trevallyn_Launceston.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Trevallyn, Tasmania",
+        "attribution": "Ruwoltj",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_near_Bain_Street_Trevallyn_Launceston.JPG",
         "isFallback": false,
         "sourceMethod": "commons-search",
         "confidence": "high"
@@ -26186,6 +26567,17 @@
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Lake_Lea_edge_of_wetlands.jpg/1920px-Lake_Lea_edge_of_wetlands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Vale of Belvoir Reserve, Tasmania",
+        "attribution": "AnnaHackett",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Lea_edge_of_wetlands.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
       }
     ]
   },
@@ -26999,7 +27391,7 @@
       },
       "schedule": {
         "type": "official-website",
-        "url": "https://www.devilscorner.com.au/contact",
+        "url": "https://www.devilscorner.com.au/about",
         "checkedAt": "2026-12-30"
       }
     },
@@ -27036,7 +27428,7 @@
     },
     "schedule": {
       "summary": "Devil&#x27;s Corner Cellar Door open from 10am-5pm 7 days.",
-      "sourceUrl": "https://www.devilscorner.com.au/contact",
+      "sourceUrl": "https://www.devilscorner.com.au/about",
       "frequency": "daily",
       "daysOfWeek": [
         "Monday",
@@ -27919,6 +28311,28 @@
         "license": "CC BY-SA 2.5",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Richmond_Bridge_Tasmania_Picture_1.JPG",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Richmond_Bridge_Tasmania_date_stone.JPG/1920px-Richmond_Bridge_Tasmania_date_stone.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Richmond Bridge, Tasmania",
+        "attribution": "Luckydog429",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Richmond_Bridge_Tasmania_date_stone.JPG",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Richmond_Bridge_Year_Stone.JPG/1920px-Richmond_Bridge_Year_Stone.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Richmond Bridge, Tasmania",
+        "attribution": "Luckydog429",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Richmond_Bridge_Year_Stone.JPG",
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
@@ -29240,7 +29654,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -29262,7 +29676,7 @@
       "type": "official-website",
       "url": "https://grandvewe.com.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -29285,10 +29699,9 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "unreachable",
+      "status": "ok",
       "checkedAt": "2026-12-30",
-      "url": "https://grandvewe.com.au/",
-      "error": "The operation was aborted due to timeout"
+      "url": "https://grandvewe.com.au/"
     }
   },
   {
@@ -30187,6 +30600,125 @@
       "checkedAt": "2026-12-30",
       "url": "https://maldinirestaurant.com.au/"
     }
+  },
+  {
+    "slug": "mr-korea",
+    "name": "Mr Korea",
+    "town": "Hobart",
+    "region": "Hobart & South",
+    "latitude": -42.8947746,
+    "longitude": 147.3258633,
+    "categories": [
+      "Food & Drink",
+      "Restaurant"
+    ],
+    "summary": "Restaurant in or near Hobart.",
+    "website": "https://www.mrkorea.com.au/",
+    "sourceUrl": "https://www.openstreetmap.org/node/9919399716",
+    "sourceType": "openstreetmap",
+    "sourceId": "node/9919399716",
+    "wikidata": null,
+    "wikipediaUrl": null,
+    "commonsCategory": null,
+    "openingHours": "Th,Fr,Sa,Su 19:30-21:00",
+    "phone": "+61362345961",
+    "email": "mrkoreahobart@gmail.com",
+    "address": "50 King St, Sandy Bay, TAS, 7005",
+    "bookingUrl": "https://www.mrkorea.com.au/reservations",
+    "fee": null,
+    "wheelchair": null,
+    "operator": null,
+    "detailSources": {
+      "openingHours": {
+        "type": "official-website",
+        "url": "https://www.mrkorea.com.au/",
+        "checkedAt": "2026-12-30"
+      },
+      "phone": {
+        "type": "official-website",
+        "url": "https://www.mrkorea.com.au/",
+        "checkedAt": "2026-12-30"
+      },
+      "schedule": {
+        "type": "official-website",
+        "url": "https://www.mrkorea.com.au/",
+        "checkedAt": "2026-12-29"
+      },
+      "email": {
+        "type": "official-website",
+        "url": "https://www.mrkorea.com.au/",
+        "checkedAt": "2026-12-30"
+      },
+      "address": {
+        "type": "official-website",
+        "url": "https://www.mrkorea.com.au/",
+        "checkedAt": "2026-12-30"
+      }
+    },
+    "status": "active",
+    "lastChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
+    "lastOsmDetailsChecked": "2026-12-29",
+    "image": {
+      "url": "/images/categories/food.svg",
+      "alt": "Mr Korea category artwork",
+      "attribution": "TassieNow",
+      "license": "Site artwork",
+      "licenseUrl": null,
+      "sourceUrl": null,
+      "isFallback": true
+    },
+    "reviewLinks": [
+      {
+        "provider": "google-maps",
+        "label": "Reviews & visitor photos on Google Maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Mr%20Korea%20Hobart%20Tasmania"
+      }
+    ],
+    "officialSource": {
+      "type": "official-website",
+      "url": "https://www.mrkorea.com.au/",
+      "source": "openstreetmap-website",
+      "checkedAt": "2026-12-30"
+    },
+    "websiteCheck": {
+      "status": "ok",
+      "code": 200,
+      "checkedAt": "2026-12-29T01:16:53.597Z"
+    },
+    "schedule": {
+      "summary": "Indulge in our $59 late night buffet, available every Thursday to Sunday 7.30pm.",
+      "sourceUrl": "https://www.mrkorea.com.au/",
+      "frequency": "weekly",
+      "daysOfWeek": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "startTime": "19:30"
+    },
+    "qualityScore": 52,
+    "qualityTier": "strong",
+    "visibility": "public",
+    "qualitySignals": [
+      "proper-name",
+      "website",
+      "verified-website",
+      "opening-hours",
+      "address",
+      "contact-details",
+      "booking-link",
+      "review-link",
+      "details-checked"
+    ],
+    "rankedAt": "2026-12-30",
+    "officialSourceCheck": {
+      "status": "ok",
+      "checkedAt": "2026-12-30",
+      "url": "https://www.mrkorea.com.au/"
+    },
+    "lastOfficialDetailsChecked": "2026-12-30"
   },
   {
     "slug": "mr-burger",
@@ -31474,7 +32006,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -31496,7 +32028,7 @@
       "type": "official-website",
       "url": "https://www.restauranttasman.com.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -31519,7 +32051,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://www.restauranttasman.com.au/"
     }
@@ -31986,7 +32518,7 @@
       },
       "openingHours": {
         "type": "official-website",
-        "url": "https://urbangreek.com.au/corporate-and-party-bookings/",
+        "url": "https://urbangreek.com.au/about-us/",
         "checkedAt": "2026-12-30"
       },
       "email": {
@@ -32271,6 +32803,28 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cradle_Mountain_-_6.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Cradle_Mountain_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Cradle Mountain, Tasmania",
+        "attribution": "Stefan Karpiniec",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cradle_Mountain_-_8.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Cradle_Mountain_-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Cradle Mountain, Tasmania",
+        "attribution": "Stefan Karpiniec",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cradle_Mountain_-_7.jpg",
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
@@ -32915,7 +33469,7 @@
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
-      "alt": "Bakers Delight category artwork",
+      "alt": "Bakers Delight Claremont Plaza category artwork",
       "attribution": "TassieNow",
       "license": "Site artwork",
       "licenseUrl": null,
@@ -33562,6 +34116,28 @@
         "license": "Public domain",
         "licenseUrl": null,
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Callington_Mill_1880.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Callington_Mill_circa_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Callington Mill, Tasmania",
+        "attribution": "Unknown author Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Callington_Mill_circa_1900.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Callington_Mill_notice_1840.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Callington Mill, Tasmania",
+        "attribution": "Unknown author Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Callington_Mill_notice_1840.jpg",
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
@@ -35841,7 +36417,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -35863,14 +36439,14 @@
       "type": "official-website",
       "url": "https://lanigansvineyard.com.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
       "code": 200,
       "checkedAt": "2026-12-29T01:18:03.268Z"
     },
-    "lastOfficialDetailsChecked": "2026-12-29",
+    "lastOfficialDetailsChecked": "2026-12-30",
     "qualityScore": 50,
     "qualityTier": "strong",
     "visibility": "public",
@@ -35886,7 +36462,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://lanigansvineyard.com.au/"
     }
@@ -38055,6 +38631,28 @@
         "isFallback": false,
         "sourceMethod": "wikimedia-category",
         "confidence": "high"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sarah_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Sarah Island, Tasmania",
+        "attribution": "PelionClimber",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarah_Island.jpg",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Strahan_banner_Sarah_Island.JPG/1920px-Strahan_banner_Sarah_Island.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Sarah Island, Tasmania",
+        "attribution": "AlasdairW",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strahan_banner_Sarah_Island.JPG",
+        "isFallback": false,
+        "sourceMethod": "wikimedia-category",
+        "confidence": "high"
       }
     ],
     "reviewLinks": [
@@ -38491,12 +39089,12 @@
       "schedule": {
         "type": "official-website",
         "url": "https://icecreameryandco.com.au/contact-us/",
-        "checkedAt": "2026-12-29"
+        "checkedAt": "2026-12-30"
       }
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -38518,7 +39116,7 @@
       "type": "official-website",
       "url": "https://icecreameryandco.com.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -38556,7 +39154,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://icecreameryandco.com.au/"
     }
@@ -39166,7 +39764,7 @@
       "type": "official-website",
       "url": "https://whiskandco.com.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -39188,7 +39786,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://whiskandco.com.au/"
     }
@@ -39518,7 +40116,7 @@
       },
       "schedule": {
         "type": "official-website",
-        "url": "https://bridestowelavender.com.au/visit/woodcroft-cafe/",
+        "url": "https://bridestowelavender.com.au/contact/film-photography/",
         "checkedAt": "2026-12-30"
       }
     },
@@ -39556,7 +40154,7 @@
     "lastOfficialDetailsChecked": "2026-12-30",
     "schedule": {
       "summary": "Opening hours: Currently open daily 9am - 5pm (Closed Christmas Day)",
-      "sourceUrl": "https://bridestowelavender.com.au/visit/woodcroft-cafe/",
+      "sourceUrl": "https://bridestowelavender.com.au/contact/film-photography/",
       "frequency": "daily",
       "daysOfWeek": [
         "Monday",
@@ -40327,113 +40925,6 @@
     }
   },
   {
-    "slug": "mr-korea",
-    "name": "Mr Korea",
-    "town": "Hobart",
-    "region": "Hobart & South",
-    "latitude": -42.8947746,
-    "longitude": 147.3258633,
-    "categories": [
-      "Food & Drink",
-      "Restaurant"
-    ],
-    "summary": "Restaurant in or near Hobart.",
-    "website": "https://www.mrkorea.com.au/",
-    "sourceUrl": "https://www.openstreetmap.org/node/9919399716",
-    "sourceType": "openstreetmap",
-    "sourceId": "node/9919399716",
-    "wikidata": null,
-    "wikipediaUrl": null,
-    "commonsCategory": null,
-    "openingHours": "Mo-Sa 17:30-21:00; Su 11:30-14:30,17:30-21:00",
-    "phone": "+61 3 6234 5961",
-    "email": "info@mysite.com",
-    "address": null,
-    "bookingUrl": "https://www.mrkorea.com.au/reservations",
-    "fee": null,
-    "wheelchair": null,
-    "operator": null,
-    "detailSources": {
-      "openingHours": {
-        "type": "openstreetmap",
-        "url": "https://www.openstreetmap.org/node/9919399716",
-        "checkedAt": "2026-12-29"
-      },
-      "phone": {
-        "type": "openstreetmap",
-        "url": "https://www.openstreetmap.org/node/9919399716",
-        "checkedAt": "2026-12-29"
-      },
-      "schedule": {
-        "type": "official-website",
-        "url": "https://www.mrkorea.com.au/",
-        "checkedAt": "2026-12-29"
-      }
-    },
-    "status": "active",
-    "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-30",
-    "lastOsmDetailsChecked": "2026-12-29",
-    "image": {
-      "url": "/images/categories/food.svg",
-      "alt": "Mr Korea category artwork",
-      "attribution": "TassieNow",
-      "license": "Site artwork",
-      "licenseUrl": null,
-      "sourceUrl": null,
-      "isFallback": true
-    },
-    "reviewLinks": [
-      {
-        "provider": "google-maps",
-        "label": "Reviews & visitor photos on Google Maps",
-        "url": "https://www.google.com/maps/search/?api=1&query=Mr%20Korea%20Hobart%20Tasmania"
-      }
-    ],
-    "officialSource": {
-      "type": "official-website",
-      "url": "https://www.mrkorea.com.au/",
-      "source": "openstreetmap-website",
-      "checkedAt": "2026-12-30"
-    },
-    "websiteCheck": {
-      "status": "ok",
-      "code": 200,
-      "checkedAt": "2026-12-29T01:16:53.597Z"
-    },
-    "schedule": {
-      "summary": "Indulge in our $59 late night buffet, available every Thursday to Sunday 7.30pm.",
-      "sourceUrl": "https://www.mrkorea.com.au/",
-      "frequency": "weekly",
-      "daysOfWeek": [
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "startTime": "19:30"
-    },
-    "qualityScore": 49,
-    "qualityTier": "strong",
-    "visibility": "public",
-    "qualitySignals": [
-      "proper-name",
-      "website",
-      "verified-website",
-      "opening-hours",
-      "contact-details",
-      "booking-link",
-      "review-link",
-      "details-checked"
-    ],
-    "rankedAt": "2026-12-30",
-    "officialSourceCheck": {
-      "status": "ok",
-      "checkedAt": "2026-12-30",
-      "url": "https://www.mrkorea.com.au/"
-    }
-  },
-  {
     "slug": "rivulet-cafe",
     "name": "Rivulet Cafe",
     "town": "Hobart",
@@ -40654,7 +41145,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -40676,7 +41167,7 @@
       "type": "official-website",
       "url": "https://sawakcafe.com/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -40698,7 +41189,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://sawakcafe.com/"
     }
@@ -41232,7 +41723,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/indoor.svg",
@@ -41254,7 +41745,7 @@
       "type": "official-website",
       "url": "https://workingartspacesheffield.org.au/sheffield-arts-centre/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -41276,10 +41767,9 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "unreachable",
+      "status": "ok",
       "checkedAt": "2026-12-30",
-      "url": "https://workingartspacesheffield.org.au/sheffield-arts-centre/",
-      "error": "fetch failed"
+      "url": "https://workingartspacesheffield.org.au/sheffield-arts-centre/"
     }
   },
   {
@@ -41677,7 +42167,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -41699,7 +42189,7 @@
       "type": "official-website",
       "url": "https://www.cubecoffee.com.au/seaport",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -41736,7 +42226,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://www.cubecoffee.com.au/seaport"
     }
@@ -41986,7 +42476,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -42008,7 +42498,7 @@
       "type": "official-website",
       "url": "https://driftwoodrestaurant.com.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -42029,7 +42519,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://driftwoodrestaurant.com.au/"
     }
@@ -42498,7 +42988,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -42535,9 +43025,15 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
-      "url": "https://www.redvelvetlounge.com.au/"
+      "url": "https://redvelvetlounge.com.au/"
+    },
+    "officialSource": {
+      "type": "official-website",
+      "url": "https://redvelvetlounge.com.au/",
+      "source": "openstreetmap-website",
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -43455,7 +43951,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -44624,6 +45120,28 @@
         "isFallback": false,
         "sourceMethod": "commons-search",
         "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Margate_Train_Pancake_Train_2.jpg/1920px-Margate_Train_Pancake_Train_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Margate Train, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Margate_Train_Pancake_Train_2.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Margate_Train_Back.jpg/1920px-Margate_Train_Back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Margate Train, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Margate_Train_Back.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
       }
     ],
     "reviewLinks": [
@@ -45054,7 +45572,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -45076,7 +45594,7 @@
       "type": "official-website",
       "url": "https://www.tasteofmalaysiahobart.com.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -45098,7 +45616,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://www.tasteofmalaysiahobart.com.au/"
     }
@@ -46138,6 +46656,116 @@
       "details-checked"
     ],
     "rankedAt": "2026-12-30"
+  },
+  {
+    "slug": "coles-beach",
+    "name": "Coles Beach",
+    "town": "Devonport",
+    "region": "North West",
+    "latitude": -41.16,
+    "longitude": 146.34,
+    "categories": [
+      "Nature & Walks",
+      "Outdoor",
+      "Free"
+    ],
+    "summary": "Coles Beach, accessed via Coles Beach Road in Devonport, has nearby public toilets, a walking and cycling track, electric barbecue, picnic shelters, a car park and an outdoor shower. Devonport City Council monitors beach water quality in summer.",
+    "website": null,
+    "sourceUrl": "https://www.wikidata.org/wiki/Q21956215",
+    "sourceType": "wikidata",
+    "sourceId": "Q21956215",
+    "wikidata": "Q21956215",
+    "status": "active",
+    "lastChecked": "2026-10-06",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Coles_bay_beach.JPG/1920px-Coles_bay_beach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Coles Beach, Tasmania",
+      "attribution": "Aaroncrick",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coles_bay_beach.JPG",
+      "isFallback": false,
+      "sourceMethod": "commons-search",
+      "confidence": "high"
+    },
+    "reviewLinks": [
+      {
+        "provider": "google-maps",
+        "label": "Reviews & visitor photos on Google Maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Coles%20Beach%20Tasmania%20Tasmania"
+      }
+    ],
+    "lastDetailsChecked": "2026-12-30",
+    "qualityScore": 44,
+    "qualityTier": "strong",
+    "visibility": "public",
+    "qualitySignals": [
+      "proper-name",
+      "wikidata",
+      "address",
+      "review-link",
+      "details-checked"
+    ],
+    "rankedAt": "2026-12-30",
+    "lastWikidataChecked": "2026-10-06",
+    "address": "Coles Beach Road, Devonport TAS 7310",
+    "detailSources": {
+      "town": {
+        "type": "verified-source",
+        "url": "https://www.devonport.tas.gov.au/park-recreation/coles-beach/",
+        "checkedAt": "2026-12-30"
+      },
+      "region": {
+        "type": "verified-source",
+        "url": "https://www.devonport.tas.gov.au/park-recreation/coles-beach/",
+        "checkedAt": "2026-12-30"
+      },
+      "address": {
+        "type": "verified-source",
+        "url": "https://www.devonport.tas.gov.au/park-recreation/coles-beach/",
+        "checkedAt": "2026-12-30"
+      },
+      "summary": {
+        "type": "verified-source",
+        "url": "https://www.devonport.tas.gov.au/park-recreation/coles-beach/",
+        "checkedAt": "2026-12-30"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mary_Ellen_at_Coles_Bay_beach_%283-3%29_-_Flickr_-_brewbooks.jpg/1920px-Mary_Ellen_at_Coles_Bay_beach_%283-3%29_-_Flickr_-_brewbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Coles Beach, Tasmania",
+        "attribution": "brewbooks from near Seattle, USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Ellen_at_Coles_Bay_beach_(3-3)_-_Flickr_-_brewbooks.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Mary_Ellen_at_Coles_Bay_beach_%282-3%29_-_Flickr_-_brewbooks.jpg/1920px-Mary_Ellen_at_Coles_Bay_beach_%282-3%29_-_Flickr_-_brewbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Coles Beach, Tasmania",
+        "attribution": "brewbooks from near Seattle, USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Ellen_at_Coles_Bay_beach_(2-3)_-_Flickr_-_brewbooks.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mary_Ellen_at_Coles_Bay_beach_%281-3%29_-_Flickr_-_brewbooks.jpg/1920px-Mary_Ellen_at_Coles_Bay_beach_%281-3%29_-_Flickr_-_brewbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Coles Beach, Tasmania",
+        "attribution": "brewbooks from near Seattle, USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Ellen_at_Coles_Bay_beach_(1-3)_-_Flickr_-_brewbooks.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      }
+    ]
   },
   {
     "slug": "fergusson-falls",
@@ -48241,7 +48869,97 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Spion_Kopf_Lookout_on_Spion_Kop.jpg/1920px-Spion_Kopf_Lookout_on_Spion_Kop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Spion Kopf Lookout, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spion_Kopf_Lookout_on_Spion_Kop.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Mount_Owen_from_Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg/1920px-Mount_Owen_from_Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Spion Kopf Lookout, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Owen_from_Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Mount_Owen_from_Spion_Kopf_Lookout_-_Queenstown_Tasmania_2.jpg/1920px-Mount_Owen_from_Spion_Kopf_Lookout_-_Queenstown_Tasmania_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Spion Kopf Lookout, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Owen_from_Spion_Kopf_Lookout_-_Queenstown_Tasmania_2.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Plaque_at_Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg/1920px-Plaque_at_Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Spion Kopf Lookout, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaque_at_Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Queenstown_CBD_from_Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg/1920px-Queenstown_CBD_from_Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Spion Kopf Lookout, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queenstown_CBD_from_Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Queenstown_Tasmania_from_Spion_Kopf_Lookout.jpg/1920px-Queenstown_Tasmania_from_Spion_Kopf_Lookout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Spion Kopf Lookout, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queenstown_Tasmania_from_Spion_Kopf_Lookout.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Sedgwick_Bluff_and_Cape_Horn_Spur_from_Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg/1920px-Sedgwick_Bluff_and_Cape_Horn_Spur_from_Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Spion Kopf Lookout, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sedgwick_Bluff_and_Cape_Horn_Spur_from_Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg/1920px-Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Spion Kopf Lookout, Tasmania",
+        "attribution": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spion_Kopf_Lookout_-_Queenstown_Tasmania.jpg",
+        "isFallback": false,
+        "sourceMethod": "commons-search",
+        "confidence": "high"
+      }
+    ]
   },
   {
     "slug": "suzie-luck-s",
@@ -48980,7 +49698,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -49002,7 +49720,7 @@
       "type": "official-website",
       "url": "https://allthai.com.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -49023,7 +49741,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://allthai.com.au/"
     }
@@ -53200,7 +53918,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -53222,7 +53940,7 @@
       "type": "official-website",
       "url": "https://brunyislandberryfarm.com.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -53242,10 +53960,9 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "unreachable",
+      "status": "ok",
       "checkedAt": "2026-12-30",
-      "url": "https://brunyislandberryfarm.com.au/",
-      "error": "The operation was aborted due to timeout"
+      "url": "https://brunyislandberryfarm.com.au/"
     }
   },
   {
@@ -58539,7 +59256,7 @@
     "openingHours": null,
     "phone": "+61 3 6471 4300",
     "email": "info@gordonrivercruises.com.au",
-    "address": "24 Esplanade, Strahan, TAS, 7468",
+    "address": "24 The Esplanade, Strahan Tas 7468",
     "bookingUrl": null,
     "fee": null,
     "wheelchair": null,
@@ -58551,14 +59268,19 @@
         "checkedAt": "2026-12-29"
       },
       "address": {
-        "type": "openstreetmap",
-        "url": "https://www.openstreetmap.org/node/4427824057",
-        "checkedAt": "2026-12-29"
+        "type": "official-website",
+        "url": "https://www.gordonrivercruises.com.au/",
+        "checkedAt": "2026-12-30"
+      },
+      "email": {
+        "type": "official-website",
+        "url": "https://www.gordonrivercruises.com.au/",
+        "checkedAt": "2026-12-30"
       }
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/discover.svg",
@@ -58580,7 +59302,7 @@
       "type": "official-website",
       "url": "https://www.gordonrivercruises.com.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "inconclusive",
@@ -58600,11 +59322,11 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "unreachable",
+      "status": "ok",
       "checkedAt": "2026-12-30",
-      "url": "https://www.gordonrivercruises.com.au/",
-      "error": "403 Forbidden"
-    }
+      "url": "https://www.gordonrivercruises.com.au/"
+    },
+    "lastOfficialDetailsChecked": "2026-12-30"
   },
   {
     "slug": "gorringes-beach",
@@ -65003,7 +65725,7 @@
     },
     "status": "active",
     "lastChecked": "2026-12-29",
-    "lastDetailsChecked": "2026-12-29",
+    "lastDetailsChecked": "2026-12-30",
     "lastOsmDetailsChecked": "2026-12-29",
     "image": {
       "url": "/images/categories/food.svg",
@@ -65025,7 +65747,7 @@
       "type": "official-website",
       "url": "https://www.rendezvousloungecafe.com.au/",
       "source": "openstreetmap-website",
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "websiteCheck": {
       "status": "ok",
@@ -65060,7 +65782,7 @@
     ],
     "rankedAt": "2026-12-30",
     "officialSourceCheck": {
-      "status": "identity-mismatch",
+      "status": "ok",
       "checkedAt": "2026-12-30",
       "url": "https://www.rendezvousloungecafe.com.au/"
     }
@@ -69565,7 +70287,7 @@
       "status": "unreachable",
       "checkedAt": "2026-12-30",
       "url": "http://www.flavourofindia.com.au/",
-      "error": "fetch failed"
+      "error": "The operation was aborted due to timeout"
     }
   },
   {
@@ -69963,7 +70685,7 @@
       "status": "unreachable",
       "checkedAt": "2026-12-30",
       "url": "https://parthenonsouvlakibar.com.au/",
-      "error": "503 Service Unavailable"
+      "error": "The operation was aborted due to timeout"
     }
   },
   {
@@ -71230,7 +71952,7 @@
       "image": {
         "type": "verified-correction",
         "url": "https://parks.tas.gov.au/",
-        "checkedAt": "2026-12-30"
+        "checkedAt": "2026-10-20"
       }
     }
   },
@@ -81423,7 +82145,7 @@
       "status": "unreachable",
       "checkedAt": "2026-12-30",
       "url": "https://thebridportbunkerclub.com.au/menus/",
-      "error": "fetch failed"
+      "error": "The operation was aborted due to timeout"
     }
   },
   {
@@ -88049,7 +88771,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "europa-greek-taverna",
@@ -88114,7 +88837,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "farmgate-cafe",
@@ -88184,7 +88908,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "flying-sparrow",
@@ -88249,7 +88974,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "fourways-cafe",
@@ -88320,7 +89046,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "frank-and-lotti",
@@ -88390,7 +89117,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "furneaux-restaurant-and-comptoir",
@@ -88455,7 +89183,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "gatsu-gatsu",
@@ -88520,7 +89249,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "gingerbread-shop",
@@ -88585,7 +89315,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "giraween-gardens-and-tearooms",
@@ -88656,7 +89387,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "gong-cha",
@@ -88721,7 +89453,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "grange-fish-and-chips",
@@ -88786,7 +89519,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "granite-freycinect",
@@ -88856,7 +89590,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "guerrilla-espresso",
@@ -88921,7 +89656,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "hansel-and-gretel",
@@ -88992,7 +89728,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "hardware-cafe-bunnings",
@@ -89062,7 +89799,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "hobart-workers-club",
@@ -89138,7 +89876,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "hooked-on-bellerive",
@@ -89208,7 +89947,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "hot-star-large-fried-chicken",
@@ -89273,7 +90013,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "jackman-and-mcross",
@@ -89343,7 +90084,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "jubilee-bakery",
@@ -89408,7 +90150,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "kebab-and-noodles",
@@ -89478,7 +90221,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "kettering-cafe",
@@ -89549,7 +90293,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "king-island-bakehouse",
@@ -89620,7 +90365,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "kingston-beach-takeaway",
@@ -89685,7 +90431,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "kopitiam-singapore-cafe",
@@ -89750,7 +90497,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "latrobe-s-top-shop",
@@ -89821,7 +90569,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "laura-street-shop",
@@ -89892,7 +90641,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "little-asia",
@@ -89963,7 +90713,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "little-india",
@@ -90039,7 +90790,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "livs-coffee",
@@ -90104,7 +90856,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "loose-goose-street-food",
@@ -90169,7 +90922,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "lost-freight-cafe",
@@ -90234,7 +90988,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "machi-machi",
@@ -90299,7 +91054,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "mama-s-meals",
@@ -90370,7 +91126,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "mole-creek-take-away",
@@ -90435,7 +91192,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "mount-gnomon-farm-restaurant",
@@ -90511,7 +91269,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "my-kit-kat-cafe-and-pizza",
@@ -90582,7 +91341,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "oasis-bar-and-bistro",
@@ -90658,7 +91418,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "original-unzoo",
@@ -90716,7 +91477,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "pancake-train-restaurant",
@@ -90786,7 +91548,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "parklane-espresso",
@@ -90857,7 +91620,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "phoenix-restaurant",
@@ -90927,7 +91691,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "picnic-basket",
@@ -90992,7 +91757,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "port-arthur-lavender",
@@ -91057,7 +91823,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "richardson-s-bistro",
@@ -91122,7 +91889,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "robbie-brown-s",
@@ -91193,7 +91961,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "rocky-glen-restaurant",
@@ -91258,7 +92027,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "saigon-express",
@@ -91323,7 +92093,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "salamanca-wharf-cafe",
@@ -91393,7 +92164,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "saltz-restaurant-and-cafe",
@@ -91458,7 +92230,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "sandy-bay-beach-wood-fired-pizza",
@@ -91529,7 +92302,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "sea-life-centre",
@@ -91594,7 +92368,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "seven-monks-cafe-and-wares",
@@ -91665,7 +92440,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "sky-king-chinese-restaurant-and-takeaway",
@@ -91736,7 +92512,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "spice-on-charles",
@@ -91806,7 +92583,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "st-leonards-milk-bar",
@@ -91871,7 +92649,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "st-marks-bridport",
@@ -91942,7 +92721,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "stoney-s-take-away",
@@ -92013,7 +92793,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "sushi-plus",
@@ -92078,7 +92859,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "sushi-sushi",
@@ -92143,7 +92925,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "tajmahal-indian-restaurant",
@@ -92214,7 +92997,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "tasmandu-a-taste-of-nepal",
@@ -92285,7 +93069,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "thai-smile",
@@ -92350,7 +93135,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "the-asylum-cafe",
@@ -92420,7 +93206,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "the-bean-barrow-fine-espresso-coffee",
@@ -92501,7 +93288,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "the-green-room",
@@ -92566,7 +93354,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "the-luna-s-cafe",
@@ -92631,7 +93420,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "the-pondering-frog",
@@ -92696,7 +93486,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "the-stables",
@@ -92767,7 +93558,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "the-trend-shed",
@@ -92838,7 +93630,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "time-out-cafe",
@@ -92903,7 +93696,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "tin-timbers-cafe",
@@ -92979,7 +93773,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "tio-rico-cafe-and-takeaway",
@@ -93044,7 +93839,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "tombolo-freycinet",
@@ -93114,7 +93910,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "true-brew-cafe",
@@ -93179,7 +93976,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "viva-italia",
@@ -93244,7 +94042,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "wings-farm-walk",
@@ -93313,7 +94112,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "wok-in",
@@ -93389,7 +94189,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "yamashita-japanese-restaurant",
@@ -93454,7 +94255,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "z-petit-cafe",
@@ -93519,7 +94321,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "zimmah-coffee",
@@ -93584,7 +94387,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "rice",
@@ -93661,7 +94465,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "1830",
@@ -93709,7 +94514,7 @@
       "image": {
         "type": "verified-correction",
         "url": "https://portarthur.org.au/eat-drink/1830-restaurant-and-bar/",
-        "checkedAt": "2026-12-30"
+        "checkedAt": "2026-10-20"
       }
     },
     "status": "active",
@@ -93896,7 +94701,8 @@
       "review-link",
       "details-checked"
     ],
-    "rankedAt": "2026-12-30"
+    "rankedAt": "2026-12-30",
+    "lastWikidataLinkChecked": "2026-12-30"
   },
   {
     "slug": "campbell-town-museum-and-visitor-information-centre",
