@@ -23,7 +23,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31",
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "huon-valley-alphabet-mafia-2026-01-05-huonville",
@@ -49,7 +50,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31",
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "cygnet-men-s-circle-2026-01-14-huonville",
@@ -75,7 +77,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31",
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "herbalists-without-borders-2026-01-16-huonville",
@@ -101,7 +104,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31",
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "franklin-movie-nights-2026-02-01-huonville",
@@ -138,7 +142,8 @@
       }
     },
     "status": "active",
-    "lastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31",
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "huon-valley-quilters-2026-07-14-huonville",
@@ -164,7 +169,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31",
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "oxy-moron-games-2026-07-14-huonville",
@@ -190,7 +196,8 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31",
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "barefoot-social-bowls-2026-10-22-currie",
@@ -232,7 +239,7 @@
     "priceFrom": 10,
     "priceTo": 10,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "child-and-family-learning-centre-what-s-on-2026-12-01-devonport",
@@ -679,33 +686,6 @@
     "ticketLastChecked": "2026-12-29"
   },
   {
-    "slug": "school-holiday-activities-2026-12-31-burnie",
-    "name": "School Holiday Activities",
-    "town": "Burnie",
-    "region": "North West",
-    "startDate": "2026-12-31",
-    "endDate": "2026-12-31",
-    "categories": [
-      "Events",
-      "Family"
-    ],
-    "summary": "School Holiday Activities in Burnie. Check the official event listing for current times, venue, accessibility and booking details.",
-    "eventUrl": "https://www.burnie.tas.gov.au/Community/Whats-On-Events/2026/School-Holiday-Activities",
-    "sourceUrl": "https://www.burnie.tas.gov.au/Community/Whats-On-Events",
-    "sourceName": "Burnie City Council",
-    "image": {
-      "url": "/images/categories/events.svg",
-      "alt": "School Holiday Activities event category image",
-      "attribution": "TassieNow",
-      "license": "Site artwork",
-      "licenseUrl": null,
-      "sourceUrl": null,
-      "isFallback": true
-    },
-    "status": "active",
-    "lastChecked": "2026-12-31"
-  },
-  {
     "slug": "taste-of-summer-2026-12-31-hobart",
     "name": "Taste of Summer",
     "town": "Hobart",
@@ -802,6 +782,33 @@
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
     "ticketLastChecked": "2026-12-28"
+  },
+  {
+    "slug": "school-holiday-activities-2027-01-01-burnie",
+    "name": "School Holiday Activities",
+    "town": "Burnie",
+    "region": "North West",
+    "startDate": "2027-01-01",
+    "endDate": "2027-01-01",
+    "categories": [
+      "Events",
+      "Family"
+    ],
+    "summary": "School Holiday Activities in Burnie. Check the official event listing for current times, venue, accessibility and booking details.",
+    "eventUrl": "https://www.burnie.tas.gov.au/Community/Whats-On-Events/2026/School-Holiday-Activities",
+    "sourceUrl": "https://www.burnie.tas.gov.au/Community/Whats-On-Events",
+    "sourceName": "Burnie City Council",
+    "image": {
+      "url": "/images/categories/events.svg",
+      "alt": "School Holiday Activities event category image",
+      "attribution": "TassieNow",
+      "license": "Site artwork",
+      "licenseUrl": null,
+      "sourceUrl": null,
+      "isFallback": true
+    },
+    "status": "active",
+    "lastChecked": "2026-12-31"
   },
   {
     "slug": "tasmania-jackjumpers-v-perth-wildcats-2027-01-01-glenorchy",
@@ -1331,7 +1338,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-30"
+    "lastChecked": "2026-12-31"
   },
   {
     "slug": "tasmania-jewels-v-adelaide-lightning-2027-01-07-glenorchy",
@@ -3462,8 +3469,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31",
-    "ticketLastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31"
   },
   {
     "slug": "everyday-rituals-honey-chai-ritual-2027-01-30-binalong-bay",
@@ -3521,8 +3527,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31",
-    "ticketLastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31"
   },
   {
     "slug": "long-beats-2027-01-31-hobart",
@@ -3548,8 +3553,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31",
-    "ticketLastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31"
   },
   {
     "slug": "tasmania-jackjumpers-v-brisbane-bullets-2027-01-31-glenorchy",
@@ -3623,8 +3627,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31",
-    "ticketLastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31"
   },
   {
     "slug": "burnie-international-pro-tennis-tournament-2027-02-01-burnie",
@@ -3650,8 +3653,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31",
-    "ticketLastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31"
   },
   {
     "slug": "launnie-monthly-storytelling-2027-2027-02-03-launceston",
@@ -4015,6 +4017,37 @@
     "ticketLastChecked": "2026-12-31"
   },
   {
+    "slug": "2027-trans-derwent-swim-2027-02-07-hobart",
+    "name": "2027 - Trans Derwent Swim",
+    "town": "Hobart",
+    "region": "Hobart & South",
+    "startDate": "2027-02-07",
+    "endDate": "2027-02-07",
+    "categories": [
+      "Events"
+    ],
+    "summary": "2027 - Trans Derwent Swim in Hobart. Check the source for current times, venue details and availability.",
+    "venue": "Royal Hobart Regatta Grounds",
+    "address": "Mcvilly Dr, Hobart TAS 7000, Australia",
+    "eventUrl": "https://events.humanitix.com/2027transderwent",
+    "sourceUrl": "https://humanitix.com/events/au--hobart--7000",
+    "sourceName": "Humanitix Hobart",
+    "image": {
+      "url": "/images/categories/events.svg",
+      "alt": "2027 - Trans Derwent Swim event category image",
+      "attribution": "TassieNow",
+      "license": "Site artwork",
+      "licenseUrl": null,
+      "sourceUrl": null,
+      "isFallback": true
+    },
+    "status": "active",
+    "lastChecked": "2026-12-31",
+    "ticketUrl": "https://events.humanitix.com/2027transderwent",
+    "ticketProvider": "Humanitix",
+    "bookingRequired": true
+  },
+  {
     "slug": "pecha-kucha-hobart-sunday-7-february-2027-2027-02-07-hobart",
     "name": "Pecha Kucha Hobart – Sunday 7 February 2027",
     "town": "Hobart",
@@ -4103,8 +4136,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31",
-    "ticketLastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31"
   },
   {
     "slug": "storytime-at-launceston-library-2027-02-10-launceston",
@@ -4418,8 +4450,7 @@
       "isFallback": true
     },
     "status": "active",
-    "lastChecked": "2026-12-31",
-    "ticketLastChecked": "2026-12-31"
+    "lastChecked": "2026-12-31"
   },
   {
     "slug": "toni-childs-big-mother-touring-albert-hall-launceston-13-feb-2027-02-13-launceston",
@@ -6237,7 +6268,7 @@
     "priceFrom": 99.9,
     "priceTo": 611.6,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "non-profit-governance-training-hobart-april-2027-2027-04-28-hobart",
@@ -6268,7 +6299,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/non-profit-governance-training-hobart-april-2027-registration-2005738692422",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "retro-silent-disco-hobart-city-hall-hobart-2027-05-08-hobart",
@@ -6313,7 +6344,7 @@
     "ticketUrl": "https://www.eventbrite.com/e/retro-silent-disco-hobart-city-hall-hobart-tickets-2004474450039",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "watch-online-dr-laura-arnold-leibman-with-dr-toni-pitock-2027-05-18-hobart",
@@ -6343,7 +6374,7 @@
     "ticketUrl": "https://www.eventbrite.com/e/watch-online-dr-laura-arnold-leibman-with-dr-toni-pitock-tickets-1981796709306?aff=ebdssbcitybrowse",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "godspell-australian-musical-theatre-festival-st-john-s-anglican-church-launceston-19-may-2",
@@ -6374,7 +6405,7 @@
     "priceFrom": 20,
     "priceTo": 70,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "tragic-a-song-cycle-by-indy-angel-australian-musical-theatre-festival-albert-hall-launcest",
@@ -6418,7 +6449,7 @@
     "priceFrom": 20,
     "priceTo": 70,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "sweet-charity-australian-musical-theatre-festival-albert-hall-launceston-21-may-2027-05-21",
@@ -6462,7 +6493,7 @@
     "priceFrom": 25,
     "priceTo": 100,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "broadway-showstoppers-australian-musical-theatre-festival-albert-hall-launceston-22-may-20",
@@ -6506,7 +6537,7 @@
     "priceFrom": 25,
     "priceTo": 100,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "and-that-s-showbiz-kid-australian-musical-theatre-festival-albert-hall-launceston-23-may-2",
@@ -6550,7 +6581,7 @@
     "priceFrom": 35,
     "priceTo": 120,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "picnic-at-hanging-rock-the-musical-australian-musical-theatre-festival-albert-hall-launces",
@@ -6594,7 +6625,7 @@
     "priceFrom": 20,
     "priceTo": 70,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "pure-expert-correction-expert-tas-2027-05-24-launceston",
@@ -6626,7 +6657,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/pure-expert-correction-expert-tas-tickets-2007045228306",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "banff-mountain-film-festival-world-tour-2027-launceston-thurs-27-may-6-30pm-2027-05-27-lau",
@@ -6660,7 +6691,7 @@
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "uni-revue-2027-mad-tax-beyond-blunderdome-albert-hall-launceston-27-may-29-may-2027-05-27-",
@@ -6703,7 +6734,7 @@
     "priceFrom": 55,
     "priceTo": 60,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "warren-miller-s-days-off-launceston-2027-06-03-launceston",
@@ -6739,7 +6770,7 @@
     "priceTo": 38.54,
     "priceCurrency": "AUD",
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "the-raising-bilinguals-roadshow-hobart-2027-06-19-hobart",
@@ -6772,7 +6803,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/the-raising-bilinguals-roadshow-hobart-tickets-2002767146448",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "the-everly-brothers-and-roy-orbison-the-robertson-brothers-albert-hall-launceston-23-jun-2",
@@ -6815,7 +6846,7 @@
     "priceFrom": 74.95,
     "priceTo": 79.95,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "bicheno-beams-2027-06-26-bicheno",
@@ -6844,7 +6875,7 @@
     "lastChecked": "2026-10-15",
     "venue": "78 Burgess Street",
     "address": "78 Burgess Street, Bicheno TAS 7215",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "moonwalker-michael-jackson-s-history-mc-entertainment-albert-hall-launceston-26-jun-2027-0",
@@ -6887,7 +6918,7 @@
     "priceFrom": 60.9,
     "priceTo": 84.9,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "urzila-carlson-that-s-enough-already-albert-hall-launceston-27-jun-2027-06-27-launceston",
@@ -6930,7 +6961,7 @@
     "priceFrom": 69.9,
     "priceTo": 69.9,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "aged-and-disability-expo-hobart-2027-06-30-hobart",
@@ -6963,7 +6994,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/aged-and-disability-expo-hobart-tickets-2003328272792",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "drag-roast-2027-hobart-2027-07-02-hobart",
@@ -6996,7 +7027,7 @@
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "tasmanian-fibre-festival-2027-07-09-launceston",
@@ -7043,7 +7074,7 @@
     "priceFrom": 5,
     "priceTo": 40,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "hobart-international-student-summit-2027-2027-07-17-hobart",
@@ -7075,7 +7106,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/hobart-international-student-summit-2027-tickets-2002675513371",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "i-am-woman-mj-enterprises-albert-hall-launceston-24-jul-2027-07-24-launceston",
@@ -7118,7 +7149,7 @@
     "priceFrom": 60,
     "priceTo": 74.9,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "pure-elevated-high-impact-balayage-tas-2027-07-26-launceston",
@@ -7150,7 +7181,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/pure-elevated-high-impact-balayage-tas-tickets-2007046604422",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "blake-pavey-an-intimate-evening-with-blake-pavey-launceston-2027-07-31-launceston",
@@ -7183,7 +7214,7 @@
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "kirsty-webeck-count-me-in-launceston-2027-08-13-launceston",
@@ -7214,7 +7245,9 @@
     "lastChecked": "2026-12-30",
     "ticketUrl": "https://events.humanitix.com/kirsty-webeck-count-me-in-err6s33f",
     "ticketProvider": "Humanitix",
-    "bookingRequired": true
+    "bookingRequired": true,
+    "availability": "InStock",
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "winter-challenge-tasmania-2027-08-15-orford",
@@ -7243,7 +7276,7 @@
     "lastChecked": "2026-10-15",
     "venue": "31 Rheban Road",
     "address": "31 Rheban Road, Orford TAS 7190",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "festival-of-bright-ideas-2027-2027-08-21-hobart",
@@ -7290,7 +7323,7 @@
     "ticketProvider": "Humanitix",
     "bookingRequired": true,
     "availability": "InStock",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "the-60-four-studio-64-2027-09-03-launceston",
@@ -7338,7 +7371,7 @@
     "priceFrom": 74.95,
     "priceTo": 89.95,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "nazeem-hussain-i-am-being-calm-albert-hall-launceston-04-sep-2027-09-04-launceston",
@@ -7381,7 +7414,7 @@
     "priceFrom": 50.7,
     "priceTo": 50.7,
     "priceCurrency": "AUD",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "australian-musical-theatre-festival-2027-09-26-launceston",
@@ -7409,7 +7442,7 @@
     },
     "status": "active",
     "lastChecked": "2026-11-14",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "tas-court-supervisor-training-3-2027-09-27-launceston",
@@ -7467,7 +7500,7 @@
     },
     "status": "active",
     "lastChecked": "2026-10-21",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "pure-elevated-strategic-foiling-tas-2027-10-25-launceston",
@@ -7499,7 +7532,7 @@
     "ticketUrl": "https://www.eventbrite.com.au/e/pure-elevated-strategic-foiling-tas-tickets-2007048624464",
     "ticketProvider": "Eventbrite",
     "bookingRequired": true,
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   },
   {
     "slug": "bicheno-food-and-wine-festival-2027-11-20-bicheno",
@@ -7540,6 +7573,6 @@
     },
     "status": "active",
     "lastChecked": "2026-12-11",
-    "ticketLastChecked": "2026-12-30"
+    "ticketLastChecked": "2026-12-31"
   }
 ]
