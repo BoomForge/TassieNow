@@ -215,13 +215,13 @@
     }
   },
   "events": {
-    "active": 228,
+    "active": 229,
     "media": {
       "licensedHeroCoverage": {
         "count": 43,
-        "percent": 18.9
+        "percent": 18.8
       },
-      "stillUsingCategoryArtwork": 185,
+      "stillUsingCategoryArtwork": 186,
       "bySource": {
         "verified-event-venue": 34,
         "verified-event-activity": 6,
@@ -238,7 +238,7 @@
       "byRegion": {
         "Hobart & South": {
           "count": 16,
-          "percent": 17
+          "percent": 16.8
         },
         "Launceston & North": {
           "count": 24,
@@ -271,16 +271,16 @@
       }
     },
     "ticketCoverage": {
-      "count": 120,
-      "percent": 52.6
+      "count": 123,
+      "percent": 53.7
     },
     "priceCoverage": {
-      "count": 64,
-      "percent": 28.1
+      "count": 67,
+      "percent": 29.3
     },
     "providers": {
       "Eventbrite": 80,
-      "Humanitix": 30,
+      "Humanitix": 33,
       "Ticketek": 10
     },
     "sources": {
@@ -294,14 +294,14 @@
       "Huon Valley Council": 12,
       "Devonport City Council": 10,
       "MyState Bank Arena": 10,
-      "City of Hobart": 7,
+      "City of Hobart": 8,
       "Theatre Royal Hobart": 5,
       "King Island Tourism": 3,
       "City of Clarence": 1,
       "City of Launceston": 1
     },
     "regions": {
-      "Hobart & South": 94,
+      "Hobart & South": 95,
       "Launceston & North": 87,
       "North West": 29,
       "East Coast": 15,
@@ -352,7 +352,7 @@
       ]
     },
     "ticketLinkChecks": {
-      "missingOrOlderThan30Days": 11
+      "missingOrOlderThan30Days": 6
     },
     "sourceRegionalMix": {
       "Hobart & South / Eventbrite Hobart": 45,
@@ -365,7 +365,7 @@
       "Hobart & South / Huon Valley Council": 12,
       "Hobart & South / MyState Bank Arena": 10,
       "North West / Devonport City Council": 10,
-      "Hobart & South / City of Hobart": 7,
+      "Hobart & South / City of Hobart": 8,
       "Hobart & South / Theatre Royal Hobart": 5,
       "King Island / King Island Tourism": 3,
       "Hobart & South / City of Clarence": 1,
