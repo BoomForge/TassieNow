@@ -271,16 +271,16 @@
       }
     },
     "ticketCoverage": {
-      "count": 115,
-      "percent": 53.7
+      "count": 118,
+      "percent": 55.1
     },
     "priceCoverage": {
-      "count": 64,
-      "percent": 29.9
+      "count": 65,
+      "percent": 30.4
     },
     "providers": {
       "Eventbrite": 75,
-      "Humanitix": 30,
+      "Humanitix": 33,
       "Ticketek": 10
     },
     "sources": {
@@ -319,12 +319,12 @@
       "tomorrow": "2027-01-02",
       "nextWeekendStart": "2027-01-02",
       "nextWeekendEnd": "2027-01-03",
-      "todayOrTomorrow": 14,
+      "todayOrTomorrow": 12,
       "thisWeekend": 7,
       "townsTodayOrTomorrow": {
-        "Hobart": 5,
-        "Burnie": 2,
+        "Hobart": 4,
         "Invermay": 2,
+        "Burnie": 1,
         "Cranbrook": 1,
         "Currie": 1,
         "Devonport": 1,
