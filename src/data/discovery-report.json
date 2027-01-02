@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T23:56:34.660Z",
+  "checkedAt": "2027-01-02T00:17:12.863Z",
   "added": [],
   "addedEvents": [],
   "correctedEvents": [],
@@ -10,13 +10,8 @@
       "name": "Northern Midlands Council",
       "url": "https://northernmidlands.tas.gov.au/community/news-events/tourism/markets-within-the-northern-midlands",
       "pagesFetched": 1,
-      "candidatesFound": 0,
-      "errors": [
-        {
-          "url": "https://northernmidlands.tas.gov.au/community/news-events/tourism/markets-within-the-northern-midlands",
-          "message": "No market candidates parsed; source may need a parser update or browser rendering"
-        }
-      ]
+      "candidatesFound": 3,
+      "errors": []
     },
     {
       "id": "seasonal-produce-markets",
@@ -43,25 +38,24 @@
       "id": "southern-markets",
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/events/?_product_type=markets",
-      "pagesFetched": 1,
-      "candidatesFound": 0,
-      "errors": [
-        {
-          "url": "https://hobartandbeyond.com.au/events/?_product_type=markets",
-          "message": "No market candidates parsed; source may need a parser update or browser rendering"
-        }
-      ]
+      "pagesFetched": 7,
+      "candidatesFound": 10,
+      "errors": []
     },
     {
       "id": "southern-market-guide",
       "name": "Hobart and Beyond",
       "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
-      "pagesFetched": 1,
-      "candidatesFound": 0,
+      "pagesFetched": 5,
+      "candidatesFound": 41,
       "errors": [
         {
-          "url": "https://hobartandbeyond.com.au/blog/a-guide-to-local-markets/",
-          "message": "No market candidates parsed; source may need a parser update or browser rendering"
+          "url": "https://hobartandbeyond.com.au/event/hobart-twilight-market-brooke-street-pier",
+          "message": "HTTP 404"
+        },
+        {
+          "url": "https://hobartandbeyond.com.au/event/judbury-market",
+          "message": "HTTP 404"
         }
       ]
     },
@@ -69,9 +63,14 @@
       "id": "hobart-market-finder",
       "name": "Tasmanian Travel and Information Centre",
       "url": "https://www.hobarttravelcentre.com.au/plan-trip/things-to-do/markets-events-festivals/market-finder",
-      "pagesFetched": 2,
-      "candidatesFound": 1,
-      "errors": []
+      "pagesFetched": 0,
+      "candidatesFound": 0,
+      "errors": [
+        {
+          "url": "https://www.hobarttravelcentre.com.au/plan-trip/things-to-do/markets-events-festivals/market-finder",
+          "message": "HTTP 403"
+        }
+      ]
     },
     {
       "id": "northern-tourism",
@@ -94,13 +93,8 @@
       "name": "Waratah-Wynyard Council",
       "url": "https://www.warwyn.tas.gov.au/community-events/wynyard-foreshore-market/",
       "pagesFetched": 1,
-      "candidatesFound": 0,
-      "errors": [
-        {
-          "url": "https://www.warwyn.tas.gov.au/community-events/wynyard-foreshore-market/",
-          "message": "No market candidates parsed; source may need a parser update or browser rendering"
-        }
-      ]
+      "candidatesFound": 3,
+      "errors": []
     }
   ],
   "totals": {
@@ -111,11 +105,11 @@
     "events": 4,
     "addedEvents": 0,
     "updated": 0,
-    "failedSources": 5
+    "failedSources": 3
   },
   "run": {
-    "id": "53058434503",
+    "id": "53221626092",
     "event": "schedule",
-    "sourceCommit": "0d93e747d93f921a8b31a6869899bc74ebd422ad"
+    "sourceCommit": "c968d515f0b781b3d22f46eb93ae06ab8c136a29"
   }
 }
