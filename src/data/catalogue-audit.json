@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02",
+  "generatedAt": "2027-01-03",
   "places": {
     "total": 2210,
     "public": 2144,
@@ -215,13 +215,13 @@
     }
   },
   "events": {
-    "active": 212,
+    "active": 209,
     "media": {
       "licensedHeroCoverage": {
         "count": 40,
-        "percent": 18.9
+        "percent": 19.1
       },
-      "stillUsingCategoryArtwork": 172,
+      "stillUsingCategoryArtwork": 169,
       "bySource": {
         "verified-event-venue": 33,
         "verified-event-activity": 5,
@@ -241,11 +241,11 @@
         },
         "Launceston & North": {
           "count": 23,
-          "percent": 28
+          "percent": 28.8
         },
         "North West": {
           "count": 1,
-          "percent": 3.6
+          "percent": 3.7
         },
         "East Coast": {
           "count": 1,
@@ -270,23 +270,23 @@
       }
     },
     "ticketCoverage": {
-      "count": 115,
-      "percent": 54.2
+      "count": 114,
+      "percent": 54.5
     },
     "priceCoverage": {
-      "count": 63,
-      "percent": 29.7
+      "count": 64,
+      "percent": 30.6
     },
     "providers": {
-      "Eventbrite": 74,
+      "Eventbrite": 73,
       "Humanitix": 32,
       "Ticketek": 9
     },
     "sources": {
       "Eventbrite Hobart": 43,
-      "Eventbrite Launceston": 39,
+      "Eventbrite Launceston": 37,
       "Theatre North Launceston": 26,
-      "Burnie City Council": 18,
+      "Burnie City Council": 17,
       "Humanitix Launceston": 17,
       "East Coast Tasmania": 14,
       "Humanitix Hobart": 13,
@@ -300,8 +300,8 @@
     },
     "regions": {
       "Hobart & South": 85,
-      "Launceston & North": 82,
-      "North West": 28,
+      "Launceston & North": 80,
+      "North West": 27,
       "East Coast": 14,
       "West Coast": 0,
       "Central Tasmania": 0,
@@ -314,45 +314,46 @@
       "Flinders Island"
     ],
     "nearTerm": {
-      "today": "2027-01-02",
-      "tomorrow": "2027-01-03",
-      "nextWeekendStart": "2027-01-02",
-      "nextWeekendEnd": "2027-01-03",
+      "today": "2027-01-03",
+      "tomorrow": "2027-01-04",
+      "nextWeekendStart": "2027-01-09",
+      "nextWeekendEnd": "2027-01-10",
       "todayOrTomorrow": 8,
-      "thisWeekend": 8,
+      "thisWeekend": 11,
       "townsTodayOrTomorrow": {
-        "Invermay": 3,
-        "Burnie": 2,
+        "Burnie": 3,
+        "Binalong Bay": 1,
         "Currie": 1,
         "Devonport": 1,
-        "Hobart": 1
+        "Hobart": 1,
+        "Invermay": 1
       },
       "regionsThisWeekend": {
-        "Hobart & South": 1,
-        "Launceston & North": 3,
-        "North West": 3,
-        "East Coast": 0,
+        "Hobart & South": 7,
+        "Launceston & North": 0,
+        "North West": 1,
+        "East Coast": 2,
         "West Coast": 0,
         "Central Tasmania": 0,
         "Flinders Island": 0,
         "King Island": 1
       },
       "regionsWithNoWeekendEvents": [
-        "East Coast",
+        "Launceston & North",
         "West Coast",
         "Central Tasmania",
         "Flinders Island"
       ]
     },
     "ticketLinkChecks": {
-      "missingOrOlderThan30Days": 6
+      "missingOrOlderThan30Days": 2
     },
     "sourceRegionalMix": {
       "Hobart & South / Eventbrite Hobart": 43,
-      "Launceston & North / Eventbrite Launceston": 39,
+      "Launceston & North / Eventbrite Launceston": 37,
       "Launceston & North / Theatre North Launceston": 26,
-      "North West / Burnie City Council": 18,
       "Launceston & North / Humanitix Launceston": 17,
+      "North West / Burnie City Council": 17,
       "East Coast / East Coast Tasmania": 14,
       "Hobart & South / Humanitix Hobart": 13,
       "North West / Devonport City Council": 10,
